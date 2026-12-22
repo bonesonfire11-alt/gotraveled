@@ -1,9 +1,16 @@
 import { MetadataRoute } from 'next';
+import { blogArticles } from '@/lib/blog-articles';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://gotraveled.com';
 
   return [
+    ...blogArticles.map((a) => ({
+      url: `${baseUrl}/blog/${a.slug}`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly' as const,
+      priority: 0.6,
+    })),
     {
       url: baseUrl,
       lastModified: new Date(),
