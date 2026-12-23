@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 export default function BlogPage() {
   const articles = blogArticles;
 
-  const categories = ['All', 'Destinations', 'Hotels', 'Flights', 'Travel Tips'];
+  const categories = ['All', 'Road Trips', 'Destinations', 'Hotels', 'Flights', 'Travel Tips'];
 
   return (
     <div>

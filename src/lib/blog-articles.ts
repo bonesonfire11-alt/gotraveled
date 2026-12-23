@@ -2,6 +2,7 @@ export interface ArticleSection {
   heading: string;
   paragraphs: string[];
   list?: string[];
+  afterList?: string[];
 }
 
 export interface BlogArticle {
@@ -18,6 +19,114 @@ export interface BlogArticle {
 }
 
 export const blogArticles: BlogArticle[] = [
+  {
+    slug: 'winter-road-trip-checklist',
+    title: 'Winter Road Trip Checklist: 17 Things to Do Before Driving in Snow',
+    excerpt: 'A real winter road trip checklist is more than tossing an ice scraper in the trunk. Here is the practical vehicle, route, emergency-kit, and driving plan I would use before any snowy highway trip in the US or Canada.',
+    image: '/img/blog/winter-road-trip-checklist.jpg',
+    category: 'Road Trips',
+    date: 'December 23, 2026',
+    readTime: '10 min',
+    keywords: [
+      'winter road trip checklist',
+      'winter driving tips',
+      'prepare car for winter road trip',
+      'winter car emergency kit',
+      'driving in snow',
+      'winter road trip essentials'
+    ],
+    sections: [
+      {
+        heading: 'Start with the decision most drivers skip',
+        paragraphs: [
+          'The text came in at 5:42 on a black January morning: “We’re stuck near the pass, the plow just turned around, and the rental place never mentioned chains.” The sender had checked the weather at home and at the ski lodge — but not the hundred miles of elevation in between, where rain became sleet and a cheap rental on tired tires became part of the scenery.',
+          'That is the first item on any honest winter road trip checklist: decide whether the trip should happen at all. Check the highest and most exposed part of the drive, not just your origin and destination. In the US, state 511 and transportation department maps show closures, chain controls, crashes, cameras, and plows. Canadian provinces offer similar traveler information. Blue sky at both ends means nothing if the middle is under a winter storm warning.',
+          'NHTSA counted an estimated 131,698 police-reported crashes during snow or sleet in 2024. The point is not to scare you off the road. I love winter road trips — empty trailheads, small-town diners, mountain light you never see in July. But winter rewards people who prepare. Before leaving, tell someone your route, planned stops, and expected arrival time. If you disappear into a dead zone, that boring message turns a search guess into a search area.'
+        ]
+      },
+      {
+        heading: 'Tires matter more than all-wheel drive',
+        paragraphs: [
+          'All-wheel drive helps you get moving. It does almost nothing to help you stop. I have watched confident AWD drivers pass cautious cars on a snowy climb, then discover physics at the first downhill bend. Tires determine how much grip exists; the drivetrain only decides how that grip is used.',
+          'Start with pressure. AAA notes that tire pressure typically falls about 1 psi for every 10°F drop in temperature, so tires that were correct in the garage can be underinflated after a night outside. Check them cold and use the pressure on the driver-side door jamb or in the manual — not the maximum molded into the sidewall. Then inspect tread and condition. For real snow travel, I want comfortably more than the bare legal minimum, with even wear and no cracks or bulges.',
+          'Learn the sidewall language before you need it. M+S means mud and snow; the three-peaked mountain snowflake generally indicates a tire tested for more severe snow service. They are not interchangeable in my mind. Rules can also surprise visitors. British Columbia requires winter tires or chains on most designated routes from October 1 into spring, with at least 3.5 mm of tread. Colorado can require 3/16-inch tread plus qualifying winter, all-weather, or M+S tires — or chains or an approved traction device — when traction rules are active. Check the exact road before departure.',
+          'Do not fit only two winter tires. Mixed grip can make braking and stability unpredictable. Four matching tires are the sane setup; if the budget will not cover them, changing the route or date may be the cheapest safe decision.'
+        ]
+      },
+      {
+        heading: 'The boring mechanical checks are the ones that strand people',
+        paragraphs: [
+          'Winter breakdowns usually sound like a starter motor turning slower and slower in a dark parking lot. Cold attacks a battery from both sides: the battery delivers less power while cold, thick oil makes the engine harder to turn. AAA Club Alliance says that at 5°F, even a fully charged battery may deliver only about half its rated amp-hour capacity. If yours is more than three years old, cranks slowly, or has needed a jump since last winter, test it before the trip.',
+          'Look for corrosion on the terminals and make sure the clamps are tight. Have the charging system checked if you have doubt. Confirm coolant condition and freeze protection too; coolant is not just an overheating fluid. This is also the week to fix weak heat or a poor defroster. Those are comfort problems in October. In January, they are visibility problems.',
+          'Replace tired wiper blades and fill the reservoir with winter-rated washer fluid. Keep the fuel tank at least half full — Transport Canada recommends that buffer because delays and detours can turn an easy stop into a long wait. In an EV, assume cold weather will reduce usable range, precondition while plugged in where possible, and leave a larger charging buffer than you would in summer. Never use hot water on a frozen windshield; the temperature shock can crack the glass.'
+        ]
+      },
+      {
+        heading: 'Build the winter car emergency kit you hope never to open',
+        paragraphs: [
+          'A winter kit is for the jackknifed truck that closes the highway for four hours, the slide-off that leaves you waiting for a tow, or the innocent shoulder stop that becomes complicated after sunset. Ready.gov’s basic kit includes jumper cables, warning triangles or flares, an ice scraper, a phone charger, a blanket, a map, and sand or non-clumping cat litter for traction. For a real road trip, I would build it out like this:'
+        ],
+        list: [
+          'Compact shovel, snow brush, and ice scraper',
+          'Sand or non-clumping cat litter, plus traction mats for remote roads',
+          'Jumper cables or a charged lithium jump starter stored inside the warm cabin',
+          'Headlamp or flashlight, spare batteries, reflective triangles, and a high-visibility vest',
+          'Warm blanket, extra gloves, hat, socks, and an insulating layer',
+          'Water in containers that tolerate freezing, plus calorie-dense food that will not spoil',
+          'First-aid kit, personal medications, hand warmers, paper towels, and toilet paper',
+          'Phone cable, charged power bank, paper map, and printed route notes',
+          'Sturdy boots within reach — dress shoes are miserable digging equipment'
+        ],
+        afterList: [
+          'You do not need a survival expedition crate. You need the few items that keep you warm, visible, hydrated, and able to communicate. Most of this fits in one small trunk bin. If pieces are missing, [pick up practical travel essentials before departure](/store). Keep the important gear accessible; a blanket buried under three suitcases might as well be at home.'
+        ]
+      },
+      {
+        heading: 'Driving in snow is mostly the art of doing less',
+        paragraphs: [
+          'The best winter drivers look boring. They accelerate gently, brake early, turn smoothly, and leave big gaps. That is not timidity. Traction is limited, and asking tires to brake, steer, and accelerate at once is how people exceed it. Do one thing at a time. Slow before the curve, not deep inside it; roll back onto the throttle as the steering straightens.',
+          'Increase your following distance far beyond your dry-road habit and never use cruise control on slick pavement. Ready.gov warns that cruise can keep applying power when the tires lose grip. With anti-lock brakes, press firmly and steer; pedal pulsing is normal. The old advice to pump the brakes belongs to cars without ABS.',
+          'Expect ice on bridges, overpasses, shaded bends, intersections, and the bottom of hills. Give snowplows a wide berth; they make wide turns, stop often, throw snow, and can create sudden whiteouts. If conditions deteriorate beyond your comfort or equipment, turn around while turning around is still easy. The brave move is often the U-turn.'
+        ]
+      },
+      {
+        heading: 'Plan daylight, fuel, and navigation like the route is remote',
+        paragraphs: [
+          'Even a busy highway becomes remote when snow closes lanes and everyone slows to 25 mph. I plan winter driving days shorter than summer ones and try to arrive before dark. Low sun, blowing snow, and black ice are a miserable combination when you are tired. Build in enough slack that a two-hour closure is annoying rather than dangerous.',
+          'Recheck conditions on departure morning and again before entering the highest section. Weather apps are useful, but road authority maps are better for closures and traction requirements. Save screenshots of key exits, towns, and fuel stops. Download offline maps for the entire corridor, including alternate roads in case a closure forces a detour.',
+          'In remote winter country, I do not let the tank fall much below half if I can help it. EV drivers should know the next two charging options, not just the next one; a mapped charger can be busy, offline, or sitting behind an unplowed lot. Pack the car so emergency gear stays reachable. The same logic I use when [packing light for a longer trip](/blog/how-to-pack-light-for-two-weeks) applies here — everything needs a place, and important things cannot sit at the bottom.'
+        ]
+      },
+      {
+        heading: 'If you get stuck, the car is usually your shelter',
+        paragraphs: [
+          'When a car slides off or dies in winter, the instinct to “do something” can become dangerous. NHTSA’s core advice is simple: stay with the vehicle, do not overexert yourself, and make the vehicle visible. Your car is shelter, a large object rescuers can see, and the place your emergency kit actually is. Walking for help through unfamiliar snow and poor visibility is usually worse.',
+          'Call roadside assistance or emergency services first. Give them the highway number, direction, nearest mile marker, exit, or GPS coordinates. Turn on the hazards. If it is dark and the electrical system works, the dome light can make the vehicle easier to spot while using less power than headlights. Put reflective triangles out only if you can do so safely away from traffic. Then add layers before you feel cold.',
+          'Carbon monoxide is the hidden killer. Before running the engine, check that the exhaust pipe is completely clear of snow. Run it only in short intervals to warm the cabin, not continuously, and keep checking that drifting snow has not blocked the pipe again. A slight window opening can help ventilation. Headache, dizziness, weakness, nausea, or confusion are warning signs — get fresh air immediately. And do not dig until you are sweating and soaked. Work in short bursts, use traction material under the drive wheels, and stop before exhaustion becomes hypothermia.'
+        ]
+      },
+      {
+        heading: 'Renting a car for snow? Read the fine print twice',
+        paragraphs: [
+          'A rental counter can make every vehicle sound equally ready for winter. It is not. Many fleets use all-season tires even where visitors expect winter tires. Some contracts prohibit chains because they can damage the vehicle. Others restrict border crossings, mountain passes, or unpaved roads. None of this is obvious when you are clicking through a cheap rate at midnight.',
+          'Before you [compare rental car prices](/cars), decide what the route demands. For a dry interstate city hop, an ordinary compact may be fine. For ski country in an active storm, I would rather have a modest AWD vehicle on proper winter-rated tires than a glamorous SUV on worn all-seasons. Ask what tires are fitted, whether chains or traction devices are allowed, and whether your vehicle class is guaranteed. “Or similar” can undo careful planning.',
+          'At pickup, photograph the tread and sidewall markings, not just scratches. Test the heater, defroster, washer spray, wipers, lights, and windows. Make sure the promised scraper is physically in the car. If the tires look wrong for the route, ask for another vehicle before leaving the lot.',
+          'Insurance deserves equal skepticism. Rental coverage, credit-card benefits, personal auto insurance, and travel insurance all have exclusions. A policy may cover a collision but not remote towing. [Compare travel insurance coverage](/insurance) for the prepaid trip pieces, but read the rental agreement separately. The cheapest winter rental is often the one that becomes expensive only after the weather turns.'
+        ]
+      },
+      {
+        heading: 'Winter road trip checklist FAQ',
+        paragraphs: [
+          'Is all-wheel drive enough for a winter road trip? Not by itself. AWD helps the vehicle pull away and climb, but braking and cornering still depend on tires, tread, speed, and judgment. A two-wheel-drive car on quality winter tires can be safer than an AWD vehicle on worn all-seasons.',
+          'Should I use cruise control in snow? No. Switch it off whenever the road is wet, icy, or snow-covered. You want immediate control of the throttle, not a system trying to maintain speed when traction changes.',
+          'How much fuel should I keep in the tank? Treat half a tank as the practical refill point in winter road-trip country. Closures, detours, traffic, and the need to run the heater can turn a small margin into a serious problem.',
+          'Can I put chains on a rental car? Sometimes, but not always. Many companies restrict or prohibit them, and some vehicles lack wheel-well clearance. Ask before booking and get the answer in writing if possible.',
+          'Are winter tires legally required? It depends on the road and jurisdiction. Some places have no blanket rule; others enforce route-specific requirements or temporary traction orders. Check the official road authority for your exact route shortly before departure.'
+        ]
+      }
+    ],
+    bottomLine: 'The best winter road trip checklist is a chain of decisions: check the route, respect the tires, test the battery, carry the kit, keep fuel in reserve, drive gently, and stay with the vehicle if things go wrong. Do those things and winter becomes beautiful, quiet, and memorable for the right reasons.'
+  },
   {
     slug: 'how-to-pack-light-for-two-weeks',
     title: 'How to Pack for Two Weeks in a Carry-On (And Never Check a Bag Again)',

@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import type { ReactNode } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -6,6 +7,39 @@ import { FaCalendar, FaClock } from 'react-icons/fa';
 import { blogArticles, getArticleBySlug } from '@/lib/blog-articles';
 
 const baseUrl = 'https://gotraveled.com';
+
+function renderLinkedText(text: string): ReactNode {
+  const pattern = /\[([^\]]+)\]\(([^)]+)\)/g;
+  const nodes: ReactNode[] = [];
+  let lastIndex = 0;
+  let match: RegExpExecArray | null;
+
+  while ((match = pattern.exec(text)) !== null) {
+    if (match.index > lastIndex) nodes.push(text.slice(lastIndex, match.index));
+
+    const label = match[1];
+    const href = match[2];
+    const key = `${match.index}-${label}`;
+    const className = 'text-primary font-semibold hover:underline';
+
+    nodes.push(
+      href.startsWith('http') ? (
+        <a key={key} href={href} target="_blank" rel="noopener noreferrer" className={className}>
+          {label}
+        </a>
+      ) : (
+        <Link key={key} href={href} className={className}>
+          {label}
+        </Link>
+      )
+    );
+    lastIndex = match.index + match[0].length;
+  }
+
+  if (nodes.length === 0) return text;
+  if (lastIndex < text.length) nodes.push(text.slice(lastIndex));
+  return nodes;
+}
 
 export function generateStaticParams() {
   return blogArticles.map((a) => ({ slug: a.slug }));
@@ -96,15 +130,18 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
             <div key={i} className="mb-10">
               <h2 className="text-2xl font-bold mb-4">{section.heading}</h2>
               {section.paragraphs.map((p, j) => (
-                <p key={j} className="text-gray-700 leading-relaxed mb-4">{p}</p>
+                <p key={j} className="text-gray-700 leading-relaxed mb-4">{renderLinkedText(p)}</p>
               ))}
               {section.list && (
-                <ul className="list-disc pl-6 space-y-2 text-gray-700 mt-2">
+                <ul className="list-disc pl-6 space-y-2 text-gray-700 mt-2 mb-4">
                   {section.list.map((item, k) => (
-                    <li key={k}>{item}</li>
+                    <li key={k}>{renderLinkedText(item)}</li>
                   ))}
                 </ul>
               )}
+              {section.afterList?.map((p, j) => (
+                <p key={`after-${j}`} className="text-gray-700 leading-relaxed mb-4">{renderLinkedText(p)}</p>
+              ))}
             </div>
           ))}
 
