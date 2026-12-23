@@ -21,7 +21,7 @@ export interface BlogArticle {
 export const blogArticles: BlogArticle[] = [
   {
     slug: 'winter-road-trip-checklist',
-    title: 'Winter Road Trip Checklist: 17 Things to Do Before Driving in Snow',
+    title: 'Winter Road Trip Checklist: What to Do Before Driving in Snow',
     excerpt: 'A real winter road trip checklist is more than tossing an ice scraper in the trunk. Here is the practical vehicle, route, emergency-kit, and driving plan I would use before any snowy highway trip in the US or Canada.',
     image: '/img/blog/winter-road-trip-checklist.jpg',
     category: 'Road Trips',

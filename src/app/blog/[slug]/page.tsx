@@ -133,14 +133,14 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
                 <p key={j} className="text-gray-700 leading-relaxed mb-4">{renderLinkedText(p)}</p>
               ))}
               {section.list && (
-                <ul className="list-disc pl-6 space-y-2 text-gray-700 mt-2 mb-4">
+                <ul className="list-disc pl-6 space-y-2 text-gray-700 mt-2">
                   {section.list.map((item, k) => (
                     <li key={k}>{renderLinkedText(item)}</li>
                   ))}
                 </ul>
               )}
               {section.afterList?.map((p, j) => (
-                <p key={`after-${j}`} className="text-gray-700 leading-relaxed mb-4">{renderLinkedText(p)}</p>
+                <p key={`after-${j}`} className="text-gray-700 leading-relaxed mt-4 mb-4">{renderLinkedText(p)}</p>
               ))}
             </div>
           ))}
