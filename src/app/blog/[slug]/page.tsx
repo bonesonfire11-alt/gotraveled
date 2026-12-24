@@ -167,8 +167,8 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
               <Link href="/hotels" className="px-6 py-3 bg-white/20 text-white font-semibold rounded-lg border border-white/40 hover:bg-white/30 transition-all">
                 Search hotels
               </Link>
-              <a href="tel:+18009370173" className="px-6 py-3 bg-white/20 text-white font-semibold rounded-lg border border-white/40 hover:bg-white/30 transition-all">
-                Call +1 (800) 937-0173
+              <a href="tel:+18449667866" className="px-6 py-3 bg-white/20 text-white font-semibold rounded-lg border border-white/40 hover:bg-white/30 transition-all">
+                Call +1 (844) 966-7866
               </a>
             </div>
           </div>
@@ -199,8 +199,8 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
                       Rent a car
                     </Link>
                   </div>
-                  <a href="tel:+18009370173" className="mt-4 block text-center text-sm font-semibold text-white hover:text-blue-100 transition-colors">
-                    Prefer a human? Call +1 (800) 937-0173
+                  <a href="tel:+18449667866" className="mt-4 block text-center text-sm font-semibold text-white hover:text-blue-100 transition-colors">
+                    Prefer a human? Call +1 (844) 966-7866
                   </a>
                 </div>
 

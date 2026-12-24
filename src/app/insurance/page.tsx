@@ -312,10 +312,10 @@ export default function InsurancePage() {
               Get Free Quote
             </a>
             <a 
-              href="tel:+18009370173" 
+              href="tel:+18449667866" 
               className="bg-green-800 text-white font-bold py-4 px-8 rounded-xl hover:bg-green-900 transform hover:scale-105 transition-all"
             >
-              Call: 1-800-937-0173
+              Call: +1 (844) 966-7866
             </a>
           </div>
         </div>
