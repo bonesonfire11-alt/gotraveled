@@ -20,6 +20,101 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    slug: 'blue-ridge-parkway-itinerary',
+    title: 'Blue Ridge Parkway Itinerary: 5 Days of the Best Mountain Stops',
+    excerpt: 'A practical five-day Blue Ridge Parkway itinerary from Shenandoah to the Smokies, with mileposts, realistic driving times, seasonal warnings, honest trade-offs, and the stops worth slowing down for.',
+    image: '/img/blog/blue-ridge-parkway-itinerary.jpg',
+    category: 'Road Trips',
+    date: 'December 24, 2026',
+    readTime: '10 min',
+    keywords: ['Blue Ridge Parkway itinerary', 'Blue Ridge Parkway road trip', '5 day Blue Ridge Parkway itinerary', 'best stops on Blue Ridge Parkway', 'Blue Ridge Parkway driving guide', 'Virginia to North Carolina scenic drive'],
+    sections: [
+      {
+        heading: 'The morning the mountains set the speed',
+        paragraphs: [
+          'The couple in the white SUV had that tight, silent look people get when the vacation schedule is already winning. It was barely 8 a.m. near Rockfish Gap, the valley still blue with morning haze, and they were arguing about whether they could “do” all 469 miles by dinner. I watched them pull onto the Parkway, accelerate toward the first bend, then brake hard for a cyclist, a deer sign, and the first overlook. By mile three, the answer was obvious: no, you cannot.',
+          'That is the right place to begin a Blue Ridge Parkway itinerary, because this road punishes the normal road-trip instinct. It is not a scenic interstate. It is a narrow mountain ribbon built for wandering, with a maximum speed limit of 45 mph and plenty of lower posted sections. The National Park Service says 30 miles usually takes about an hour before you stop for anything. Over 469 miles, that means more than fifteen hours of pure driving. Add overlooks, walks, meals, and fuel detours, and five days stops feeling slow. It feels correct.',
+          'This route runs north to south from Milepost 0 near Shenandoah National Park in Virginia to Milepost 469 by Cherokee and Great Smoky Mountains National Park in North Carolina. I would drive it that way. Virginia eases you in with farms and broad valleys; North Carolina slowly raises the drama until the final high ridges feel like a finale.',
+        ],
+      },
+      {
+        heading: 'Blue Ridge Parkway itinerary rules nobody should skip',
+        paragraphs: [
+          'First, think in mileposts, not street addresses. Small concrete markers count every mile from north to south, and the Park Service uses those numbers for overlooks, visitor centers, trails, closures, and access roads. Your phone is useful for reaching a gateway town, but less reliable once you are roaming between mileposts. Download offline maps, carry the official map, and write down the mileposts for your overnight stops.',
+          'Second, check the road, not just the weather app. Ice, snow, fog, construction, and storm damage can close individual sections, sometimes suddenly. The official [Blue Ridge Parkway road status page](https://www.nps.gov/blri/planyourvisit/roadclosures.htm) is the source to check before departure and again each morning. In December, I would not force this whole itinerary; winter closures make it unreliable. Late spring through fall is the realistic season for the full drive, with October beautiful but crowded.',
+          'Third, treat fuel and food as part of the route. There are no gas stations directly on the Parkway. You leave at an access road, fuel up in a nearby community, and return. Finally, remember the scale: the Park Service counts 382 overlooks. You cannot stop at all of them unless your five-day trip becomes a five-week residency.',
+        ],
+      },
+      {
+        heading: 'Day 1: Milepost 0 to Peaks of Otter — farms, river, and a proper first hike',
+        paragraphs: [
+          'Start early at Milepost 0 near Rockfish Gap, but do not confuse early with rushed. Humpback Rocks at Milepost 5.8 is the first real decision. The short summit path is famously steep, so be honest about your knees and morning energy. If you are fit, the view is a worthy opening statement. If you are not, the visitor center area and the 1890s mountain farm buildings give you cultural context without turning hour one into a fitness test.',
+          'The middle of the day is for small stops rather than one big conquest. Pull over when the valley opens, read a wayside sign, let the drive establish its rhythm. Around Milepost 63, the road drops toward the James River, the Parkway’s low point at just under 650 feet. You are not on one continuous alpine ridge; you are climbing and descending through different mountain worlds.',
+          'End at Peaks of Otter, Milepost 85.6, where Sharp Top rises above Abbott Lake. If energy remains, walk near the lake around sunset. If not, sit still. That is allowed too — arguably the entire point.',
+        ],
+      },
+      {
+        heading: 'Day 2: Peaks of Otter to Floyd — Roanoke views and music country',
+        paragraphs: [
+          'Day two covers roughly ninety miles to the Floyd or Meadows of Dan area. Roanoke is the practical midpoint: a real city close to the Parkway, useful for fuel, groceries, and lunch. It is tempting to skip urban errands because they break the mountain spell. Don’t. The southern half has fewer easy supply points, and a well-timed grocery stop can save a long evening detour.',
+          'Back on the ridge, resist turning every overlook into a photo production. Pick one or two where the light is doing something interesting, then keep moving. By Mabry Mill at Milepost 176, you will be ready to walk. The easy half-mile Mountain Industry Trail loops past the mill and related buildings; in summer and early fall, cultural demonstrations and mountain music can bring the place alive. Yes, it is popular. Yes, it still deserves your time.',
+          'Floyd is the right kind of overnight because it has personality without requiring a major detour. This is old-time and bluegrass country, not a decorative version invented for visitors. If there is live music while you are in town, go. A day of curves followed by a fiddle tune in a small room is one of the best combinations this road offers.',
+        ],
+      },
+      {
+        heading: 'Day 3: Floyd to Blowing Rock — the long middle day done properly',
+        paragraphs: [
+          'This is the biggest mileage day, around 118 Parkway miles, so start with a full tank and fewer heroic expectations. The Blue Ridge Music Center at Milepost 213 is the essential morning stop when it is open. Its museum explains how ballads, fiddles, banjos, gospel, and dance traditions moved through these mountains, and seasonal performances make the history feel present rather than embalmed. Even a short stop changes how you hear the region for the rest of the trip.',
+          'After crossing into North Carolina, curves tighten, valleys drop farther away, and the overlooks start stacking up. Many drivers now make the mistake of chasing every named attraction they saw online. Don’t. You still have two mountain days ahead. Choose Doughton Park or another quiet stretch for a picnic, then save your remaining attention for Moses H. Cone Memorial Park at Milepost 294.',
+          'Flat Top Manor and the estate’s carriage trails give you a gentler end to the day. If you only have an hour, walk near Bass Lake or stand on the porch and look across the designed landscape. Overnight in Blowing Rock or Boone. Blowing Rock is closer and prettier; Boone is larger and often more practical.',
+        ],
+      },
+      {
+        heading: 'Day 4: Blowing Rock to Asheville — viaducts, waterfalls, and high weather',
+        paragraphs: [
+          'Day four is only about ninety miles, but it can easily consume a full day. Begin with the Linn Cove Viaduct at Milepost 304, the 1,234-foot concrete bridge curling around Grandfather Mountain. It was the final piece needed to complete the Parkway and opened to the public in 1987. Driving across it is oddly brief; appreciate it from the overlooks or trail access instead. Walking on the viaduct itself is not allowed.',
+          'Linville Falls at Milepost 316 is the waterfall stop I would prioritize. The moderate Erwin’s View Trail is about 1.6 miles round trip and leads to several perspectives on the river entering the gorge. Some trails here have remained affected by Hurricane Helene damage, so check current conditions instead of trusting an old blog post. If an overlook is crowded, take the photograph, step aside, and let someone else have the edge.',
+          'In the afternoon, climb toward Craggy Gardens at Milepost 364. The landscape turns wind-bent and almost coastal in mood, with twisted trees, fog, and wide-open views when the clouds cooperate. Remember the elevation swing: the Parkway rises from under 650 feet at the James River to more than 6,000 feet south of Mount Pisgah, and temperatures can differ by 10 to 20 degrees Fahrenheit from the foothills. Bring the jacket even if Asheville feels warm.',
+        ],
+      },
+      {
+        heading: 'Day 5: Asheville to Cherokee — save enough wonder for the finale',
+        paragraphs: [
+          'The final eighty-five miles are not a victory lap. They are some of the highest and most memorable miles of the entire Blue Ridge Parkway road trip, which is why I do not schedule a long drive home on day five. Begin at the year-round Blue Ridge Parkway Visitor Center at Milepost 384 if you want maps, exhibits, or current ranger advice, then continue south.',
+          'Mount Pisgah, Graveyard Fields, and the overlooks around them can swallow a day by themselves. Graveyard Fields at Milepost 418.8 has a moderate 2.3-mile loop by a stream, but check conditions and arrive early; its popularity is deserved and its parking reflects that. If you are tired, choose one stop and do it well. I would rather sit quietly at Black Balsam for forty minutes than collect four blurry waterfall photos while thinking about the next parking space.',
+          'Waterrock Knob at Milepost 451.2 is the last great pause. The visitor center sits at 5,820 feet and is known for sunrise and sunset views across multiple mountain chains. If the sky is clear, give it time. Then descend toward Milepost 469 and Cherokee. You have not merely finished a drive; you have crossed a mountain region slowly enough to notice it changing.',
+        ],
+      },
+      {
+        heading: 'Where to sleep, what it costs, and what to drive',
+        paragraphs: [
+          'The Parkway itself has seasonal campgrounds and two lodges, while most conventional hotels sit in towns near access roads. NPS campgrounds generally operate May through late October, weather permitting, with individual sites listed at $30 per night. Reservations can open six months ahead through Recreation.gov, though some first-come inventory may exist. That is excellent value if you are equipped for it, but do not build a December plan around facilities that are closed for winter.',
+          'For hotels, prioritize location over luxury. You want to sleep near the Parkway, not forty minutes down a mountain road. Compare lodging around Bedford, Floyd or Meadows of Dan, Blowing Rock or Boone, Asheville, and Cherokee before locking dates, then [book hotels near each overnight stop](/hotels) with free cancellation where possible. Weather and construction can shift a day’s endpoint, and flexibility is worth more than a slightly nicer lobby.',
+          'Almost any reliable car can drive the Parkway in good conditions. You do not need a truck or SUV. You do need healthy brakes, decent tires, and a driver willing to go slowly. If you are flying in, [compare rental car options](/cars) with mountain driving in mind and skip the massive vehicle unless you truly need the space. Smaller cars are easier in overlook lots, less tiring on curves, and usually cheaper to fuel over a trip that can exceed 700 total miles once side trips are included.',
+        ],
+      },
+      {
+        heading: 'The mistakes that turn a beautiful drive into a chore',
+        paragraphs: [
+          'The first mistake is overbooking. A five-day Blue Ridge Parkway itinerary already requires discipline; trying to add every waterfall, brewery, zipline, cavern, and mountain town produces a trip measured in checkmarks rather than memories. Plan one anchor stop in the morning and one in the afternoon. Anything extra is a bonus, not a debt.',
+          'The second mistake is ignoring seasonal reality. Traffic is heaviest in June, July, August, and October, especially weekends and holidays. October color is spectacular, but everybody else knows that too. Weekdays are calmer, early starts matter, and a rigid nonrefundable itinerary is a bad idea. Spring can be glorious and muddy. Summer brings heat, humidity, and afternoon storms. Winter can close high sections for long periods, even when valley towns look mild.',
+          'The third mistake is treating the car as storage chaos. You will be in and out for jackets, water, cameras, snacks, and maps all day. A small bin, a cooler, a power bank, and a reachable rain layer matter more than most gadgets. Our [road-trip essentials collection](/store) covers the practical pieces, while the [winter road trip checklist](/blog/winter-road-trip-checklist) is worth reading near the cold season. The goal is not a trunk full of gear. It is never digging past three suitcases to find the one thing you need.',
+        ],
+      },
+      {
+        heading: 'Blue Ridge Parkway FAQ',
+        paragraphs: [
+          'How many days do you need for the Blue Ridge Parkway? You can drive the 469-mile road in two very long days, but I would not call that a good trip. Three days is possible with ruthless priorities. Five days is the comfortable minimum for major stops, short hikes, weather delays, and the pleasure of not racing daylight.',
+          'Is there an entrance fee? No. The National Park Service does not charge a fee to drive the Blue Ridge Parkway. Camping costs extra, and side-trip attractions may have their own fees.',
+          'Which direction is better? North to south gets my vote because the scenery generally builds toward the highest ridges in North Carolina. South to north is still wonderful if your starting point or onward plans make it easier.',
+          'Is the Parkway good in winter? Only with caution and flexibility. Ice and snow close sections, and shaded curves can stay frozen after nearby towns thaw. Check the official road status every morning and be willing to use lower-elevation alternate routes.',
+          'Can you do it in an RV? Yes, but large recreational vehicles need extra time on the winding road and must pay close attention to tunnel clearances, grades, parking limits, and seasonal services. A smaller RV or campervan will make the trip less stressful.',
+        ],
+      },
+    ],
+    bottomLine: 'Drive the Blue Ridge Parkway north to south in five days, budget roughly one hour for every 30 miles before stops, sleep close to the ridge, check road status every morning, and choose fewer stops so the best ones get your full attention. The road rewards patience more than any other quality.',
+  },
+  {
     slug: 'winter-road-trip-checklist',
     title: 'Winter Road Trip Checklist: What to Do Before Driving in Snow',
     excerpt: 'A real winter road trip checklist is more than tossing an ice scraper in the trunk. Here is the practical vehicle, route, emergency-kit, and driving plan I would use before any snowy highway trip in the US or Canada.',
