@@ -4,7 +4,7 @@ import { useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { FiMenu, FiX, FiPhone, FiMail } from 'react-icons/fi';
-import { FaPlane, FaHotel, FaCar, FaTaxi, FaUmbrellaBeach, FaMapMarkedAlt, FaShoppingBag } from 'react-icons/fa';
+import { FaPlane, FaHotel, FaCar, FaTaxi, FaUmbrellaBeach, FaMapMarkedAlt, FaShoppingBag, FaNewspaper } from 'react-icons/fa';
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -17,6 +17,7 @@ const Header = () => {
     { name: 'Tours', href: '/tours', icon: FaUmbrellaBeach },
     { name: 'Store', href: '/store', icon: FaShoppingBag },
     { name: 'Destinations', href: '/destinations', icon: FaMapMarkedAlt },
+    { name: 'Blog', href: '/blog', icon: FaNewspaper },
   ];
 
   return (

@@ -123,7 +123,9 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
 
       {/* Body */}
       <section className="py-12 bg-white">
-        <div className="container-custom max-w-3xl">
+        <div className="container-custom">
+          <div className="grid gap-12 lg:grid-cols-3">
+            <article className="lg:col-span-2">
           <p className="text-xl text-gray-700 leading-relaxed mb-10">{article.excerpt}</p>
 
           {article.sections?.map((section, i) => (
@@ -152,10 +154,87 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
             </div>
           )}
 
+          {/* End-of-article CTA */}
+          <div className="mt-12 rounded-2xl bg-gradient-to-r from-primary to-secondary p-8 text-white">
+            <h2 className="text-2xl font-bold">Ready to plan this trip?</h2>
+            <p className="mt-2 text-blue-100">
+              Compare flights, hotels, and car rentals in one place — or call us and a real travel specialist will help you build the itinerary.
+            </p>
+            <div className="mt-6 flex flex-wrap gap-4">
+              <Link href="/flights" className="px-6 py-3 bg-white text-primary font-semibold rounded-lg hover:shadow-lg transition-all">
+                Search flights
+              </Link>
+              <Link href="/hotels" className="px-6 py-3 bg-white/20 text-white font-semibold rounded-lg border border-white/40 hover:bg-white/30 transition-all">
+                Search hotels
+              </Link>
+              <a href="tel:+18009370173" className="px-6 py-3 bg-white/20 text-white font-semibold rounded-lg border border-white/40 hover:bg-white/30 transition-all">
+                Call +1 (800) 937-0173
+              </a>
+            </div>
+          </div>
+
           <div className="mt-12 pt-8 border-t">
             <Link href="/blog" className="text-primary font-semibold hover:underline">
               &larr; Back to all articles
             </Link>
+          </div>
+            </article>
+
+            {/* Sidebar */}
+            <aside className="lg:col-span-1">
+              <div className="sticky top-24 space-y-8">
+                <div className="rounded-2xl bg-gradient-to-br from-primary to-secondary p-6 text-white">
+                  <h2 className="text-lg font-bold">Plan your trip</h2>
+                  <p className="mt-2 text-sm text-blue-100">
+                    Flights, hotels, cars and tours — compare everything in one place.
+                  </p>
+                  <div className="mt-4 space-y-2">
+                    <Link href="/flights" className="block rounded-lg bg-white px-4 py-2.5 text-center text-sm font-semibold text-primary hover:shadow-lg transition-all">
+                      Search flights
+                    </Link>
+                    <Link href="/hotels" className="block rounded-lg bg-white/15 px-4 py-2.5 text-center text-sm font-semibold text-white border border-white/40 hover:bg-white/25 transition-all">
+                      Search hotels
+                    </Link>
+                    <Link href="/cars" className="block rounded-lg bg-white/15 px-4 py-2.5 text-center text-sm font-semibold text-white border border-white/40 hover:bg-white/25 transition-all">
+                      Rent a car
+                    </Link>
+                  </div>
+                  <a href="tel:+18009370173" className="mt-4 block text-center text-sm font-semibold text-white hover:text-blue-100 transition-colors">
+                    Prefer a human? Call +1 (800) 937-0173
+                  </a>
+                </div>
+
+                <div className="rounded-2xl border border-gray-200 bg-gray-50 p-6">
+                  <h2 className="text-lg font-bold">Keep reading</h2>
+                  <ul className="mt-4 space-y-4">
+                    {related.map((rel) => (
+                      <li key={rel.slug}>
+                        <Link href={`/blog/${rel.slug}`} className="group block">
+                          <p className="text-xs font-semibold uppercase tracking-wide text-primary">{rel.category}</p>
+                          <p className="mt-1 font-semibold leading-snug text-gray-800 group-hover:text-primary transition-colors">
+                            {rel.title}
+                          </p>
+                          <p className="mt-1 text-xs text-gray-500">{rel.readTime}</p>
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                  <Link href="/blog" className="mt-5 inline-block text-sm font-semibold text-primary hover:underline">
+                    All articles &rarr;
+                  </Link>
+                </div>
+
+                <div className="rounded-2xl border border-gray-200 p-6">
+                  <h2 className="text-lg font-bold">Travel services</h2>
+                  <ul className="mt-3 space-y-2 text-sm">
+                    <li><Link href="/tours" className="text-gray-700 hover:text-primary transition-colors">Tours &amp; experiences</Link></li>
+                    <li><Link href="/transfers" className="text-gray-700 hover:text-primary transition-colors">Airport transfers</Link></li>
+                    <li><Link href="/destinations" className="text-gray-700 hover:text-primary transition-colors">Destinations</Link></li>
+                    <li><Link href="/store" className="text-gray-700 hover:text-primary transition-colors">Travel store</Link></li>
+                  </ul>
+                </div>
+              </div>
+            </aside>
           </div>
         </div>
       </section>
