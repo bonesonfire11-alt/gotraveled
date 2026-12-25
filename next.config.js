@@ -29,6 +29,16 @@ const nextConfig = {
     NEXT_PUBLIC_SITE_URL: 'https://gotraveled.com',
     NEXT_PUBLIC_BOOKING_URL: 'https://book.gotraveled.com',
   },
+  async redirects() {
+    return [
+      {
+        source: '/:path*',
+        has: [{ type: 'host', value: 'www.gotraveled.com' }],
+        destination: 'https://gotraveled.com/:path*',
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [
       {
