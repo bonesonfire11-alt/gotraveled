@@ -20,6 +20,108 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    "slug": "yellowstone-road-trip-itinerary",
+    "title": "Yellowstone Road Trip Itinerary: 5 Days Without Rushing",
+    "excerpt": "A practical five-day Yellowstone road trip itinerary for summer 2027, with real driving times, entrance fees, lodging strategy, wildlife safety, seasonal road dates, and the mistakes that make first visits exhausting.",
+    "image": "/img/blog/yellowstone-road-trip-itinerary.jpg",
+    "category": "Road Trips",
+    "date": "December 26, 2026",
+    "readTime": "10 min",
+    "keywords": [
+      "Yellowstone road trip itinerary",
+      "5 day Yellowstone itinerary",
+      "Yellowstone driving guide",
+      "Yellowstone road trip planner",
+      "first time Yellowstone itinerary",
+      "Yellowstone Grand Loop road trip",
+      "Yellowstone summer 2027"
+    ],
+    "sections": [
+      {
+        "heading": "The minivan that thought Yellowstone was a one-day park",
+        "paragraphs": [
+          "The minivan in front of me at the West Entrance had bicycles on the back, a cooler strapped to the roof, and a driver holding a paper map like a treaty. Behind me, a woman told her teenager they had seven hours to see Yellowstone before dinner in Jackson. Seven hours. If you are searching for a Yellowstone road trip itinerary because everyone keeps calling the park a weekend stop, hear that as your warning.",
+          "Yellowstone covers nearly 3,500 square miles, mostly in Wyoming with small pieces in Montana and Idaho. Old Faithful and the Grand Canyon of the Yellowstone — two names that sit close together in trip notes — are roughly 50 road miles apart. Wildlife jams, road work, weather, and slow scenic driving can turn that short-looking distance into a meaningful part of the day.",
+          "Five days is the first trip length I recommend without apology. You will not see everything. This route gives the geysers, canyon, lake, wildlife valleys, and Mammoth Hot Springs enough breathing room to feel like places rather than items on a receipt. It assumes a summer or early-fall visit because most roads are closed to regular cars in winter."
+        ]
+      },
+      {
+        "heading": "Yellowstone road trip itinerary rules: season, passes, and expectations",
+        "paragraphs": [
+          "First, separate entering the park from moving around it. Yellowstone does not currently require a timed vehicle reservation, but it does require an entrance pass. The [official Yellowstone fee page](https://www.nps.gov/yell/planyourvisit/fees.htm) lists a private, non-commercial vehicle pass at $35 for seven consecutive days; children under 16 are free. As of the late-2026 fee schedule, non-US residents aged 16 and older pay an additional $100 per person unless admitted with an Annual or America the Beautiful Pass. If you enter through the south, Grand Teton charges separately.",
+          "Second, understand the calendar. Only the northern road from Gardiner through Mammoth and Tower toward Cooke City is generally open to regular vehicles year-round, weather permitting. Most other roads close from early November into spring. For 2027, the Park Service projects the West Entrance–Madison–Old Faithful–Norris–Canyon network to open April 16, the East Entrance route May 7, and the South Entrance–West Thumb–Old Faithful route May 14. Dates can move with snow, so check the [current park roads page](https://www.nps.gov/yell/planyourvisit/parkroads.htm).",
+          "Third, slow your mental speedometer. The maximum speed is generally 45 mph unless a lower limit is posted, and average times on the [official directions page](https://www.nps.gov/yell/planyourvisit/directions.htm) do not include bison standing in the road, construction, or everybody braking for a distant bear. GPS routing may miss seasonal closures. Download offline maps, but treat park signs and ranger advice as the final word."
+        ]
+      },
+      {
+        "heading": "Where to sleep: choose two bases, not five different hotels",
+        "paragraphs": [
+          "The classic mistake is changing beds every night because the map looks small. You will spend the trip packing, checking out, and re-learning parking lots. I would use two bases: one near Old Faithful or the West Entrance for geyser country, and one around Canyon, Gardiner, Cooke City, or Silver Gate for the northern half. Staying inside the park saves driving; staying outside usually gives more restaurants and room types.",
+          "Book early. The Park Service says in-park lodging fills quickly, and campsites are heavily reserved ahead. Published 2027 campground rates include Madison at $38 plus tax, Canyon at $45 plus tax, Mammoth at $25, and Fishing Bridge RV Park at $94 plus tax. Dates vary and can change. Beginning with the 2027 summer season, campground reservations are handled through Recreation.gov, not treated as a casual same-day plan.",
+          "If in-park rooms are gone, West Yellowstone is convenient for the first two nights, while Gardiner works well for Mammoth and the northern range. Cooke City and Silver Gate put you closer to Lamar Valley but have fewer services. Compare cancellable [hotels near Yellowstone’s entrance towns](/hotels), especially in June and September. If you are flying in, compare [rental cars](/cars) from Bozeman, Jackson, Idaho Falls, or Cody with the whole loop in mind rather than choosing only by airport price."
+        ]
+      },
+      {
+        "heading": "Day 1: West Entrance to Old Faithful — geysers on the park’s schedule",
+        "paragraphs": [
+          "Start through the West Entrance with fuel, water, lunch, and zero ambition to reach five landmarks before noon. The average drive is about 30 minutes from the entrance to Madison Junction, then 35 to 45 minutes from Madison to Old Faithful before delays. That sounds easy until the first elk jam, construction pilot car, or irresistible river view.",
+          "Treat Madison as a pause, not a conquest. The river valley often holds wildlife, but do not stop in the roadway because somebody ahead has done it. Use proper pullouts. If you reach Old Faithful before your room is ready, fine. The geyser is the main event, yet it is not a ride with a fixed boarding time.",
+          "Yellowstone’s 2026 resources handbook lists Old Faithful’s median interval as 102 minutes plus or minus 12, although individual intervals vary. Eruptions normally last 1.5 to 5 minutes and average about 130 feet high. Check the posted prediction at the visitor education center, lodges, or in the NPS app, then walk part of the Upper Geyser Basin. Castle, Grotto, Riverside, and Daisy are not supporting actors; they are why a two-hour wait stops feeling like waiting. Stay on the boardwalks — thin thermal crust and scalding water are unforgiving."
+        ]
+      },
+      {
+        "heading": "Day 2: Upper Geyser Basin, Grand Prismatic, and Norris",
+        "paragraphs": [
+          "Use the quiet morning properly. Walk farther into the Upper Geyser Basin before the midday crowd thickens, ideally after checking predictions for more than one geyser. Wind matters as much as the clock; steam can hide one eruption and reveal another. Do not rush back to the car just because you have seen the famous one.",
+          "Midday belongs to the Firehole area. At Midway Geyser Basin, Grand Prismatic Spring is enormous, intensely colored, and often crowded enough that parking becomes part of the experience. If the lot is hopeless, continue and return later rather than inventing a space on the shoulder. When conditions allow, the Fairy Falls trail access provides the higher view many visitors expect; the ground-level boardwalk is different — less postcard, more scale and steam.",
+          "In the afternoon, continue toward Norris Geyser Basin and give it more than the quick loop if you can. The basin feels restless in a way the polished Old Faithful area does not. Then head toward Canyon for the night. Do not also squeeze Yellowstone Lake into today unless you enjoy dinner with your patience fully snapped."
+        ]
+      },
+      {
+        "heading": "Day 3: Grand Canyon of the Yellowstone, Hayden Valley, and the lake",
+        "paragraphs": [
+          "The Grand Canyon of the Yellowstone deserves a real morning. The canyon runs roughly 20 miles, drops more than 1,000 feet in places, and widens from about 1,500 to 4,000 feet. Upper Falls plunges 109 feet. Lower Falls — the one most people picture — drops 308 feet. No single viewpoint shows both because the canyon bends between them, which is why the rim areas matter.",
+          "On the North Rim, choose Lookout Point, Grand View, or another overlook based on mobility and parking. The Brink of the Lower Falls trail is memorable but steep; do not treat it as a casual stroll in flip-flops. On the South Rim, Artist Point earns its fame.",
+          "After lunch, drive south toward Yellowstone Lake and West Thumb if you are sleeping around Grant Village or have daylight for the return. If you are based at Canyon, keep the lake segment shorter and leave energy for Hayden Valley near evening. Hayden is prime habitat, not a guaranteed safari. Sometimes the valley is empty except for light moving across grass. Sometimes a bison herd reorganizes traffic for forty minutes. Both are Yellowstone."
+        ]
+      },
+      {
+        "heading": "Day 4: Tower, Lamar Valley, and the northeast road",
+        "paragraphs": [
+          "Set the alarm. Lamar Valley rewards people who arrive near dawn, when many animals are feeding and the light still feels private. The Park Service identifies Lamar as a major summer area for bison and elk, with wolves and grizzly bears among the predators they attract. That does not mean you will see a wolf. It means you have a legitimate chance, especially with binoculars and the patience to scan rather than glance.",
+          "The distance rules are not decorative. Stay at least 100 yards from bears, wolves, and cougars, and at least 25 yards from bison, elk, and other animals. If an animal changes behavior because of you, you are too close. Bison injure more Yellowstone visitors than any other animal, largely because they look calm right up until they are not. Zoom with optics, not your feet.",
+          "After the wildlife window, visit the Tower area and Calcite Springs or simply sit beside the Lamar River. Now choose your overnight deliberately. Cooke City and Silver Gate keep you close for a second Lamar morning, but services are limited. Gardiner means more driving back west and north, yet positions you beautifully for Mammoth on day five. I prefer Gardiner unless wildlife watching is the entire point of the trip."
+        ]
+      },
+      {
+        "heading": "Day 5: Mammoth Hot Springs and the honest exit",
+        "paragraphs": [
+          "End at Mammoth Hot Springs instead of trying to repeat the greatest hits. The terraces look like mineral frosting — white, cream, rust, and sometimes bright microbial color depending on water flow and heat. Walk the boardwalks early if possible, and give any elk near buildings the same 25-yard buffer you would give them in a meadow.",
+          "If you stayed in Gardiner, the North Entrance to Mammoth average drive is only about 15 minutes. That convenience is why people overbook the final morning. Resist. Give the terraces two or three hours, visit the historic district if you enjoy park architecture, then leave space for the drive out. If you stayed near Cooke City, today begins with a much longer return across the northern road; do not pretend otherwise when choosing flight times.",
+          "The honest exit is part of the itinerary. A 3 p.m. flight after a final Lamar sunrise sounds heroic in a spreadsheet and miserable in a car. Keep the last night near your exit airport when the schedule is tight, or accept a slower departure day. Yellowstone has a way of inserting one last bison into your calculations."
+        ]
+      },
+      {
+        "heading": "Cost, packing, and driving mistakes that matter",
+        "paragraphs": [
+          "The controllable budget has five lines: park fees, lodging or camping, vehicle cost, fuel, and food. The entrance pass is easy. Camping can be comparatively cheap — $20 to $45 plus tax at many Yellowstone campgrounds in 2027, with Fishing Bridge RV Park much higher — while hotel rates fluctuate sharply by date and flexibility. Fuel requires math, not vibes: divide expected miles by miles per gallon, then multiply by the price you are actually seeing. Add at least 15 percent for detours and backtracking.",
+          "Pack for rapid weather changes even in July: a warm layer, rain shell, hat, sunscreen, refillable water bottles, snacks, binoculars, an offline or paper map, and shoes that can handle wet boardwalks. If you travel in the shoulder season, read our [winter road trip checklist](/blog/winter-road-trip-checklist) before assuming the season has ended. Considering a camper instead of hotels? Our [RV rental cost breakdown](/blog/rv-rental-cost) explains the real math.",
+          "The biggest driving mistakes are versions of disbelief. People do not believe 50 miles can consume half a day. They do not believe a clear road can close after a fast-moving storm. They do not believe the bored-looking bison in front of them is dangerous. Believe all three. Use pullouts, keep fuel in reserve, hydrate, and let the driver skip things without a family referendum."
+        ]
+      },
+      {
+        "heading": "Yellowstone road trip FAQ",
+        "paragraphs": [
+          "Is five days enough for Yellowstone? Yes, if you accept that enough is not everything. Five days allows major geyser basins, the canyon, lake country, Mammoth, and at least one serious wildlife morning. Three days is possible but compressed. Two days is a sampler, not a full road trip.",
+          "What is the best month for this Yellowstone road trip itinerary? For the full route, late June through September is the dependable window, though openings and services vary. July brings broad access and big crowds. September often brings cooler air, active wildlife, and more weather uncertainty.",
+          "Can you drive Yellowstone in winter? Regular vehicles can generally use the northern road between Gardiner, Mammoth, Tower Junction, and Cooke City, weather permitting. Most interior roads close to cars and open to regulated snowmobile and snowcoach travel in mid-December. This itinerary is not a winter car itinerary.",
+          "Do you need a reservation to enter Yellowstone? No timed entrance reservation is currently required, but you need an entrance pass. Lodging, campgrounds, tours, and some activities require advance planning, and summer campsites can disappear months ahead."
+        ]
+      }
+    ],
+    "bottomLine": "For a first Yellowstone road trip, plan five summer days, use two overnight bases, book lodging or campsites early, and judge every day by one or two major areas rather than mileage conquered. Old Faithful, the canyon, Lamar Valley, and Mammoth all reward time; the park punishes anyone who tries to outrun its distances."
+  },
+  {
     slug: 'rv-rental-cost',
     title: 'How Much Does It Cost to Rent an RV? Real 2026 Prices',
     excerpt: 'RV rental prices start around $50 to $200 a night for towables and often pass $250 for motorhomes, but mileage, fuel, insurance, kits, and campsites decide the real total.',
