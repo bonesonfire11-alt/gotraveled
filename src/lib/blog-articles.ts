@@ -20,6 +20,110 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    slug: 'pacific-coast-highway-itinerary',
+    title: 'Pacific Coast Highway Itinerary: 5 Days From San Francisco to Los Angeles',
+    excerpt: 'A realistic five-day Pacific Coast Highway road trip from San Francisco to Los Angeles, with closure warnings, Big Sur fees, Hearst Castle prices, overnight bases, and the mistakes that ruin the route.',
+    image: '/img/blog/pacific-coast-highway-itinerary.jpg',
+    category: 'Road Trips',
+    date: 'December 27, 2026',
+    readTime: '10 min',
+    keywords: ['Pacific Coast Highway itinerary', 'Pacific Coast Highway road trip', 'San Francisco to Los Angeles road trip', 'Highway 1 road trip itinerary', '5 day Pacific Coast Highway itinerary', 'Big Sur road trip', 'PCH road trip planner'],
+    sections: [
+      {
+        heading: 'The two-day fantasy at the Carmel coffee line',
+        paragraphs: [
+          'At 8:10 on a gray morning in Carmel, the couple ahead of me was arguing over a paper receipt like it had betrayed them. They had left San Francisco the previous afternoon and still expected to reach Los Angeles before dinner. When she asked whether Big Sur was just a quick scenic hour, I heard the question inside most searches for a Pacific Coast Highway itinerary: can we make this easier than it really is?',
+          'Not if you want it to be good. Highway 1 curves, climbs, drops back to the sea, and occasionally closes because the coastline itself is still moving. The drive can be done in two long days, but that version mostly proves you own a car.',
+          'Five days is the sweet spot for a first southbound trip. Sleep in Monterey, Cambria, Pismo Beach or San Luis Obispo, and Ventura before finishing in Los Angeles. Some days are short on paper. That is intentional; the point is giving the coast enough time to happen.',
+        ],
+      },
+      {
+        heading: 'Pacific Coast Highway itinerary reality check: closures, direction, and pace',
+        paragraphs: [
+          'Drive north to south if you can. Starting in San Francisco puts the ocean on your right, which makes scenic pullouts easier and keeps the passenger side facing the view. Northbound still works, but pulling out across traffic after every overlook gets old fast.',
+          'Now the part glossy itineraries skip: Highway 1 is not a guaranteed continuous ribbon. Caltrans\' [current Highway 1 road report](https://roads.dot.ca.gov/roadscell.php?roadnumber=1) is the authority, and it changes. On the December 26 report I checked, the central coast had several one-way control zones in Monterey County, while a landslide closure sat 4.4 miles north of the Los Angeles/Ventura county line. That does not mean cancel the trip. It means US 101 is sometimes part of a smart PCH road trip.',
+          'Check [Caltrans QuickMap](https://quickmap.dot.ca.gov/) the night before and again each morning. Do not let a navigation app reroute you blindly onto tiny mountain roads. When the coast is closed, take the official detour, keep the overnight plan if possible, and rejoin Highway 1 where it is legally open. Missing fifteen miles of pavement is annoying. Getting trapped after sunset is worse.',
+        ],
+      },
+      {
+        heading: 'Budget, lodging, and the rental-car decision',
+        paragraphs: [
+          'For a couple in a normal car, I would budget roughly $1,300 to $2,200 before food for five days, depending on season and rooms. Winter weekdays can be forgiving; summer weekends in Monterey, Big Sur, and Santa Barbara are not. Big Sur lodging is the emotional splurge, but an ordinary room there can cost like a big-city suite. I prefer sleeping in Cambria or Pismo where the math hurts less.',
+          'Compare cancellable [coastal hotels](/hotels) by overnight base rather than grabbing the first pretty room near the ocean. A compact or midsize car is ideal: easier on narrow pullouts, cheaper to fuel, and less stressful in Los Angeles. Use the [rental car comparison page](/cars) to check one-way pricing, and read the drop fee before trusting a low daily rate.',
+          'Fuel is usually the smallest major line in a normal car. At 500 miles and 30 mpg, even $5 fuel is only about $83. Lodging, one-way rental fees, parking, and attractions matter more. The cheapest itinerary is not the shortest one — it is the one without backtracking, panic bookings, or a final-night airport mistake. Write these lines down before booking:',
+        ],
+        list: [
+          'Four hotel nights: often $600 to $1,200 outside peak dates, more in summer.',
+          'One-way rental car: several hundred dollars for five days before taxes and any drop fee.',
+          'Big Sur day use: $10 per vehicle, with same-day access to other California state parks according to the [official Big Sur fee page](https://parks.ca.gov/?page_id=29838).',
+          'Hearst Castle: standard first tours are listed at $35 per adult and $18 per child aged 5-12.',
+          'Meals: picnic breakfasts and lunches can save $60 to $120 per day for two people.',
+        ],
+      },
+      {
+        heading: 'Day 1: San Francisco to Monterey — an easy start that saves your energy',
+        paragraphs: [
+          'Do not burn the first morning photographing the Golden Gate from six different parking lots. Pick one viewpoint, then get moving. The coastal run through Half Moon Bay and Santa Cruz is roughly 120 miles to Monterey depending on your exact starts and stops, but treat it as a half-day plus wandering. The road is not difficult; the temptation to stop every eleven minutes is.',
+          'Half Moon Bay is worth a leg stretch if the weather is clear. Santa Cruz is the better lunch pause if you want the classic boardwalk atmosphere, though it can feel more like a beach errand than a wilderness escape. My honest opinion: if you have limited time, do not build the day around amusement rides. The coast gets much better tomorrow.',
+          'Sleep in Monterey or Pacific Grove. Cannery Row is touristy, yes, but useful, walkable, and positioned well for an early start. If you arrive with daylight left, drive a little of the waterfront or sit near the bay instead of forcing the 17-Mile Drive into dusk. Tomorrow deserves a fresh driver.',
+        ],
+      },
+      {
+        heading: 'Day 2: Monterey, Carmel, and Big Sur to Cambria — the day you came for',
+        paragraphs: [
+          'This is the day people mean when they dream about a Highway 1 road trip. Start early, carry water and food, and fuel before you are deep into Big Sur. Carmel is polished almost to the point of comedy, but the approach to Point Lobos still feels like a curtain opening. Use proper pullouts; a photograph is not a reason to park half on the white line.',
+          'Bixby Creek Bridge is the postcard stop, and it can be crowded enough to feel strangely urban. Be patient or move on; the coastline is not a single bridge. Farther south, Big Sur state parks charge $10 per vehicle for day use, valid at other California state parks until closing that day. Cell service is extremely limited, so download maps before leaving Monterey.',
+          'Julia Pfeiffer Burns State Park, 37 miles south of Carmel, is famous for 80-foot McWay Falls. Here is the current catch: an emergency bridge stabilization project begins January 4, 2027 in the main parking area. The [park\'s official alert](https://www.parks.ca.gov/?Page_id=578) lists the McWay Falls overlook, Ewoldsen Trail, parking lot, and restrooms as closed from that date. Read the alert before promising anyone the waterfall.',
+          'You can sleep in Big Sur if the budget allows, but I would continue to Cambria. The Monterey-to-Cambria run is only around 135 miles, yet viewpoints, lunch, construction, and slow traffic fill the day. Cambria gives you dinner, easier lodging, and a saner position for Hearst Castle tomorrow.',
+        ],
+      },
+      {
+        heading: 'Day 3: Hearst Castle, elephant seals, and the softer run to Pismo Beach',
+        paragraphs: [
+          'Day three is deliberately gentler. Start at the elephant-seal viewing area near Piedras Blancas if conditions and timing cooperate, then decide whether Hearst Castle deserves half your day. I think it does for first-timers who enjoy architecture or weird American wealth stories. If crowds, stairs, and guided schedules sound miserable, skip it without guilt.',
+          'The [official Hearst Castle ticket page](https://hearstcastle.org/reserve/tour-hearst-castle/tour-tickets-pricing/) lists the Grand Rooms Tour at $35 for adults and $18 for children aged 5-12, with the same pricing for Upstairs Suites and Cottages & Kitchen. Prices include a $5.50 registration fee, and advance reservations are strongly recommended. Reservations can be made up to 60 days ahead. The Grand Rooms Tour is the sensible first visit because it covers the main social spaces without turning the day into an endurance event.',
+          'Afterward, continue through San Luis Obispo or settle in Pismo Beach. This is the night to do laundry, eat something uncomplicated, and stop performing road-trip heroics. If you reach Pismo by midafternoon, walk the pier area and let the trip breathe.',
+        ],
+      },
+      {
+        heading: 'Day 4: Pismo Beach to Santa Barbara and Ventura — give the coast room',
+        paragraphs: [
+          'The drive south from Pismo is less dramatic than Big Sur, but it is not filler. Highway 1 and US 101 braid together through farm country, rolling hills, and the long coastal bend toward Gaviota. Depending on whether you stop in Solvang, Santa Barbara, or both, expect roughly 100 to 120 miles to Ventura. Solvang is a strange little Danish-themed detour — fun if you embrace the kitsch, skippable if you hate tourist theater.',
+          'Santa Barbara earns its reputation. The courthouse views, waterfront, and low white-and-red skyline are genuinely pleasant, not just brochure filler. It is also expensive, busy, and much easier to enjoy when you are not circling for parking with hungry passengers. Choose one thing: courthouse, beach walk, or lunch. Trying to consume the whole town in ninety minutes is how road trips turn sour.',
+          'Sleep in Ventura rather than pushing into Los Angeles unless you have a compelling reason. Ventura positions you for the final coast segment without donating your evening to LA traffic. It is not glamorous. That is exactly why it works.',
+        ],
+      },
+      {
+        heading: 'Day 5: Malibu to Los Angeles — traffic is the final test',
+        paragraphs: [
+          'The last day looks short and behaves long. Ventura to central Los Angeles can be roughly 65 to 80 miles depending on your endpoint, but beach traffic, road work, incidents, and ordinary LA congestion can stretch it badly. If Highway 1 is open through the Malibu coast, take your time. If it is closed — as the December 26 Caltrans report showed near the Los Angeles/Ventura county line — use US 101 and stop pretending the detour is a moral failure.',
+          'Malibu is beautiful in flashes and frustrating in practice. Parking is scarce at the famous bits, and the road can feel like a scenic corridor threaded through private wealth. Point Dume, a beach pause, or a simple coffee stop is enough for most first-timers. You do not need to win Malibu.',
+          'End at Santa Monica if you want the classic pier finish, or continue toward your actual hotel before rush hour fully hardens. My strongest advice is not to schedule a same-evening flight out of LAX unless you enjoy stress as a hobby. Spend the final night in Los Angeles, return the car calmly, and let the trip end like a vacation instead of a logistics exam.',
+        ],
+      },
+      {
+        heading: 'Driving rules nobody should learn in Big Sur',
+        paragraphs: [
+          'First, treat fuel and food as part of navigation. Services thin out through Big Sur, prices rise, and cell coverage can vanish exactly when someone wants to search for lunch. Fill up in Monterey or Carmel, carry water, and keep a real snack reserve.',
+          'Second, know your vehicle. Tour buses and RVs are not permitted in the parking lots at Andrew Molera and Julia Pfeiffer Burns state parks; vehicles over 22 feet are not permitted in the Julia Pfeiffer Burns lot. If you are dreaming about doing this route in a motorhome, read our [RV rental cost breakdown](/blog/rv-rental-cost) and price the stress along with the rental. A big rig can do parts of the coast, but it is not the relaxed default choice.',
+          'Third, respect weather. Winter storms can trigger slides; summer fog can erase the view you drove six hours to see. Before a cold-season departure, use our [winter road trip checklist](/blog/winter-road-trip-checklist) even if snow is not in the forecast. Rain, darkness, fatigue, and cliff-edge impatience are a bad combination.',
+          'Finally, let faster traffic pass. Use turnouts, do not stop in active lanes, and never assume the driver behind you is as enchanted by the scenery as you are.',
+        ],
+      },
+      {
+        heading: 'Pacific Coast Highway road trip FAQ',
+        paragraphs: [
+          'Is five days enough for a Pacific Coast Highway road trip? Yes. It allows scenic stops, one major attraction such as Hearst Castle, and sane overnight bases without turning the drive into a race. Three days is compressed. Seven is better if you want long hikes or extra time in Monterey and Santa Barbara.',
+          'Is it better to drive the PCH north or south? Southbound is usually better because the ocean side is on your right. That means easier pullouts and less crossing traffic. Northbound works if flights or rental pricing make it necessary.',
+          'Is Highway 1 dangerous? It is not inherently reckless, but it demands attention. Curves, cliffs, fog, cyclists, construction, and distracted visitors are real. Drive rested, use pullouts, obey closure signs, and avoid unfamiliar mountain shortcuts.',
+          'Can you do this Pacific Coast Highway itinerary in winter? Often yes, but winter is when landslides and storm closures become more likely. Check Caltrans the night before and the morning of each driving day, and build slack for a US 101 detour.',
+          'Do you need a reservation for Big Sur? Not simply to drive through, but campgrounds, lodging, park activities, and Hearst Castle tours can require or benefit from advance reservations. Check individual park alerts because closures can affect parking, trails, restrooms, and viewpoints.',
+        ],
+      },
+    ],
+    bottomLine: 'The best Pacific Coast Highway itinerary is five unhurried days from San Francisco to Los Angeles: Monterey first, Big Sur early on day two, Cambria or Pismo for value, Ventura before the final push, and Caltrans checked every morning. The coast rewards flexibility and punishes rigid spreadsheets. Plan the bases, hold the details loosely, and let Highway 1 be slower than the map claims.',
+  },
+  {
     "slug": "yellowstone-road-trip-itinerary",
     "title": "Yellowstone Road Trip Itinerary: 5 Days Without Rushing",
     "excerpt": "A practical five-day Yellowstone road trip itinerary for summer 2027, with real driving times, entrance fees, lodging strategy, wildlife safety, seasonal road dates, and the mistakes that make first visits exhausting.",
