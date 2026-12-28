@@ -3,6 +3,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { FaPlane, FaHotel, FaShieldAlt, FaSuitcase } from 'react-icons/fa';
 import DealAlert from '@/components/DealAlert';
+import TicketsCTA from '@/components/TicketsCTA';
 
 export const metadata: Metadata = {
   title: 'Bali Travel Guide 2026 - Where to Stay, Costs, Itineraries & Tips | GoTraveled',
@@ -360,6 +361,7 @@ export default function BaliPage() {
             {/* Deal alert capture */}
       <section className="py-12 bg-gradient-accent text-white">
         <div className="container-custom max-w-2xl">
+          <TicketsCTA city="bali" />
           <DealAlert destination="Bali" />
         </div>
       </section>

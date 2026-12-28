@@ -12,6 +12,7 @@ const Footer = () => {
       { name: 'Car Rentals', href: '/cars' },
       { name: 'Airport Transfers', href: '/transfers' },
       { name: 'Tours & Activities', href: '/tours' },
+      { name: 'All Travel Resources', href: '/resources' },
     ],
     destinations: [
       { name: 'Dubai', href: '/destinations/dubai' },
@@ -23,6 +24,7 @@ const Footer = () => {
     company: [
       { name: 'About Us', href: '/about' },
       { name: 'Blog', href: '/blog' },
+      { name: 'Flight Deals', href: '/deals' },
       { name: 'Contact', href: '/contact' },
       { name: 'Affiliate Disclosure', href: '/affiliate-disclosure' },
       { name: 'Privacy Policy', href: '/privacy' },

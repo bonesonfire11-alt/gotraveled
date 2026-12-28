@@ -3,6 +3,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { FaPlane, FaHotel, FaShieldAlt, FaSuitcase } from 'react-icons/fa';
 import DealAlert from '@/components/DealAlert';
+import TicketsCTA from '@/components/TicketsCTA';
 
 export const metadata: Metadata = {
   title: 'Thailand Travel Guide 2026 - Bangkok, Chiang Mai, Islands, Costs & Tips | GoTraveled',
@@ -343,6 +344,7 @@ export default function ThailandPage() {
             {/* Deal alert capture */}
       <section className="py-12 bg-gradient-accent text-white">
         <div className="container-custom max-w-2xl">
+          <TicketsCTA city="thailand" />
           <DealAlert destination="Thailand" />
         </div>
       </section>
