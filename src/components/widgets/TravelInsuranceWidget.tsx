@@ -36,29 +36,29 @@ export default function TravelInsuranceWidget() {
       </div>
 
       <div className="space-y-3">
-        {/* World Nomads */}
+        {/* VisitorsCoverage — comparison marketplace, swap in tracked link once the Travelpayouts program auto-connects */}
         <a
-          href="https://www.worldnomads.com/?affiliateCode=gotraveled&utm_source=gotraveled&utm_medium=affiliate"
+          href="https://www.visitorscoverage.com/"
           target="_blank"
-          rel="noopener noreferrer sponsored"
+          rel="noopener noreferrer"
           className="block w-full bg-gradient-to-r from-green-600 to-green-700 text-white font-bold py-4 px-6 rounded-lg hover:shadow-xl transform hover:scale-105 transition-all text-center"
         >
-          Get Quote from World Nomads →
+          Compare Quotes on VisitorsCoverage →
         </a>
 
-        {/* SafetyWing */}
+        {/* Insubuy — same upgrade path */}
         <a
-          href="https://safetywing.com/?referenceID=gotraveled&utm_source=gotraveled&utm_medium=affiliate"
+          href="https://www.insubuy.com/"
           target="_blank"
-          rel="noopener noreferrer sponsored"
+          rel="noopener noreferrer"
           className="block w-full bg-gradient-to-r from-blue-600 to-blue-700 text-white font-bold py-4 px-6 rounded-lg hover:shadow-xl transform hover:scale-105 transition-all text-center"
         >
-          Get Quote from SafetyWing →
+          Compare Plans on Insubuy →
         </a>
       </div>
 
       <p className="text-xs text-gray-500 text-center mt-4">
-        Prices from $40/month. Compare quotes to find the best coverage for your trip.
+        Both are comparison marketplaces — one quote compares multiple insurers in about 5 minutes. Prices typically run $1-5 per travel day depending on age, destination, and coverage level.
       </p>
     </div>
   );

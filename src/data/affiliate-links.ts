@@ -22,6 +22,10 @@ export const AFFILIATE_LINKS = {
   airhelp: 'https://airhelp.tpx.lu/VgNuZO5E',
   welcomePickups: 'https://tpx.lu/yZccr5UO',
   getrentacar: 'https://getrentacar.tpx.lu/DTP5kERx',
+  discovercars: 'https://discovercars.tpx.lu/jVRgH4gR',
+  economybookings: 'https://economybookings.tpx.lu/GeHiQwJu',
+  saily: 'https://saily.tpx.lu/a4rYriPN',
+  kiwi: 'https://kiwi.tpx.lu/P82UGx3o',
 } as const;
 
 // Booking.com affiliate id used across hotel deep links
