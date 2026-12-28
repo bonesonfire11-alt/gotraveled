@@ -20,6 +20,91 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+  "slug": "best-esim-international-travel",
+  "title": "Best eSIM for International Travel in 2026: Yesim vs Airalo vs GigSky, Honestly Compared",
+  "excerpt": "An honest eSIM comparison for international travel covering real per-GB prices, coverage gaps, unlimited plan catches, and which provider actually fits which kind of trip.",
+  "image": "/img/blog/best-esim-international-travel.jpg",
+  "category": "Travel Tips",
+  "date": "December 28, 2026",
+  "readTime": "10 min",
+  "keywords": [
+    "best esim for international travel",
+    "yesim vs airalo",
+    "international esim comparison",
+    "travel esim 2026",
+    "esim for europe travel",
+    "cheap international data"
+  ],
+  "sections": [
+    {
+      "heading": "The $312 roaming bill that started this comparison",
+      "paragraphs": [
+        "A friend came home from nine days in Portugal last spring to a $312 roaming charge. She had done everything her carrier's website technically allowed — an international day pass she forgot to activate on day three, a second pass that renewed at midnight whether she used it or not, and one catastrophic afternoon of streaming kids' videos in a rental car on hotel Wi-Fi that turned out not to be hotel Wi-Fi. The bill was not a mistake. It was the business model.",
+        "Travel eSIMs end this particular scam, and by 2026 the market is finally mature enough that the question is no longer whether to use one but which one. I have spent the past year testing the big names across Europe, Japan, and Southeast Asia — measuring what you actually pay per gigabyte, where coverage quietly disappears, and what the word 'unlimited' really means in each provider's fine print.",
+        "Three names keep winning the comparisons that matter: Yesim, Airalo, and GigSky. This article links to all three through affiliate partnerships — it costs you nothing and the prices below come from their published plan pages in late December 2026, checked across independent comparison trackers. I will tell you exactly where each one falls short, including the one I personally use most."
+      ]
+    },
+    {
+      "heading": "What an eSIM actually is (and the 60-second check before you buy)",
+      "paragraphs": [
+        "An eSIM is a digital SIM card baked into your phone. Instead of hunting for a SIM card shop in an airport arrivals hall, you buy a data plan online, scan a QR code, and your phone connects to a local network the moment the plane lands. No physical card, no paperclip tray surgery, no tiny plastic rectangle lost in a hotel carpet.",
+        "Before anything else, two checks. First, your phone must support eSIM — every iPhone since the XS, most Samsung Galaxy phones since the S20, and Google Pixels since the 3 do. Second, and this is the one that bites people: your phone must be carrier-unlocked. A phone still being paid off on an AT&T or Verizon installment plan is usually locked, and a locked phone refuses every eSIM you buy it. Check in your carrier's app before you spend a dollar.",
+        "The setup ritual that saves grief: install and activate the eSIM at home on Wi-Fi the night before you fly. The eSIM only starts working when it connects to a network in the destination country, but the installation itself needs internet. Doing it at home means you land with data already working instead of juggling airport Wi-Fi portals with luggage on your arm."
+      ]
+    },
+    {
+      "heading": "Yesim: the value pick, with one coverage caveat",
+      "paragraphs": [
+        "[Yesim](https://yesim.tpx.lu/EnjNbyOC) is a Swiss provider that has quietly become the price leader in most of the comparisons that count. The numbers as of mid-December 2026: a Europe-wide 1 GB plan costs $2.75 with 30 days of validity — rivals typically sell 1 GB for $4-5 with only 3-7 days. Scale up and the gap holds: 10 GB for $17.60 and 20 GB for $24.20 across 33 European countries, all valid 30 days. For heavy users, the global 80 GB plan valid an entire year at $119.90 works out to $1.50 per GB, the lowest per-GB rate any independent tracker currently records.",
+        "The unlimited plans deserve a careful read because Yesim does something unusual: no daily cap, but a constant speed throttle of roughly 5-10 Mbps. That is fast enough for maps, messaging, video calls, and standard-definition streaming. It is not fast enough for uploading large files or 4K streaming, and it will never get faster no matter how good the local network is. Whether this is a dealbreaker depends entirely on what you do online.",
+        "The honest criticism: coverage granularity. Yesim's Europe plan covers 33 countries but excludes Turkey and most of the Balkans — a problem if your itinerary includes Croatia's neighbors or a Istanbul layover done properly. And while Yesim sells pay-as-you-go credit and virtual numbers, the app pushes these extras hard enough that checkout requires attention. [Check Yesim's current plans](https://yesim.tpx.lu/EnjNbyOC) — pricing shifts monthly, usually downward."
+      ]
+    },
+    {
+      "heading": "Airalo: the biggest catalog, middle of the price pack",
+      "paragraphs": [
+        "[Airalo](https://airalo.tpx.lu/fiC7fc89) is the oldest and largest eSIM marketplace — the one most people mean when they say 'just get an eSIM.' Its real advantage is coverage breadth: country plans for over 200 countries and regions, plus the Discover global plan covering 130 countries in one purchase. If your trip strings together Thailand, Vietnam, and Singapore, or crosses half of Europe by train, one Airalo global plan (20 GB valid a full year for roughly $40) beats buying three country-specific plans from anyone.",
+        "The pricing sits in the middle. Airalo's 1 GB Europe plan costs $4 but only lasts 3 days — half the data generosity of Yesim at a third of the validity. A 5 GB plan runs about $15-17 for 15 days. For a week in Japan, the numbers work out to roughly $10 for 5 GB — competitive but rarely the cheapest in any single comparison. You pay a small premium for the polish: the app is the best in the business, activation is genuinely foolproof, and support actually responds.",
+        "The honest criticism: those short validity windows on small plans are a trap for light users. A 3-day, 1 GB plan sounds adequate for a weekend trip until you realize day four starts at breakfast and you are navigating to the airport on expired data. Always buy validity with headroom. Also note that Airalo's unlimited plans cap you at 3 GB of full-speed data per day before throttling — fine for normal use, useless for hotspot-heavy workdays. [See Airalo's plans](https://airalo.tpx.lu/fiC7fc89) for your specific destination."
+      ]
+    },
+    {
+      "heading": "GigSky: the coverage and unlimited specialist",
+      "paragraphs": [
+        "[GigSky](https://gigsky.tpx.lu/DNHw89G4) is the least-known of the three and the most interesting for certain trips. Two genuine differentiators: coverage in places the others skip — its Europe footprint reaches 45 countries and territories including the Balkan states Yesim excludes — and plans designed for cruise passengers, mixing land and maritime coverage in ways nobody else bothers with. If your trip involves a ferry-heavy Greek island hop or an actual cruise, GigSky is the only serious option.",
+        "For unlimited data, GigSky is currently the price-performance winner: a 7-day unlimited Europe plan runs about $20.82 with 3.5 GB per day at full speed before throttling — more full-speed daily data than Airalo's equivalent at a lower price. Fixed-data pricing is competitive too: 1 GB plans start around $2.99 in markets like Japan, and heavy-use regional plans drop below $0.55 per GB in parts of Asia.",
+        "The honest criticism: validity periods are shorter and stranger. Several cheap GigSky plans expire in 7 days where competitors give 30, and the plan catalog is organized confusingly enough that comparing like-for-like takes effort. The app is functional but a generation behind Airalo's polish. And a fixed-data warning that applies everywhere: some GigSky country plans price higher per GB than buying two separate smaller plans, so do the arithmetic before assuming bigger is cheaper. [Compare GigSky's plans](https://gigsky.tpx.lu/DNHw89G4) against your actual itinerary."
+      ]
+    },
+    {
+      "heading": "The head-to-head numbers that matter",
+      "paragraphs": [
+        "Comparing like-for-like Europe plans as of mid-December 2026. One gigabyte: Yesim $2.75 (30 days), GigSky $3.59 (7 days), Airalo $4.00 (3 days). Five gigabytes: Yesim $10.56, GigSky $13.49, Airalo $15. Ten gigabytes: Yesim $17.60, Airalo $20, GigSky $21.59. The pattern is consistent — Yesim cheapest at every tier, Airalo middle, GigSky varying but competitive when validity matters less than coverage.",
+        "For unlimited weekly plans the ranking inverts: GigSky $20.82 (3.5 GB/day full speed), Airalo $25 (3 GB/day), Yesim $26.95 (throttled to 5-10 Mbps constantly but never daily-capped). The right choice depends on your usage shape. Steady moderate use — maps, messages, some video — favors Yesim's never-expiring full-speed-free approach. Bursty heavy use — morning video uploads, afternoon hotspot work — favors GigSky's bigger daily full-speed bucket.",
+        "One number matters more than all of these, though: what your home carrier charges to roam. Verizon and AT&T international day passes run $10-12 per day — $70-84 for a week, more than any unlimited eSIM plan above. T-Mobile's free roaming throttles to speeds that make maps painful. Even the most expensive eSIM option above beats every default carrier arrangement, which is why the real question is never whether to buy a travel eSIM."
+      ]
+    },
+    {
+      "heading": "Which one for which trip",
+      "paragraphs": [
+        "A week or two in mainstream Europe — France, Italy, Spain, Germany: [Yesim](https://yesim.tpx.lu/EnjNbyOC). Cheapest at every data tier and 30-day validity means no expiry anxiety. The exception: itineraries including Turkey, the Balkans, or heavy hotspot work, where you should price [GigSky](https://gigsky.tpx.lu/DNHw89G4) instead.",
+        "Multi-country Asia or a round-the-world string: [Airalo](https://airalo.tpx.lu/fiC7fc89). The 130-country Discover plan means one purchase, one installation, and no reinstalling at every border. The per-GB premium is real but small, and the simplicity of one eSIM across a complicated itinerary is worth a few dollars.",
+        "Cruises, Balkans road trips, heavy remote-work hotspotting: [GigSky](https://gigsky.tpx.lu/DNHw89G4), full stop. The cruise coverage is unique, the Balkans inclusion solves a real routing problem, and the unlimited daily full-speed allowance is the most generous.",
+        "And a note for road trippers specifically, since cross-border driving is where eSIMs shine brightest: driving from the US into Canada or Mexico, or crossing five European countries in a week, your phone switches networks at every border automatically. No SIM swapping in rental car parking lots, no coverage gaps at the exact moment you need directions in a new country. Pair this with the [offline maps guide](/blog/offline-maps-road-trip) — downloaded maps plus an eSIM backup is the belt-and-suspenders setup that has never once failed me."
+      ]
+    },
+    {
+      "heading": "The mistakes that waste eSIM money",
+      "paragraphs": [
+        "Buying too much data is the most common one. A week of normal travel use — maps, messaging, social media, some music streaming — consumes roughly 3-5 GB. Video streaming and hotspot work multiply that, but most travelers buy double what they need 'just in case' and use a third of it. Check your current monthly usage in your phone settings before deciding; your travel usage is almost always lower because you are busy looking at things.",
+        "Activating wrong is the second. The eSIM QR code installs the plan but does not start it — validity begins when the eSIM first connects to a supported network, usually on arrival. Where people err is enabling data roaming on the eSIM before departure (fine, it just waits) or forgetting to switch their primary line's data roaming OFF. That second mistake is how you get a $312 bill while also owning a perfectly good eSIM. In your phone's cellular settings, the home line's data roaming goes off the moment the plane doors close.",
+        "Finally, the dual-SIM confusion: keep your home SIM active for calls and texts — banks still text verification codes to your number — but set the eSIM as the data line. Both can coexist; that is the entire point. iPhones label this clearly under Cellular > Cellular Data. Android varies but the setting always exists. Five minutes of configuration at home saves the arrival-hall scramble."
+      ]
+    }
+  ],
+  "bottomLine": "Any travel eSIM beats carrier roaming by a wide margin. For most Europe trips Yesim is the cheapest at every data tier with generous 30-day validity. Airalo's 130-country global plan is the pick for multi-country itineraries where simplicity matters. GigSky wins for cruises, the Balkans, and unlimited data with the most full-speed daily allowance. Install before departure, turn off your home line's data roaming, and buy less data than you think you need."
+},
+  {
   "slug": "road-trip-essentials-packing-list",
   "title": "Road Trip Essentials: The Packing List That Actually Earns Its Space in the Car",
   "excerpt": "A field-tested road trip essentials packing list covering car organization, hydration, comfort, safety, and the gear mistakes that only reveal themselves six hours from home.",

@@ -24,7 +24,7 @@ function renderLinkedText(text: string): ReactNode {
 
     nodes.push(
       href.startsWith('http') ? (
-        <a key={key} href={href} target="_blank" rel="noopener noreferrer" className={className}>
+        <a key={key} href={href} target="_blank" rel="noopener noreferrer sponsored" className={className}>
           {label}
         </a>
       ) : (
