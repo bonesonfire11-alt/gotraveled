@@ -56,7 +56,7 @@ const Header = () => {
                 alt="GoTraveled - Your Travel Companion" 
                 width={150} 
                 height={45}
-                className="h-10 w-auto object-contain transition-transform group-hover:scale-105"
+                className="h-9 w-auto object-contain transition-transform group-hover:scale-105"
                 priority
               />
             </Link>
@@ -69,9 +69,9 @@ const Header = () => {
                   <Link
                     key={item.name}
                     href={item.href}
-                    className="flex items-center space-x-2 px-4 py-2 text-gray-700 hover:text-primary hover:bg-blue-50 rounded-lg font-medium transition-all duration-200 group"
+                    className="flex items-center space-x-1.5 px-2 xl:px-3 py-2 text-sm xl:text-base text-gray-700 hover:text-primary hover:bg-blue-50 rounded-lg font-medium transition-all duration-200 group"
                   >
-                    <Icon className="text-lg group-hover:scale-110 transition-transform" />
+                    <Icon className="hidden xl:inline-block text-lg group-hover:scale-110 transition-transform" />
                     <span>{item.name}</span>
                   </Link>
                 );
@@ -80,7 +80,7 @@ const Header = () => {
 
             {/* Right Side - Contact */}
             <div className="hidden lg:flex items-center space-x-3">
-              <Link href="/contact" className="px-6 py-2.5 bg-gradient-to-r from-primary to-secondary text-white font-semibold rounded-lg hover:shadow-xl transform hover:scale-105 transition-all duration-200">
+              <Link href="/contact" className="px-4 py-2.5 bg-gradient-to-r from-primary to-secondary text-white font-semibold rounded-lg hover:shadow-xl transform hover:scale-105 transition-all duration-200 whitespace-nowrap">
                 Contact Us
               </Link>
             </div>
