@@ -65,7 +65,7 @@ const FlightSearchWidget = () => {
 
   if (hasError) {
     return (
-      <div className="bg-blue-50 border-2 border-blue-200 rounded-xl p-8 text-center">
+      <div className="bg-sand border-2 border-blue-200 rounded-xl p-8 text-center">
         <h3 className="text-xl font-bold mb-4 text-gray-800">Search Flights</h3>
         <p className="text-gray-600 mb-6">
           Use our direct flight search to find the best deals from hundreds of airlines worldwide.
@@ -85,7 +85,7 @@ const FlightSearchWidget = () => {
   return (
     <div className="relative min-h-[450px]">
       {isLoading && (
-        <div className="absolute inset-0 flex items-center justify-center bg-gray-50 rounded-lg">
+        <div className="absolute inset-0 flex items-center justify-center bg-cream rounded-lg">
           <div className="text-center">
             <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-blue-600 mx-auto mb-4"></div>
             <p className="text-gray-600">Loading flight search widget...</p>

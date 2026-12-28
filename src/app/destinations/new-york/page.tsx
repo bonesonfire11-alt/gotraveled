@@ -70,7 +70,7 @@ export default function NewYorkPage() {
       </section>
 
       {/* Top Attractions */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-cream">
         <div className="container-custom">
           <h2 className="section-title text-center">Must-See Attractions</h2>
           <div className="grid md:grid-cols-2 gap-8 mt-8">
@@ -93,14 +93,14 @@ export default function NewYorkPage() {
       <section className="py-16 bg-white">
         <div className="container-custom">
           <h2 className="section-title text-center">Find Hotels in New York</h2>
-          <div className="bg-gray-50 rounded-xl shadow-lg p-8 max-w-4xl mx-auto">
+          <div className="bg-cream rounded-xl shadow-lg p-8 max-w-4xl mx-auto">
             <HotelWidget />
           </div>
         </div>
       </section>
 
       {/* Tours */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-cream">
         <div className="container-custom">
           <h2 className="section-title text-center">Book Tours & Activities</h2>
           <ToursWidget city="New York" partnerId="250882" />
@@ -112,28 +112,28 @@ export default function NewYorkPage() {
         <div className="container-custom max-w-4xl">
           <h2 className="section-title">NYC Travel Tips</h2>
           <div className="grid md:grid-cols-2 gap-6 mt-8">
-            <div className="bg-blue-50 p-6 rounded-xl">
+            <div className="bg-sand p-6 rounded-xl">
               <h3 className="text-xl font-bold mb-3">Best Time to Visit</h3>
               <p className="text-gray-700">
                 April-June and September-November offer pleasant weather and fewer crowds. 
                 Winter is magical with holiday decorations but cold. Summer is hot and crowded.
               </p>
             </div>
-            <div className="bg-blue-50 p-6 rounded-xl">
+            <div className="bg-sand p-6 rounded-xl">
               <h3 className="text-xl font-bold mb-3">Getting Around</h3>
               <p className="text-gray-700">
                 Subway is fastest and cheapest ($2.90/ride). Get a MetroCard for unlimited rides. 
                 Taxis and Uber available everywhere. Walking is great for exploring neighborhoods.
               </p>
             </div>
-            <div className="bg-blue-50 p-6 rounded-xl">
+            <div className="bg-sand p-6 rounded-xl">
               <h3 className="text-xl font-bold mb-3">Budget Tips</h3>
               <p className="text-gray-700">
                 Many museums have "pay what you wish" hours. Walk the High Line and Brooklyn Bridge for free. 
                 Eat at food trucks and pizza joints. Stay in Brooklyn or Queens for cheaper hotels.
               </p>
             </div>
-            <div className="bg-blue-50 p-6 rounded-xl">
+            <div className="bg-sand p-6 rounded-xl">
               <h3 className="text-xl font-bold mb-3">Safety</h3>
               <p className="text-gray-700">
                 NYC is safe but stay alert. Keep valuables secure in crowded areas. 

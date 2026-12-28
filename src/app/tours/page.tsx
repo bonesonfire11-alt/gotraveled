@@ -172,7 +172,7 @@ export default function ToursPage() {
       </section>
 
       {/* Popular Regions */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-cream">
         <div className="container-custom">
           <h2 className="section-title text-center">Popular Regions in India</h2>
           <p className="section-subtitle text-center">Explore diverse landscapes and rich cultural heritage</p>
@@ -353,7 +353,7 @@ export default function ToursPage() {
             Discover thousands of tours, activities, and experiences powered by GetYourGuide
           </p>
           <div className="max-w-7xl mx-auto">
-            <div className="bg-gray-50 rounded-xl shadow-lg p-6">
+            <div className="bg-cream rounded-xl shadow-lg p-6">
               <GetYourGuideWidget />
             </div>
           </div>
@@ -361,7 +361,7 @@ export default function ToursPage() {
       </section>
 
       {/* Booking Tips */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-cream">
         <div className="container-custom">
           <h2 className="section-title text-center">Tour Booking Tips</h2>
           <div className="grid md:grid-cols-2 gap-8 mt-8 max-w-4xl mx-auto">

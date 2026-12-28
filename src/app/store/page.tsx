@@ -35,7 +35,7 @@ export default function StorePage() {
             className="object-cover"
             priority
           />
-          <div className="absolute inset-0 bg-gradient-to-br from-primary/90 via-secondary/85 to-accent/90"></div>
+          <div className="absolute inset-0 bg-gradient-to-b from-ink/80 via-ink/55 to-ink/85"></div>
         </div>
         <div className="container-custom relative">
           <div className="max-w-3xl mx-auto text-center">
@@ -43,7 +43,7 @@ export default function StorePage() {
             <h1 className="text-4xl md:text-5xl font-bold mb-4">
               Travel Store
             </h1>
-            <p className="text-xl mb-8 text-blue-100">
+            <p className="text-xl mb-8 text-white/70">
               Curated selection of best-selling travel gear, luggage, and accessories
             </p>
             <div className="flex items-center justify-center space-x-4 text-sm">
@@ -51,9 +51,9 @@ export default function StorePage() {
                 <FaAmazon className="text-2xl" />
                 <span>Amazon Prices</span>
               </div>
-              <span className="text-blue-300">•</span>
+              <span className="text-white/40">•</span>
               <div>⭐ Top Rated Products</div>
-              <span className="text-blue-300">•</span>
+              <span className="text-white/40">•</span>
               <div>🚚 Fast Shipping</div>
             </div>
           </div>
@@ -61,7 +61,7 @@ export default function StorePage() {
       </section>
 
       {/* Shop by Category */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-cream">
         <div className="container-custom">
           <h2 className="section-title text-center">Shop by Category</h2>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 mt-8">
@@ -69,7 +69,7 @@ export default function StorePage() {
               <Link
                 key={category.name}
                 href={category.href}
-                className="bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition-all duration-200 text-center group hover:bg-blue-50"
+                className="bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition-all duration-200 text-center group hover:bg-ink/5"
               >
                 <div className="text-5xl mb-4 transform group-hover:scale-110 transition-transform">
                   {category.icon}
@@ -105,7 +105,7 @@ export default function StorePage() {
       </section>
 
       {/* Why Shop With Us */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-cream">
         <div className="container-custom">
           <h2 className="section-title text-center">Why Shop Our Travel Store?</h2>
 
@@ -141,7 +141,7 @@ export default function StorePage() {
       <section className="py-16 bg-gradient-to-r from-primary to-secondary text-white">
         <div className="container-custom text-center">
           <h2 className="text-3xl font-bold mb-4">Need Help Choosing?</h2>
-          <p className="text-xl text-blue-100 mb-8 max-w-2xl mx-auto">
+          <p className="text-xl text-white/70 mb-8 max-w-2xl mx-auto">
             Check out our comprehensive travel gear guides and packing lists to find exactly what you need for your trip.
           </p>
           <div className="flex flex-wrap gap-4 justify-center">

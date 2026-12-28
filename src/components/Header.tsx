@@ -106,7 +106,7 @@ const Header = () => {
                     <Link
                       key={item.name}
                       href={item.href}
-                      className="flex items-center space-x-3 px-4 py-3 text-gray-700 hover:bg-blue-50 hover:text-primary rounded-lg font-medium transition-colors"
+                      className="flex items-center space-x-3 px-4 py-3 text-gray-700 hover:bg-ink/5 hover:text-primary rounded-lg font-medium transition-colors"
                       onClick={() => setIsMenuOpen(false)}
                     >
                       <Icon className="text-lg" />

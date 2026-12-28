@@ -166,8 +166,8 @@ export default function HotelCityAutocomplete({ value, onChange, placeholder, la
             <div
               key={`${result.name}-${index}`}
               onClick={() => handleSuggestionClick(result)}
-              className={`px-4 py-3 cursor-pointer border-b border-gray-100 hover:bg-blue-50 transition-colors ${
-                index === selectedIndex ? 'bg-blue-50' : ''
+              className={`px-4 py-3 cursor-pointer border-b border-gray-100 hover:bg-ink/5 transition-colors ${
+                index === selectedIndex ? 'bg-sand' : ''
               }`}
             >
               <div className="flex items-center gap-3">

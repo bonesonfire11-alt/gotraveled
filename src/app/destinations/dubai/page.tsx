@@ -55,7 +55,7 @@ export default function DubaiPage() {
       </section>
 
       {/* Find Flights */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-cream">
         <div className="container-custom">
           <h2 className="section-title text-center">Find Cheap Flights to Dubai</h2>
           <p className="section-subtitle text-center">
@@ -193,7 +193,7 @@ export default function DubaiPage() {
       </section>
 
       {/* Best Hotels */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-cream">
         <div className="container-custom">
           <h2 className="section-title text-center">Find the Best Hotels in Dubai</h2>
           <p className="section-subtitle text-center">
@@ -212,14 +212,14 @@ export default function DubaiPage() {
           <p className="section-subtitle text-center">
             Pre-book reliable airport pickup from Dubai International Airport
           </p>
-          <div className="bg-gray-50 rounded-xl shadow-lg p-8">
+          <div className="bg-cream rounded-xl shadow-lg p-8">
             <TaxiWidget />
           </div>
         </div>
       </section>
 
       {/* Travel Tips */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-cream">
         <div className="container-custom">
           <h2 className="section-title">Essential Dubai Travel Tips</h2>
           
@@ -284,7 +284,7 @@ export default function DubaiPage() {
           <h2 className="section-title">Dubai Budget Guide</h2>
           
           <div className="space-y-6 mt-8">
-            <div className="bg-blue-50 p-6 rounded-xl">
+            <div className="bg-sand p-6 rounded-xl">
               <h3 className="text-xl font-bold mb-3">Budget Travel ($50-100/day)</h3>
               <ul className="list-disc list-inside space-y-2 text-gray-700">
                 <li>Budget hotel or hostel: $30-50</li>
@@ -294,7 +294,7 @@ export default function DubaiPage() {
               </ul>
             </div>
 
-            <div className="bg-blue-50 p-6 rounded-xl">
+            <div className="bg-sand p-6 rounded-xl">
               <h3 className="text-xl font-bold mb-3">Mid-Range Travel ($150-300/day)</h3>
               <ul className="list-disc list-inside space-y-2 text-gray-700">
                 <li>3-4 star hotel: $80-150</li>
@@ -304,7 +304,7 @@ export default function DubaiPage() {
               </ul>
             </div>
 
-            <div className="bg-blue-50 p-6 rounded-xl">
+            <div className="bg-sand p-6 rounded-xl">
               <h3 className="text-xl font-bold mb-3">Luxury Travel ($400+/day)</h3>
               <ul className="list-disc list-inside space-y-2 text-gray-700">
                 <li>5-star hotel or resort: $250-500+</li>

@@ -106,7 +106,7 @@ export default function InsurancePage() {
       </section>
 
       {/* Get Quote Widget */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-cream">
         <div className="container-custom max-w-4xl">
           <TravelInsuranceWidget />
         </div>
@@ -135,7 +135,7 @@ export default function InsurancePage() {
       </section>
 
       {/* Coverage Types */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-cream">
         <div className="container-custom">
           <h2 className="section-title text-center">What's Covered?</h2>
           <p className="section-subtitle text-center">
@@ -257,35 +257,35 @@ export default function InsurancePage() {
           <h2 className="section-title text-center">Frequently Asked Questions</h2>
           
           <div className="space-y-6 mt-8">
-            <div className="bg-gray-50 p-6 rounded-xl">
+            <div className="bg-cream p-6 rounded-xl">
               <h3 className="font-bold text-lg mb-2 text-gray-800">When should I buy travel insurance?</h3>
               <p className="text-gray-700">
                 Buy as soon as you book your trip to get maximum coverage. Some benefits like pre-existing condition coverage require you to buy within 14-21 days of your initial trip deposit.
               </p>
             </div>
 
-            <div className="bg-gray-50 p-6 rounded-xl">
+            <div className="bg-cream p-6 rounded-xl">
               <h3 className="font-bold text-lg mb-2 text-gray-800">How much does travel insurance cost?</h3>
               <p className="text-gray-700">
                 Typically 4-10% of your total trip cost. For a $3,000 trip, expect to pay $120-$300 depending on coverage level, age, and destination.
               </p>
             </div>
 
-            <div className="bg-gray-50 p-6 rounded-xl">
+            <div className="bg-cream p-6 rounded-xl">
               <h3 className="font-bold text-lg mb-2 text-gray-800">Does travel insurance cover COVID-19?</h3>
               <p className="text-gray-700">
                 Most policies now cover COVID-19 related trip cancellations and medical expenses. Check specific policy details as coverage varies by provider.
               </p>
             </div>
 
-            <div className="bg-gray-50 p-6 rounded-xl">
+            <div className="bg-cream p-6 rounded-xl">
               <h3 className="font-bold text-lg mb-2 text-gray-800">Can I buy insurance after I've started my trip?</h3>
               <p className="text-gray-700">
                 Some providers offer "already traveling" plans, but coverage is limited. It's always best to buy before you depart for full protection.
               </p>
             </div>
 
-            <div className="bg-gray-50 p-6 rounded-xl">
+            <div className="bg-cream p-6 rounded-xl">
               <h3 className="font-bold text-lg mb-2 text-gray-800">What's not covered by travel insurance?</h3>
               <p className="text-gray-700">
                 Typically excluded: pre-existing medical conditions (unless waived), extreme sports without adventure coverage, travel to high-risk countries, alcohol/drug-related incidents, and intentional self-harm.

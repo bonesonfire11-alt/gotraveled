@@ -53,7 +53,7 @@ export default function InternationalToursPage() {
         </div>
       </section>
 
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-cream">
         <div className="container-custom">
           <h2 className="section-title text-center">Explore More Tours</h2>
           <ToursWidget city="International" partnerId="250882" />

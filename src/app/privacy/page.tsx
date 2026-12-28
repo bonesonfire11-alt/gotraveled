@@ -117,7 +117,7 @@ export default function PrivacyPage() {
               privacy@gotraveled.com
             </p>
 
-            <div className="bg-blue-50 p-6 rounded-xl mt-8">
+            <div className="bg-sand p-6 rounded-xl mt-8">
               <p className="text-gray-800">
                 <strong>Email:</strong> privacy@gotraveled.com<br />
                 <strong>Website:</strong> https://gotraveled.com

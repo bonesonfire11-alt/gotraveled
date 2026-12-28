@@ -66,7 +66,7 @@ function TransferSearchContent() {
       {/* Search Results */}
       <div className="container-custom py-8">
         <div className="bg-white rounded-xl shadow-2xl overflow-hidden">
-          <div ref={containerRef} className="min-h-[800px] flex items-center justify-center bg-gray-50">
+          <div ref={containerRef} className="min-h-[800px] flex items-center justify-center bg-cream">
             <div className="text-center py-12">
               <div className="animate-spin rounded-full h-16 w-16 border-b-4 border-orange-600 mx-auto mb-6"></div>
               <p className="text-gray-700 font-semibold text-lg">Searching transfers...</p>
@@ -98,7 +98,7 @@ function TransferSearchContent() {
 export default function BookTransfersPage() {
   return (
     <Suspense fallback={
-      <div className="min-h-screen bg-gray-50 flex items-center justify-center">
+      <div className="min-h-screen bg-cream flex items-center justify-center">
         <div className="text-center">
           <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-primary mx-auto mb-4"></div>
           <p className="text-gray-600">Loading...</p>

@@ -133,7 +133,7 @@ const FlightDealsWidget = () => {
             </div>
           </div>
           
-          <div className="bg-blue-50 rounded-lg p-4 mb-4">
+          <div className="bg-sand rounded-lg p-4 mb-4">
             <p className="text-sm text-gray-600 mb-1">Round Trip from</p>
             <p className="text-3xl font-bold text-blue-600">
               ${deal.price}

@@ -83,17 +83,17 @@ export default function KatraTourPage() {
       <section className="py-16 bg-white">
         <div className="container-custom max-w-6xl">
           <div className="grid md:grid-cols-3 gap-8 mb-12">
-            <div className="text-center p-6 bg-blue-50 rounded-xl">
+            <div className="text-center p-6 bg-sand rounded-xl">
               <div className="text-4xl mb-3">⏱️</div>
               <h3 className="font-bold text-lg mb-2">Best Duration</h3>
               <p className="text-gray-700">2-3 Days</p>
             </div>
-            <div className="text-center p-6 bg-blue-50 rounded-xl">
+            <div className="text-center p-6 bg-sand rounded-xl">
               <div className="text-4xl mb-3">🌡️</div>
               <h3 className="font-bold text-lg mb-2">Best Time</h3>
               <p className="text-gray-700">March-October</p>
             </div>
-            <div className="text-center p-6 bg-blue-50 rounded-xl">
+            <div className="text-center p-6 bg-sand rounded-xl">
               <div className="text-4xl mb-3">✈️</div>
               <h3 className="font-bold text-lg mb-2">Nearest Airport</h3>
               <p className="text-gray-700">Jammu (50 km)</p>
@@ -117,7 +117,7 @@ export default function KatraTourPage() {
         </div>
       </section>
 
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-cream">
         <div className="container-custom">
           <h2 className="text-4xl font-bold text-center mb-12">Popular Places to Visit</h2>
           <div className="grid md:grid-cols-2 gap-8">
@@ -155,7 +155,7 @@ export default function KatraTourPage() {
         </div>
       </section>
 
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-cream">
         <div className="container-custom max-w-4xl">
           <h2 className="text-4xl font-bold text-center mb-12">Important Information</h2>
           <div className="grid md:grid-cols-2 gap-6">
@@ -200,7 +200,7 @@ export default function KatraTourPage() {
         </div>
       </section>
 
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-cream">
         <div className="container-custom">
           <h2 className="text-4xl font-bold text-center mb-12">Other Destinations in Jammu & Kashmir</h2>
           <div className="grid md:grid-cols-4 gap-6">

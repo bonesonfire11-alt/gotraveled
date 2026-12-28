@@ -146,8 +146,8 @@ export default function AirportAutocomplete({ value, onChange, placeholder, labe
             <div
               key={airport.code}
               onClick={() => handleSuggestionClick(airport)}
-              className={`px-4 py-3 cursor-pointer border-b border-gray-100 hover:bg-blue-50 transition-colors ${
-                index === selectedIndex ? 'bg-blue-50' : ''
+              className={`px-4 py-3 cursor-pointer border-b border-gray-100 hover:bg-ink/5 transition-colors ${
+                index === selectedIndex ? 'bg-sand' : ''
               }`}
             >
               <div className="flex items-center justify-between">

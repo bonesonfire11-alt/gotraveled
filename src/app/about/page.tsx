@@ -61,25 +61,25 @@ export default function AboutPage() {
 
             <h2 className="text-3xl font-bold mb-6 mt-12">Why Choose GoTraveled?</h2>
             <div className="grid md:grid-cols-2 gap-6 mb-6">
-              <div className="bg-blue-50 p-6 rounded-xl">
+              <div className="bg-sand p-6 rounded-xl">
                 <h3 className="text-xl font-bold mb-3 text-primary">Best Price Guarantee</h3>
                 <p className="text-gray-700">
                   We compare prices from hundreds of providers to ensure you get the best deal every time.
                 </p>
               </div>
-              <div className="bg-blue-50 p-6 rounded-xl">
+              <div className="bg-sand p-6 rounded-xl">
                 <h3 className="text-xl font-bold mb-3 text-primary">Easy to Use</h3>
                 <p className="text-gray-700">
                   Our user-friendly platform makes it simple to search, compare, and book your travel.
                 </p>
               </div>
-              <div className="bg-blue-50 p-6 rounded-xl">
+              <div className="bg-sand p-6 rounded-xl">
                 <h3 className="text-xl font-bold mb-3 text-primary">Trusted Partners</h3>
                 <p className="text-gray-700">
                   We work with reputable travel providers to ensure quality and reliability.
                 </p>
               </div>
-              <div className="bg-blue-50 p-6 rounded-xl">
+              <div className="bg-sand p-6 rounded-xl">
                 <h3 className="text-xl font-bold mb-3 text-primary">24/7 Support</h3>
                 <p className="text-gray-700">
                   Our customer support team is always available to help with your travel needs.

@@ -50,7 +50,7 @@ export default function BlogPage() {
       </section>
 
       {/* Featured Article */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-cream">
         <div className="container-custom">
           <h2 className="text-2xl font-bold mb-8">Featured Article</h2>
           <Link href={`/blog/${articles[0].slug}`} className="card group overflow-hidden grid md:grid-cols-2">
@@ -105,7 +105,7 @@ export default function BlogPage() {
                   />
                 </div>
                 <div className="p-6">
-                  <span className="bg-blue-50 text-primary px-3 py-1 rounded-full text-sm font-semibold">
+                  <span className="bg-sand text-primary px-3 py-1 rounded-full text-sm font-semibold">
                     {article.category}
                   </span>
                   <h3 className="text-xl font-bold mt-3 mb-2 group-hover:text-primary transition-colors">
@@ -142,7 +142,7 @@ export default function BlogPage() {
               placeholder="Enter your email"
               className="flex-1 px-6 py-4 rounded-lg text-gray-900 focus:outline-none focus:ring-2 focus:ring-white"
             />
-            <button className="bg-white text-primary px-8 py-4 rounded-lg font-semibold hover:bg-blue-50 transition-colors">
+            <button className="bg-white text-primary px-8 py-4 rounded-lg font-semibold hover:bg-ink/5 transition-colors">
               Subscribe
             </button>
           </div>

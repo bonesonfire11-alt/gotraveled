@@ -40,7 +40,7 @@ function ThankYouContent() {
           {content.message}
         </p>
 
-        <div className="bg-blue-50 rounded-xl p-6 mb-8">
+        <div className="bg-sand rounded-xl p-6 mb-8">
           <h3 className="font-bold text-lg mb-3 text-gray-800">What happens next?</h3>
           <ul className="text-left space-y-3 text-gray-700">
             <li className="flex items-start gap-3">

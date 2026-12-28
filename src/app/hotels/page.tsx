@@ -64,7 +64,7 @@ export default function HotelsPage() {
             className="object-cover"
             priority
           />
-          <div className="absolute inset-0 bg-gradient-to-br from-primary/90 via-secondary/85 to-accent/90"></div>
+          <div className="absolute inset-0 bg-gradient-to-b from-ink/80 via-ink/55 to-ink/85"></div>
         </div>
         <div className="container-custom relative">
           <div className="text-center">
@@ -79,7 +79,7 @@ export default function HotelsPage() {
       </section>
 
       {/* Hotel Search Widget */}
-      <section id="search-section" className="py-16 bg-gray-50">
+      <section id="search-section" className="py-16 bg-cream">
         <div className="container-custom">
           <div className="bg-white rounded-xl shadow-lg p-8">
             <HotelWidget />
@@ -119,7 +119,7 @@ export default function HotelsPage() {
                   <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
                   <div className="absolute bottom-0 left-0 right-0 p-6">
                     <h3 className="text-2xl font-bold text-white">{destination.city}</h3>
-                    <p className="text-blue-200">{destination.hotels} hotels</p>
+                    <p className="text-white/60">{destination.hotels} hotels</p>
                   </div>
                 </div>
               </div>
@@ -129,7 +129,7 @@ export default function HotelsPage() {
       </section>
 
       {/* Hotel Categories */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-cream">
         <div className="container-custom">
           <h2 className="section-title text-center">Hotel Categories</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-8">
@@ -168,7 +168,7 @@ export default function HotelsPage() {
         <div className="container-custom">
           <h2 className="section-title text-center">Hotel Booking Tips</h2>
           <div className="max-w-4xl mx-auto mt-8 space-y-6">
-            <div className="bg-blue-50 p-6 rounded-xl">
+            <div className="bg-sand p-6 rounded-xl">
               <h3 className="text-xl font-bold mb-3 text-primary">
                 1. Compare Multiple Booking Sites
               </h3>
@@ -178,7 +178,7 @@ export default function HotelsPage() {
               </p>
             </div>
 
-            <div className="bg-blue-50 p-6 rounded-xl">
+            <div className="bg-sand p-6 rounded-xl">
               <h3 className="text-xl font-bold mb-3 text-primary">
                 2. Check Cancellation Policies
               </h3>
@@ -189,7 +189,7 @@ export default function HotelsPage() {
               </p>
             </div>
 
-            <div className="bg-blue-50 p-6 rounded-xl">
+            <div className="bg-sand p-6 rounded-xl">
               <h3 className="text-xl font-bold mb-3 text-primary">
                 3. Read Recent Reviews
               </h3>
@@ -200,7 +200,7 @@ export default function HotelsPage() {
               </p>
             </div>
 
-            <div className="bg-blue-50 p-6 rounded-xl">
+            <div className="bg-sand p-6 rounded-xl">
               <h3 className="text-xl font-bold mb-3 text-primary">
                 4. Consider Location Carefully
               </h3>

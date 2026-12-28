@@ -4,7 +4,7 @@ import { amazonUrl, type StoreProduct } from '@/data/store-products';
 
 export default function ProductCard({ product }: { product: StoreProduct }) {
   return (
-    <div className="bg-white rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden flex flex-col">
+    <div className="card flex flex-col">
       <div className="relative h-64 bg-white">
         <div className="absolute top-3 right-3 bg-yellow-400 text-gray-900 px-3 py-1 rounded-full text-sm font-bold z-10">
           ⭐ {product.rating}
@@ -51,7 +51,7 @@ export default function ProductCard({ product }: { product: StoreProduct }) {
             href={amazonUrl(product.asin)}
             target="_blank"
             rel="noopener noreferrer sponsored"
-            className="block w-full bg-gradient-to-r from-yellow-400 to-yellow-500 text-gray-900 font-bold py-3 px-4 rounded-lg hover:shadow-lg transform hover:scale-105 transition-all duration-200 text-center"
+            className="block w-full bg-[#ffbe3c] text-ink font-bold py-3 px-4 rounded-full hover:bg-accent hover:shadow-lg transition-all duration-300 text-center"
           >
             <FaAmazon className="inline mr-2 text-xl" />
             Buy on Amazon

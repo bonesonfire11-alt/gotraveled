@@ -72,7 +72,7 @@ export default function AffiliateDisclosurePage() {
               our users.
             </p>
 
-            <div className="bg-blue-50 p-6 rounded-xl mt-8">
+            <div className="bg-sand p-6 rounded-xl mt-8">
               <p className="text-gray-800">
                 <strong>Contact Us:</strong> If you have questions about this disclosure or our 
                 affiliate practices, please email us at support@gotraveled.com

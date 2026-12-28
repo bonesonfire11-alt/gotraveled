@@ -72,7 +72,7 @@ export default function DestinationsPage() {
             className="object-cover"
             priority
           />
-          <div className="absolute inset-0 bg-gradient-to-br from-primary/90 via-secondary/85 to-accent/90"></div>
+          <div className="absolute inset-0 bg-gradient-to-b from-ink/80 via-ink/55 to-ink/85"></div>
         </div>
         <div className="container-custom relative">
           <div className="text-center">
@@ -106,7 +106,7 @@ export default function DestinationsPage() {
                   <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
                   <div className="absolute bottom-0 left-0 p-6 text-white">
                     <h2 className="text-3xl font-bold mb-1">{destination.name}</h2>
-                    <p className="text-blue-200">{destination.country}</p>
+                    <p className="text-white/60">{destination.country}</p>
                   </div>
                 </div>
                 <div className="p-6">
@@ -115,7 +115,7 @@ export default function DestinationsPage() {
                     {destination.highlights.map((highlight) => (
                       <span
                         key={highlight}
-                        className="bg-blue-50 text-primary px-3 py-1 rounded-full text-sm font-medium"
+                        className="bg-sand text-primary px-3 py-1 rounded-full text-sm font-medium"
                       >
                         {highlight}
                       </span>
@@ -132,7 +132,7 @@ export default function DestinationsPage() {
       </section>
 
       {/* Why Travel */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-cream">
         <div className="container-custom">
           <h2 className="section-title text-center">Why Travel With GoTraveled?</h2>
           <div className="grid md:grid-cols-3 gap-8 mt-8">

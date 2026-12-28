@@ -164,7 +164,7 @@ export default function AffiliatePartnersPage() {
             </div>
             <div className="text-sm">Pending Applications</div>
           </div>
-          <div className="bg-blue-500 text-white p-6 rounded-xl">
+          <div className="bg-sand0 text-white p-6 rounded-xl">
             <div className="text-3xl font-bold mb-2">
               {affiliates.length}
             </div>
@@ -246,7 +246,7 @@ export default function AffiliatePartnersPage() {
                   </div>
                 </div>
 
-                <p className="text-sm text-gray-700 mb-4 bg-blue-50 p-3 rounded">
+                <p className="text-sm text-gray-700 mb-4 bg-sand p-3 rounded">
                   <strong>Notes:</strong> {affiliate.notes}
                 </p>
 
@@ -282,7 +282,7 @@ export default function AffiliatePartnersPage() {
           <h2 className="text-2xl font-bold mb-6">Action Items</h2>
           <div className="space-y-4">
             {actionItems.map((item, idx) => (
-              <div key={idx} className="border-l-4 border-blue-500 pl-4 py-3 bg-gray-50 rounded-r">
+              <div key={idx} className="border-l-4 border-blue-500 pl-4 py-3 bg-cream rounded-r">
                 <div className="flex items-start justify-between">
                   <div className="flex-1">
                     <div className="flex items-center gap-3 mb-2">
@@ -307,7 +307,7 @@ export default function AffiliatePartnersPage() {
           <h2 className="text-2xl font-bold mb-6">Code Files to Update</h2>
           <div className="space-y-4">
             {fileLocations.map((file, idx) => (
-              <div key={idx} className="bg-gray-50 p-4 rounded-lg">
+              <div key={idx} className="bg-cream p-4 rounded-lg">
                 <div className="font-mono text-sm text-blue-600 mb-2">{file.file}</div>
                 <div className="text-sm text-gray-700 mb-2"><strong>Purpose:</strong> {file.purpose}</div>
                 <div className="text-sm text-gray-600"><strong>Action:</strong> {file.action}</div>

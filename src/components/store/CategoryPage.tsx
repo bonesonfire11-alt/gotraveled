@@ -23,17 +23,17 @@ export default function CategoryPage({ title, subtitle, category, guideTitle, gu
       {/* Header */}
       <section className="bg-gradient-to-r from-primary to-secondary text-white py-12">
         <div className="container-custom">
-          <Link href="/store" className="text-blue-100 hover:text-white mb-4 inline-block">
+          <Link href="/store" className="text-white/70 hover:text-white mb-4 inline-block">
             ← Back to Store
           </Link>
           <h1 className="text-3xl md:text-4xl font-bold mb-4">{title}</h1>
-          <p className="text-xl text-blue-100">{subtitle}</p>
+          <p className="text-xl text-white/70">{subtitle}</p>
         </div>
       </section>
 
       {/* Buying Guide */}
       {guideTitle && guideTips && (
-        <section className="py-8 bg-blue-50">
+        <section className="py-8 bg-sand">
           <div className="container-custom">
             <div className="bg-white rounded-xl p-6 shadow-md">
               <h2 className="text-2xl font-bold mb-4">🎯 {guideTitle}</h2>

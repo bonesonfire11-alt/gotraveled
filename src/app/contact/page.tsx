@@ -65,7 +65,7 @@ Sent from GoTraveled Contact Form
             className="object-cover"
             priority
           />
-          <div className="absolute inset-0 bg-gradient-to-br from-primary/90 via-secondary/85 to-accent/90"></div>
+          <div className="absolute inset-0 bg-gradient-to-b from-ink/80 via-ink/55 to-ink/85"></div>
         </div>
         <div className="container-custom relative">
           <div className="text-center">
@@ -202,7 +202,7 @@ Sent from GoTraveled Contact Form
                 </div>
               </div>
 
-              <div className="mt-8 bg-blue-50 p-6 rounded-xl">
+              <div className="mt-8 bg-sand p-6 rounded-xl">
                 <h3 className="font-bold mb-3">FAQ</h3>
                 <p className="text-gray-700 mb-2">
                   Before reaching out, you might find answers to common questions in our FAQ section.
@@ -217,7 +217,7 @@ Sent from GoTraveled Contact Form
       </section>
 
       {/* Business Hours */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-cream">
         <div className="container-custom">
           <h2 className="text-3xl font-bold text-center mb-8">Customer Support Hours</h2>
           <div className="max-w-2xl mx-auto bg-white rounded-xl shadow-md p-8">

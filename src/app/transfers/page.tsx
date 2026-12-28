@@ -42,7 +42,7 @@ export default function TransfersPage() {
             className="object-cover"
             priority
           />
-          <div className="absolute inset-0 bg-gradient-to-br from-primary/90 via-secondary/85 to-accent/90"></div>
+          <div className="absolute inset-0 bg-gradient-to-b from-ink/80 via-ink/55 to-ink/85"></div>
         </div>
         <div className="container-custom relative">
           <div className="text-center">
@@ -57,7 +57,7 @@ export default function TransfersPage() {
       </section>
 
       {/* Transfer Search Widget */}
-      <section id="booking-section" className="py-16 bg-gray-50">
+      <section id="booking-section" className="py-16 bg-cream">
         <div className="container-custom">
           <div className="bg-white rounded-xl shadow-lg p-8">
             <h2 className="text-2xl font-bold mb-6 text-center">Book Your Airport Transfer</h2>
@@ -105,7 +105,7 @@ export default function TransfersPage() {
       </section>
 
       {/* Popular Airport Routes */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-cream">
         <div className="container-custom">
           <h2 className="section-title text-center">Popular Airport Routes</h2>
           <p className="section-subtitle text-center">
@@ -141,7 +141,7 @@ export default function TransfersPage() {
             Browse and book from thousands of transfer options worldwide
           </p>
           <div className="max-w-6xl mx-auto">
-            <div className="bg-gray-50 rounded-xl shadow-lg p-6">
+            <div className="bg-cream rounded-xl shadow-lg p-6">
               <TransferBookingWidget />
             </div>
           </div>
@@ -149,7 +149,7 @@ export default function TransfersPage() {
       </section>
 
       {/* Service Types */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-cream">
         <div className="container-custom">
           <h2 className="section-title text-center">Choose Your Transfer Type</h2>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mt-8">
@@ -192,7 +192,7 @@ export default function TransfersPage() {
             See what our customers say about their transfer experience
           </p>
           <div className="max-w-6xl mx-auto">
-            <div className="bg-gray-50 rounded-xl shadow-lg p-6">
+            <div className="bg-cream rounded-xl shadow-lg p-6">
               <TransferReviewsWidget />
             </div>
           </div>
@@ -200,7 +200,7 @@ export default function TransfersPage() {
       </section>
 
       {/* Travel Tips */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-cream">
         <div className="container-custom">
           <h2 className="section-title text-center">Airport Transfer Tips</h2>
           <div className="max-w-4xl mx-auto mt-8 space-y-6">

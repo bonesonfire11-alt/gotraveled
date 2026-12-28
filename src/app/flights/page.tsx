@@ -33,7 +33,7 @@ export default function FlightsPage() {
             className="object-cover"
             priority
           />
-          <div className="absolute inset-0 bg-gradient-to-br from-primary/90 via-secondary/85 to-accent/90"></div>
+          <div className="absolute inset-0 bg-gradient-to-b from-ink/80 via-ink/55 to-ink/85"></div>
         </div>
         <div className="container-custom relative">
           <div className="text-center">
@@ -48,7 +48,7 @@ export default function FlightsPage() {
       </section>
 
       {/* Flight Search Widget */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-cream">
         <div className="container-custom">
           <h2 className="section-title text-center mb-8">Search Flights</h2>
           <div className="max-w-5xl mx-auto bg-white rounded-2xl shadow-2xl p-8">
@@ -70,7 +70,7 @@ export default function FlightsPage() {
       </section>
 
       {/* Cheap Flight Deals */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-cream">
         <div className="container-custom">
           <h2 className="section-title text-center">Today's Best Flight Deals</h2>
           <p className="section-subtitle text-center">
@@ -85,7 +85,7 @@ export default function FlightsPage() {
         <div className="container-custom">
           <h2 className="section-title text-center">Flight Booking Tips</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-8">
-            <div className="bg-blue-50 p-6 rounded-xl">
+            <div className="bg-sand p-6 rounded-xl">
               <h3 className="text-xl font-bold mb-3 text-primary">
                 Book in Advance
               </h3>
@@ -94,7 +94,7 @@ export default function FlightsPage() {
                 flights and 3-6 weeks for domestic flights to get the best prices.
               </p>
             </div>
-            <div className="bg-blue-50 p-6 rounded-xl">
+            <div className="bg-sand p-6 rounded-xl">
               <h3 className="text-xl font-bold mb-3 text-primary">
                 Be Flexible with Dates
               </h3>
@@ -103,7 +103,7 @@ export default function FlightsPage() {
                 weekend flights. Use our flexible date search to find the best deals.
               </p>
             </div>
-            <div className="bg-blue-50 p-6 rounded-xl">
+            <div className="bg-sand p-6 rounded-xl">
               <h3 className="text-xl font-bold mb-3 text-primary">
                 Compare Airlines
               </h3>
@@ -112,7 +112,7 @@ export default function FlightsPage() {
                 sites to ensure you're getting the best deal possible.
               </p>
             </div>
-            <div className="bg-blue-50 p-6 rounded-xl">
+            <div className="bg-sand p-6 rounded-xl">
               <h3 className="text-xl font-bold mb-3 text-primary">
                 Consider Nearby Airports
               </h3>
@@ -149,7 +149,7 @@ export default function FlightsPage() {
       </section>
 
       {/* Partner Airlines */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-cream">
         <div className="container-custom">
           <h2 className="section-title text-center">Partner Airlines</h2>
           <p className="section-subtitle text-center">

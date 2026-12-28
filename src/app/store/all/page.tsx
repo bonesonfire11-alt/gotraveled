@@ -13,11 +13,11 @@ export default function AllProductsPage() {
     <div>
       <section className="bg-gradient-to-r from-primary to-secondary text-white py-12">
         <div className="container-custom">
-          <Link href="/store" className="text-blue-100 hover:text-white mb-4 inline-block">
+          <Link href="/store" className="text-white/70 hover:text-white mb-4 inline-block">
             ← Back to Store
           </Link>
           <h1 className="text-3xl md:text-4xl font-bold mb-4">All Travel Products</h1>
-          <p className="text-xl text-blue-100">
+          <p className="text-xl text-white/70">
             Our complete collection of {storeProducts.length} best-selling travel essentials
           </p>
         </div>

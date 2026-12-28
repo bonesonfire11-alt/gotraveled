@@ -54,7 +54,7 @@ export default function ParisPage() {
       </section>
 
       {/* Find Flights */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-cream">
         <div className="container-custom">
           <h2 className="section-title text-center">Find Cheap Flights to Paris</h2>
           <p className="section-subtitle text-center">
@@ -189,7 +189,7 @@ export default function ParisPage() {
       </section>
 
       {/* Best Hotels */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-cream">
         <div className="container-custom">
           <h2 className="section-title text-center">Find the Best Hotels in Paris</h2>
           <p className="section-subtitle text-center">
@@ -208,7 +208,7 @@ export default function ParisPage() {
           <p className="section-subtitle text-center">
             Pre-book reliable airport pickup from Charles de Gaulle or Orly Airport
           </p>
-          <div className="bg-gray-50 rounded-xl shadow-lg p-8">
+          <div className="bg-cream rounded-xl shadow-lg p-8">
             <TaxiWidget />
           </div>
         </div>
@@ -219,7 +219,7 @@ export default function ParisPage() {
         <div className="container-custom">
           <h2 className="section-title">Best Paris Neighborhoods to Explore</h2>
           <div className="grid md:grid-cols-3 gap-8 mt-8">
-            <div className="bg-gray-50 p-6 rounded-xl">
+            <div className="bg-cream p-6 rounded-xl">
               <h3 className="text-xl font-bold mb-3 text-primary">Le Marais</h3>
               <p className="text-gray-700">
                 Historic Jewish quarter with trendy boutiques, art galleries, and amazing 
@@ -227,14 +227,14 @@ export default function ParisPage() {
                 hidden courtyards.
               </p>
             </div>
-            <div className="bg-gray-50 p-6 rounded-xl">
+            <div className="bg-cream p-6 rounded-xl">
               <h3 className="text-xl font-bold mb-3 text-primary">Saint-Germain-des-Prés</h3>
               <p className="text-gray-700">
                 Intellectual heart of Paris with famous cafés like Café de Flore and Les Deux 
                 Magots. Browse bookshops, antique stores, and enjoy upscale shopping.
               </p>
             </div>
-            <div className="bg-gray-50 p-6 rounded-xl">
+            <div className="bg-cream p-6 rounded-xl">
               <h3 className="text-xl font-bold mb-3 text-primary">Latin Quarter</h3>
               <p className="text-gray-700">
                 Student district near the Sorbonne with lively atmosphere, budget-friendly 
@@ -246,7 +246,7 @@ export default function ParisPage() {
       </section>
 
       {/* Day Trips */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-cream">
         <div className="container-custom">
           <h2 className="section-title">Best Day Trips from Paris</h2>
           <div className="grid md:grid-cols-2 gap-8 mt-8">

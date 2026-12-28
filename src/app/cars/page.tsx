@@ -61,7 +61,7 @@ export default function CarsPage() {
             className="object-cover"
             priority
           />
-          <div className="absolute inset-0 bg-gradient-to-br from-primary/90 via-secondary/85 to-accent/90"></div>
+          <div className="absolute inset-0 bg-gradient-to-b from-ink/80 via-ink/55 to-ink/85"></div>
         </div>
         <div className="container-custom relative">
           <div className="text-center">
@@ -76,7 +76,7 @@ export default function CarsPage() {
       </section>
 
       {/* Car Search Widget */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-cream">
         <div className="container-custom">
           <div className="bg-white rounded-xl shadow-lg p-8">
             <CarWidget />
@@ -115,7 +115,7 @@ export default function CarsPage() {
       </section>
 
       {/* Car Types */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-cream">
         <div className="container-custom">
           <h2 className="section-title text-center">Choose Your Car Type</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mt-8">
@@ -169,7 +169,7 @@ export default function CarsPage() {
             {rentalCompanies.map((company) => (
               <div 
                 key={company}
-                className="bg-gray-50 p-6 rounded-lg text-center font-semibold text-gray-700 hover:bg-primary hover:text-white transition-all cursor-pointer"
+                className="bg-cream p-6 rounded-lg text-center font-semibold text-gray-700 hover:bg-primary hover:text-white transition-all cursor-pointer"
               >
                 {company}
               </div>
@@ -179,7 +179,7 @@ export default function CarsPage() {
       </section>
 
       {/* Car Rental Tips */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-cream">
         <div className="container-custom">
           <h2 className="section-title text-center">Car Rental Tips</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-8">

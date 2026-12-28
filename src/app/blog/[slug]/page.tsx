@@ -148,7 +148,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
           ))}
 
           {article.bottomLine && (
-            <div className="bg-blue-50 border-l-4 border-primary p-6 rounded-r-lg mt-8">
+            <div className="bg-sand border-l-4 border-primary p-6 rounded-r-lg mt-8">
               <h2 className="text-lg font-bold mb-2">The bottom line</h2>
               <p className="text-gray-700">{article.bottomLine}</p>
             </div>
@@ -157,7 +157,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
           {/* End-of-article CTA */}
           <div className="mt-12 rounded-2xl bg-gradient-to-r from-primary to-secondary p-8 text-white">
             <h2 className="text-2xl font-bold">Ready to plan this trip?</h2>
-            <p className="mt-2 text-blue-100">
+            <p className="mt-2 text-white/70">
               Compare flights, hotels, and car rentals in one place — or call us and a real travel specialist will help you build the itinerary.
             </p>
             <div className="mt-6 flex flex-wrap gap-4">
@@ -185,7 +185,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
               <div className="sticky top-24 space-y-8">
                 <div className="rounded-2xl bg-gradient-to-br from-primary to-secondary p-6 text-white">
                   <h2 className="text-lg font-bold">Plan your trip</h2>
-                  <p className="mt-2 text-sm text-blue-100">
+                  <p className="mt-2 text-sm text-white/70">
                     Flights, hotels, cars and tours — compare everything in one place.
                   </p>
                   <div className="mt-4 space-y-2">
@@ -199,12 +199,12 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
                       Rent a car
                     </Link>
                   </div>
-                  <a href="tel:+18449667866" className="mt-4 block text-center text-sm font-semibold text-white hover:text-blue-100 transition-colors">
+                  <a href="tel:+18449667866" className="mt-4 block text-center text-sm font-semibold text-white hover:text-white/70 transition-colors">
                     Prefer a human? Call +1 (844) 966-7866
                   </a>
                 </div>
 
-                <div className="rounded-2xl border border-gray-200 bg-gray-50 p-6">
+                <div className="rounded-2xl border border-gray-200 bg-cream p-6">
                   <h2 className="text-lg font-bold">Keep reading</h2>
                   <ul className="mt-4 space-y-4">
                     {related.map((rel) => (
@@ -241,7 +241,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
 
       {/* Related */}
       {related.length > 0 && (
-        <section className="py-16 bg-gray-50">
+        <section className="py-16 bg-cream">
           <div className="container-custom">
             <h2 className="text-2xl font-bold mb-8">Keep reading</h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -256,7 +256,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
                     />
                   </div>
                   <div className="p-6">
-                    <span className="bg-blue-50 text-primary px-3 py-1 rounded-full text-sm font-semibold">
+                    <span className="bg-sand text-primary px-3 py-1 rounded-full text-sm font-semibold">
                       {rel.category}
                     </span>
                     <h3 className="text-xl font-bold mt-3 mb-2 group-hover:text-primary transition-colors">
