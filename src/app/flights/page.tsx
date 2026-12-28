@@ -51,7 +51,7 @@ export default function FlightsPage() {
       <section className="py-16 bg-cream">
         <div className="container-custom">
           <h2 className="section-title text-center mb-8">Search Flights</h2>
-          <div className="max-w-5xl mx-auto bg-white rounded-2xl shadow-2xl p-8">
+          <div className="bg-white rounded-2xl shadow-2xl p-8">
             <FlightSearchForm />
           </div>
         </div>
@@ -134,8 +134,7 @@ export default function FlightsPage() {
               Get comprehensive travel insurance for peace of mind
             </p>
           </div>
-          <div className="max-w-4xl mx-auto">
-            <TravelInsuranceWidget />
+          <div>            <TravelInsuranceWidget />
           </div>
           <div className="text-center mt-6">
             <Link 

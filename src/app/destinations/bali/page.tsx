@@ -139,7 +139,7 @@ export default function BaliPage() {
 
       {/* Main content */}
       <section className="py-16 bg-white">
-        <div className="container-custom max-w-4xl">
+        <div className="container-custom">
           <h2 className="text-3xl font-semibold font-display mb-6">Why Bali still earns the hype</h2>
           <p className="text-ink/70 mb-4 text-lg leading-relaxed">
             Bali is one of the few places on earth where a $25-a-night guesthouse can sit ten minutes
@@ -360,7 +360,7 @@ export default function BaliPage() {
 
             {/* Deal alert capture */}
       <section className="py-12 bg-gradient-accent text-white">
-        <div className="container-custom max-w-2xl">
+        <div className="container-custom">
           <TicketsCTA city="bali" />
           <DealAlert destination="Bali" />
         </div>
@@ -368,7 +368,7 @@ export default function BaliPage() {
 
       {/* CTA */}
       <section className="py-20 bg-ink text-white">
-        <div className="container-custom text-center max-w-2xl">
+        <div className="container-custom text-center">
           <p className="eyebrow !text-accent mb-4">Start planning</p>
           <h2 className="text-3xl md:text-4xl font-semibold font-display mb-4">Ready to explore Bali?</h2>
           <p className="text-white/60 mb-8 font-light">Compare flights and hotels in one place — or let a travel specialist build the itinerary for you.</p>

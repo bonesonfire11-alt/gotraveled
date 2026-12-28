@@ -167,7 +167,7 @@ export default function HotelsPage() {
       <section className="py-16 bg-white">
         <div className="container-custom">
           <h2 className="section-title text-center">Hotel Booking Tips</h2>
-          <div className="max-w-4xl mx-auto mt-8 space-y-6">
+          <div className="mt-8 space-y-6">
             <div className="bg-sand p-6 rounded-xl">
               <h3 className="text-xl font-bold mb-3 text-primary">
                 1. Compare Multiple Booking Sites

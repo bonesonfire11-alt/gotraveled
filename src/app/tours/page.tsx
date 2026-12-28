@@ -116,7 +116,7 @@ export default function ToursPage() {
         <div className="container-custom">
           <h2 className="section-title text-center">Choose Your Adventure</h2>
           <p className="section-subtitle text-center">Complete tour packages with accommodation, transport, and sightseeing</p>
-          <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto mt-8">
+          <div className="grid md:grid-cols-2 gap-8 max-w-7xl mx-auto mt-8">
             <Link href="/tours/domestic" className="group block">
               <div className="bg-white rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl transition-all transform hover:-translate-y-2">
                 <div className="relative h-80">
@@ -364,7 +364,7 @@ export default function ToursPage() {
       <section className="py-16 bg-cream">
         <div className="container-custom">
           <h2 className="section-title text-center">Tour Booking Tips</h2>
-          <div className="grid md:grid-cols-2 gap-8 mt-8 max-w-4xl mx-auto">
+          <div className="grid md:grid-cols-2 gap-8 mt-8 max-w-7xl mx-auto">
             <div className="bg-white p-6 rounded-xl shadow-md">
               <h3 className="text-xl font-bold mb-3 text-primary">
                 Book in Advance

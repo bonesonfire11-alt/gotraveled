@@ -143,7 +143,7 @@ export default function AffiliatePartnersPage() {
 
   return (
     <div className="min-h-screen bg-gray-100 py-8">
-      <div className="container-custom max-w-7xl">
+      <div className="container-custom">
         {/* Header */}
         <div className="bg-white rounded-xl shadow-lg p-8 mb-8">
           <h1 className="text-3xl font-bold mb-2">Affiliate Partners Dashboard</h1>

@@ -139,7 +139,7 @@ export default function ThailandPage() {
 
       {/* Main content */}
       <section className="py-16 bg-white">
-        <div className="container-custom max-w-4xl">
+        <div className="container-custom">
           <h2 className="text-3xl font-semibold font-display mb-6">Why Thailand keeps winning</h2>
           <p className="text-ink/70 mb-4 text-lg leading-relaxed">
             Thailand has been Southeast Asia&apos;s most-visited country for decades, and the reason
@@ -343,7 +343,7 @@ export default function ThailandPage() {
 
             {/* Deal alert capture */}
       <section className="py-12 bg-gradient-accent text-white">
-        <div className="container-custom max-w-2xl">
+        <div className="container-custom">
           <TicketsCTA city="thailand" />
           <DealAlert destination="Thailand" />
         </div>
@@ -351,7 +351,7 @@ export default function ThailandPage() {
 
       {/* CTA */}
       <section className="py-20 bg-ink text-white">
-        <div className="container-custom text-center max-w-2xl">
+        <div className="container-custom text-center">
           <p className="eyebrow !text-accent mb-4">Start planning</p>
           <h2 className="text-3xl md:text-4xl font-semibold font-display mb-4">Ready to explore Thailand?</h2>
           <p className="text-white/60 mb-8 font-light">Compare flights and hotels in one place — or let a travel specialist build the itinerary for you.</p>

@@ -94,7 +94,7 @@ export default function DomesticToursPage() {
       <section className="py-16 bg-cream">
         <div className="container-custom">
           <h2 className="section-title text-center">Explore More Tours</h2>
-          <ToursWidget city="India" partnerId="250882" />
+          <ToursWidget city="India" />
         </div>
       </section>
     </div>

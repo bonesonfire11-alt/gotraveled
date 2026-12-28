@@ -139,7 +139,7 @@ export default function TokyoPage() {
 
       {/* Main content */}
       <section className="py-16 bg-white">
-        <div className="container-custom max-w-4xl">
+        <div className="container-custom">
           <h2 className="text-3xl font-semibold font-display mb-6">Why Tokyo works</h2>
           <p className="text-ink/70 mb-4 text-lg leading-relaxed">
             Tokyo is the largest city in human history — 37 million people in the metro area — and
@@ -358,7 +358,7 @@ export default function TokyoPage() {
 
             {/* Deal alert capture */}
       <section className="py-12 bg-gradient-accent text-white">
-        <div className="container-custom max-w-2xl">
+        <div className="container-custom">
           <TicketsCTA city="tokyo" />
           <DealAlert destination="Tokyo" />
         </div>
@@ -366,7 +366,7 @@ export default function TokyoPage() {
 
       {/* CTA */}
       <section className="py-20 bg-ink text-white">
-        <div className="container-custom text-center max-w-2xl">
+        <div className="container-custom text-center">
           <p className="eyebrow !text-accent mb-4">Start planning</p>
           <h2 className="text-3xl md:text-4xl font-semibold font-display mb-4">Ready to explore Tokyo?</h2>
           <p className="text-white/60 mb-8 font-light">Compare flights and hotels in one place — or let a travel specialist build the itinerary for you.</p>

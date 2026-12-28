@@ -40,3 +40,8 @@ export const BOOKING_AID = '338584';
 export function bookingCityUrl(cityName: string): string {
   return `https://www.booking.com/searchresults.html?ss=${encodeURIComponent(cityName)}&aid=${BOOKING_AID}`;
 }
+
+// GetYourGuide direct partner ID — REPLACE after partner approval arrives.
+// Currently a placeholder that tracks nothing; swap once approved at
+// partners.getyourguide.com, then also convert tour-products.ts URLs.
+export const GYG_PARTNER_ID = '250882';

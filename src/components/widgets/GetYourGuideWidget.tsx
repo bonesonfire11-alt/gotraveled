@@ -1,10 +1,11 @@
 'use client';
 
 import { useEffect, useRef } from 'react';
+import { GYG_PARTNER_ID } from '@/data/affiliate-links';
 
 interface GetYourGuideWidgetProps {
   location?: string;
-  partnerId?: string;
+  partnerId?: string | undefined;
 }
 
 /**
@@ -22,7 +23,7 @@ interface GetYourGuideWidgetProps {
 
 const GetYourGuideWidget: React.FC<GetYourGuideWidgetProps> = ({ 
   location = '',
-  partnerId = '250882' // TODO: Replace with your GetYourGuide Partner ID after approval
+  partnerId = GYG_PARTNER_ID
 }) => {
   const widgetRef = useRef<HTMLDivElement>(null);
 

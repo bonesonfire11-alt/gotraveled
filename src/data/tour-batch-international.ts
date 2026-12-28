@@ -9,6 +9,7 @@ const img = {
   mountain: 'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800&q=80',
   europe: 'https://images.unsplash.com/photo-1467269204594-9661b134dd2b?w=800&q=80',
   harbor: 'https://images.unsplash.com/photo-1536599018102-9f803c140fc1?w=800&q=80',
+  desert: 'https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=800&q=80',
   hero: 'https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=1920&q=80',
 };
 
@@ -31,7 +32,7 @@ export const internationalBatch: TourDestination[] = [
     aboutPara2: 'The essential Dubai experience splits three ways: the modern city (Burj Khalifa, Dubai Mall, the Marina and Palm Jumeirah), the old city (the creek, the gold and spice souks, Al Fahidi historic district), and the desert — which is where the city\'s best evening lives. A proper desert safari with dune bashing, camel rides, and dinner under the stars is the single most-booked experience in the UAE for good reason.',
     attractions: [
       { name: 'Burj Khalifa', description: 'The world\'s tallest building at 828m. The At The Top observation decks on levels 124-125 are the classic visit — book sunset slots days ahead. The Dubai Fountain show below runs every 30 minutes after dark.', image: img.skyline },
-      { name: 'Desert Safari', description: 'Dune bashing in 4x4s, camel rides, sandboarding, henna, and a BBQ dinner with live shows at a Bedouin-style camp. The definitive Dubai experience — best booked with verified operators.', image: img.beach },
+      { name: 'Desert Safari', description: 'Dune bashing in 4x4s, camel rides, sandboarding, henna, and a BBQ dinner with live shows at a Bedouin-style camp. The definitive Dubai experience — best booked with verified operators.', image: img.desert },
       { name: 'Dubai Marina & JBR', description: 'The canal city of glittering towers backed by The Beach at JBR — restaurants, yacht tours, and the best evening walk in the city. Yacht tours depart here constantly.', image: img.city },
       { name: 'Palm Jumeirah & Atlantis', description: 'The man-made palm island visible from space, crowned by Atlantis with its waterpark and aquarium. The monorail ride up the trunk gives the best views.', image: img.island },
       { name: 'Old Dubai & The Creek', description: 'Al Fahidi\'s wind-tower lanes, the abra boats crossing the creek for 1 dirham, and the gold and spice souks — the city as it was before the towers, and still its most atmospheric corner.', image: img.temple },

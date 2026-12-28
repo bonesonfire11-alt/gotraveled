@@ -18,7 +18,7 @@ export default function AboutPage() {
 
       {/* Main Content */}
       <section className="py-16 bg-white">
-        <div className="container-custom max-w-4xl">
+        <div className="container-custom">
           <div className="prose prose-lg mx-auto">
             <h2 className="text-3xl font-bold mb-6">Who We Are</h2>
             <p className="text-gray-700 mb-6">

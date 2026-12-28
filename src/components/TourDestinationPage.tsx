@@ -58,7 +58,7 @@ export default function TourDestinationPage({ d }: { d: TourDestination }) {
       </section>
 
       <section className="py-16 bg-white">
-        <div className="container-custom max-w-6xl">
+        <div className="container-custom">
           <div className="grid md:grid-cols-3 gap-8 mb-12">
             <div className="text-center p-6 bg-sand rounded-xl">
               <div className="text-4xl mb-3">⏱️</div>
@@ -77,7 +77,7 @@ export default function TourDestinationPage({ d }: { d: TourDestination }) {
             </div>
           </div>
 
-          <div className="prose prose-lg max-w-none">
+          <div className="prose prose-lg max-w-4xl">
             <h2 className="text-3xl font-bold mb-6">About {d.name}</h2>
             <p className="text-gray-700 text-lg leading-relaxed mb-6">{d.aboutPara1}</p>
             <p className="text-gray-700 text-lg leading-relaxed">{d.aboutPara2}</p>
@@ -106,7 +106,7 @@ export default function TourDestinationPage({ d }: { d: TourDestination }) {
 
       {products && (
         <section className="py-16 bg-white">
-          <div className="container-custom max-w-5xl">
+          <div className="container-custom">
             <div className="text-center mb-10">
               <h2 className="text-4xl font-bold mb-4">Top-Rated Tours &amp; Activities in {d.name}</h2>
               <p className="text-gray-600 text-lg max-w-2xl mx-auto">
@@ -163,7 +163,7 @@ export default function TourDestinationPage({ d }: { d: TourDestination }) {
       )}
 
       <section className={`py-16 ${products ? 'bg-cream' : 'bg-white'}`}>
-        <div className="container-custom max-w-4xl">
+        <div className="container-custom">
           <div className="bg-gradient-to-br from-ink to-ink/90 text-white rounded-2xl p-8 md:p-10">
             <h2 className="text-2xl md:text-3xl font-bold mb-3">Book activities in {d.name} before you go</h2>
             <p className="text-white/75 mb-6 leading-relaxed">
@@ -196,7 +196,7 @@ export default function TourDestinationPage({ d }: { d: TourDestination }) {
       </section>
 
       <section className="py-16 bg-white">
-        <div className="container-custom max-w-4xl">
+        <div className="container-custom">
           <h2 className="text-4xl font-bold text-center mb-12">Package Highlights</h2>
           <div className="grid md:grid-cols-2 gap-4">
             {d.highlights.map((highlight, idx) => (
@@ -210,7 +210,7 @@ export default function TourDestinationPage({ d }: { d: TourDestination }) {
       </section>
 
       <section className="py-16 bg-cream">
-        <div className="container-custom max-w-4xl">
+        <div className="container-custom">
           <h2 className="text-4xl font-bold text-center mb-12">Important Information</h2>
           <div className="grid md:grid-cols-2 gap-6">
             <div className="bg-white p-6 rounded-xl shadow-md">
@@ -241,8 +241,10 @@ export default function TourDestinationPage({ d }: { d: TourDestination }) {
       </section>
 
       <section className="py-16 bg-white">
-        <div className="container-custom max-w-4xl">
-          <TourInquiryForm tourName={d.title} destination={`${d.name}, ${d.country}`} />
+        <div className="container-custom">
+          <div className="max-w-4xl mx-auto">
+            <TourInquiryForm tourName={d.title} destination={`${d.name}, ${d.country}`} />
+          </div>
         </div>
       </section>
 

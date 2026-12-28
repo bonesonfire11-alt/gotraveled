@@ -90,7 +90,7 @@ export default function InsurancePage() {
           <div className="absolute inset-0 bg-gradient-to-br from-green-600/90 via-blue-600/85 to-teal-600/90"></div>
         </div>
         <div className="container-custom relative">
-          <div className="text-center max-w-4xl mx-auto">
+          <div className="text-center">
             <FaShieldAlt className="text-6xl mx-auto mb-6" />
             <h1 className="text-4xl md:text-5xl font-bold mb-4">
               Travel Insurance
@@ -107,7 +107,7 @@ export default function InsurancePage() {
 
       {/* Get Quote Widget */}
       <section className="py-16 bg-cream">
-        <div className="container-custom max-w-4xl">
+        <div className="container-custom">
           <TravelInsuranceWidget />
         </div>
       </section>
@@ -120,7 +120,7 @@ export default function InsurancePage() {
             Travel insurance is essential protection for your trip. Here's why millions of travelers choose to protect their journeys:
           </p>
 
-          <div className="grid md:grid-cols-2 gap-8 mt-8 max-w-5xl mx-auto">
+          <div className="grid md:grid-cols-2 gap-8 mt-8">
             {whyInsure.map((reason, idx) => (
               <div key={idx} className="bg-gradient-to-br from-green-50 to-blue-50 p-6 rounded-xl shadow-md">
                 <h3 className="text-xl font-bold mb-3 text-green-700">{reason.title}</h3>
@@ -167,7 +167,7 @@ export default function InsurancePage() {
 
       {/* How It Works */}
       <section className="py-16 bg-white">
-        <div className="container-custom max-w-5xl">
+        <div className="container-custom">
           <h2 className="section-title text-center">How Travel Insurance Works</h2>
           
           <div className="grid md:grid-cols-4 gap-6 mt-8">
@@ -205,7 +205,7 @@ export default function InsurancePage() {
 
       {/* Real Travel Scenarios */}
       <section className="py-16 bg-gradient-to-br from-red-50 to-orange-50">
-        <div className="container-custom max-w-5xl">
+        <div className="container-custom">
           <h2 className="section-title text-center">Real Scenarios Where Insurance Saves the Day</h2>
           
           <div className="space-y-6 mt-8">
@@ -253,7 +253,7 @@ export default function InsurancePage() {
 
       {/* FAQ */}
       <section className="py-16 bg-white">
-        <div className="container-custom max-w-4xl">
+        <div className="container-custom">
           <h2 className="section-title text-center">Frequently Asked Questions</h2>
           
           <div className="space-y-6 mt-8">

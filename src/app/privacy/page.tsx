@@ -20,7 +20,7 @@ export default function PrivacyPage() {
 
       {/* Content */}
       <section className="py-16 bg-white">
-        <div className="container-custom max-w-4xl">
+        <div className="container-custom">
           <div className="prose prose-lg">
             <p className="text-gray-700 mb-6">
               <strong>Last Updated: March 9, 2026</strong>

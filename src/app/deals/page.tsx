@@ -21,7 +21,7 @@ export default function DealsPage() {
     <div className="bg-cream min-h-screen">
       {/* Hero */}
       <section className="bg-ink text-white py-16 md:py-20">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <div className="container-custom text-center">
           <p className="text-accent font-semibold uppercase tracking-[0.2em] text-xs mb-4">Updated hourly</p>
           <h1 className="font-display text-4xl md:text-5xl font-semibold mb-5 leading-tight">
             Today&rsquo;s cheapest flight deals
@@ -33,7 +33,7 @@ export default function DealsPage() {
       </section>
 
       {/* Deals grid */}
-      <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <section className="container-custom py-14">
         <FlightDealsWidget limit={10} />
 
         <div className="mt-10 text-center">

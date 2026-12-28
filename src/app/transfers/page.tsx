@@ -140,7 +140,7 @@ export default function TransfersPage() {
           <p className="section-subtitle text-center mb-8">
             Browse and book from thousands of transfer options worldwide
           </p>
-          <div className="max-w-6xl mx-auto">
+          <div>
             <div className="bg-cream rounded-xl shadow-lg p-6">
               <TransferBookingWidget />
             </div>
@@ -191,7 +191,7 @@ export default function TransfersPage() {
           <p className="section-subtitle text-center mb-8">
             See what our customers say about their transfer experience
           </p>
-          <div className="max-w-6xl mx-auto">
+          <div>
             <div className="bg-cream rounded-xl shadow-lg p-6">
               <TransferReviewsWidget />
             </div>
@@ -203,7 +203,7 @@ export default function TransfersPage() {
       <section className="py-16 bg-cream">
         <div className="container-custom">
           <h2 className="section-title text-center">Airport Transfer Tips</h2>
-          <div className="max-w-4xl mx-auto mt-8 space-y-6">
+          <div className="mt-8 space-y-6">
             <div className="bg-white p-6 rounded-xl shadow-md">
               <h3 className="text-xl font-bold mb-3 text-primary">
                 Book in Advance

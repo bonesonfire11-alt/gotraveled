@@ -191,7 +191,7 @@ export default function ResourcesPage() {
   return (
     <div className="bg-cream min-h-screen">
       <section className="bg-ink text-white py-16 md:py-20">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <div className="container-custom text-center">
           <p className="text-accent font-semibold uppercase tracking-[0.2em] text-xs mb-4">Everything in one place</p>
           <h1 className="font-display text-4xl md:text-5xl font-semibold mb-5 leading-tight">Travel resources we actually use</h1>
           <p className="text-white/70 text-lg max-w-2xl mx-auto">
@@ -201,7 +201,7 @@ export default function ResourcesPage() {
         </div>
       </section>
 
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-14">
+      <div className="container-custom py-14 space-y-14">
         {sections.map((section) => (
           <section key={section.heading}>
             <div className="mb-6">
