@@ -1,7 +1,9 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
-import { FaShoppingCart, FaStar, FaAmazon } from 'react-icons/fa';
+import { FaShoppingCart, FaAmazon } from 'react-icons/fa';
+import ProductCard from '@/components/store/ProductCard';
+import { featuredProducts, categoryCounts, storeProducts } from '@/data/store-products';
 
 export const metadata: Metadata = {
   title: 'Travel Store - Best Travel Gear & Accessories | GoTraveled',
@@ -13,103 +15,12 @@ export const dynamic = 'force-dynamic';
 
 export default function StorePage() {
   const categories = [
-    { name: 'Luggage & Bags', href: '/store/luggage', icon: '🎒', count: 25 },
-    { name: 'Electronics', href: '/store/electronics', icon: '📱', count: 30 },
-    { name: 'Travel Accessories', href: '/store/accessories', icon: '✈️', count: 40 },
-    { name: 'Outdoor Gear', href: '/store/outdoor', icon: '🏕️', count: 20 },
-    { name: 'Health & Safety', href: '/store/health', icon: '🏥', count: 15 },
-    { name: 'Comfort & Sleep', href: '/store/comfort', icon: '😴', count: 18 },
-  ];
-
-  const featuredProducts = [
-    {
-      id: 1,
-      name: 'Samsonite Omni PC Hardside Luggage',
-      category: 'Luggage',
-      price: 129.99,
-      rating: 4.7,
-      reviews: 12847,
-      image: 'https://m.media-amazon.com/images/I/81EHRGIPyVL._AC_SL1500_.jpg',
-      amazonId: 'B01J24H2K0',
-      features: ['Expandable', 'Scratch Resistant', '10 Year Warranty']
-    },
-    {
-      id: 2,
-      name: 'Osprey Farpoint 40 Travel Backpack',
-      category: 'Backpacks',
-      price: 159.95,
-      rating: 4.8,
-      reviews: 5623,
-      image: 'https://m.media-amazon.com/images/I/71WLbcfvXHL._AC_SL1500_.jpg',
-      amazonId: 'B07VQYHVKM',
-      features: ['Carry-on Size', 'Laptop Sleeve', 'Lifetime Guarantee']
-    },
-    {
-      id: 3,
-      name: 'Anker PowerCore 20000mAh Charger',
-      category: 'Electronics',
-      price: 49.99,
-      rating: 4.6,
-      reviews: 89234,
-      image: 'https://m.media-amazon.com/images/I/61Py5wY1GDL._AC_SL1500_.jpg',
-      amazonId: 'B00X5RV14Y',
-      features: ['Fast Charging', 'Dual USB', '20000mAh']
-    },
-    {
-      id: 4,
-      name: 'BAGSMART Packing Cubes 8 Set',
-      category: 'Accessories',
-      price: 29.99,
-      rating: 4.7,
-      reviews: 15678,
-      image: 'https://m.media-amazon.com/images/I/81UVrC1O3lL._AC_SL1500_.jpg',
-      amazonId: 'B07Y4ZQKLS',
-      features: ['8 Pieces', 'Waterproof', 'Multiple Sizes']
-    },
-    {
-      id: 5,
-      name: 'Bose QuietComfort 45 Headphones',
-      category: 'Electronics',
-      price: 279.00,
-      rating: 4.8,
-      reviews: 34567,
-      image: 'https://m.media-amazon.com/images/I/51w+9ZPpucL._AC_SL1000_.jpg',
-      amazonId: 'B098FKXT8L',
-      features: ['Noise Cancelling', '24hr Battery', 'Bluetooth']
-    },
-    {
-      id: 6,
-      name: 'Trtl Travel Pillow',
-      category: 'Comfort',
-      price: 59.99,
-      rating: 4.5,
-      reviews: 23456,
-      image: 'https://m.media-amazon.com/images/I/71q5lVoUcQL._AC_SL1500_.jpg',
-      amazonId: 'B00LB7REFK',
-      features: ['Ergonomic', 'Machine Washable', 'Compact']
-    },
-    {
-      id: 7,
-      name: 'Universal Travel Adapter USB-C',
-      category: 'Electronics',
-      price: 24.99,
-      rating: 4.6,
-      reviews: 45123,
-      image: 'https://m.media-amazon.com/images/I/61vC96c6OzL._AC_SL1500_.jpg',
-      amazonId: 'B07VLLBNN4',
-      features: ['150+ Countries', '4 USB Ports', 'Fast Charging']
-    },
-    {
-      id: 8,
-      name: 'Compression Socks Travel (3 Pairs)',
-      category: 'Health',
-      price: 19.99,
-      rating: 4.6,
-      reviews: 8934,
-      image: 'https://m.media-amazon.com/images/I/81YqCZJbIvL._AC_SL1500_.jpg',
-      amazonId: 'B01LXO7T3W',
-      features: ['Improve Circulation', 'Unisex', 'Graduated Compression']
-    },
+    { name: 'Luggage & Bags', href: '/store/luggage', icon: '🎒', key: 'luggage' },
+    { name: 'Electronics', href: '/store/electronics', icon: '📱', key: 'electronics' },
+    { name: 'Travel Accessories', href: '/store/accessories', icon: '✈️', key: 'accessories' },
+    { name: 'Outdoor Gear', href: '/store/outdoor', icon: '🏕️', key: 'outdoor' },
+    { name: 'Health & Safety', href: '/store/health', icon: '🏥', key: 'health' },
+    { name: 'Comfort & Sleep', href: '/store/comfort', icon: '😴', key: 'comfort' },
   ];
 
   return (
@@ -133,7 +44,7 @@ export default function StorePage() {
               Travel Store
             </h1>
             <p className="text-xl mb-8 text-blue-100">
-              Curated selection of the best travel gear, luggage, and accessories
+              Curated selection of best-selling travel gear, luggage, and accessories
             </p>
             <div className="flex items-center justify-center space-x-4 text-sm">
               <div className="flex items-center space-x-2">
@@ -164,7 +75,7 @@ export default function StorePage() {
                   {category.icon}
                 </div>
                 <h3 className="font-bold text-gray-800 mb-2 text-base">{category.name}</h3>
-                <p className="text-sm text-gray-500 font-medium">{category.count} products</p>
+                <p className="text-sm text-gray-500 font-medium">{categoryCounts[category.key] || 0} products</p>
               </Link>
             ))}
           </div>
@@ -176,70 +87,18 @@ export default function StorePage() {
         <div className="container-custom">
           <h2 className="section-title text-center">Featured Travel Essentials</h2>
           <p className="section-subtitle text-center">
-            Hand-picked products loved by travelers worldwide
+            Best-selling products loved by travelers worldwide
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mt-8">
             {featuredProducts.map((product) => (
-              <div key={product.id} className="bg-white rounded-xl shadow-md hover:shadow-2xl transition-all duration-300 overflow-hidden group">
-                <div className="relative h-64 bg-gray-100 overflow-hidden">
-                  <div className="absolute top-2 right-2 bg-yellow-400 text-gray-900 px-2 py-1 rounded-full text-xs font-bold z-10">
-                    ⭐ {product.rating}
-                  </div>
-                  <Image
-                    src={product.image}
-                    alt={product.name}
-                    fill
-                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
-                    className="object-contain p-4 group-hover:scale-110 transition-transform duration-300"
-                  />
-                </div>
-                
-                <div className="p-4">
-                  <div className="text-xs text-primary font-semibold mb-1">{product.category}</div>
-                  <h3 className="font-bold text-sm text-gray-800 mb-2 line-clamp-2 min-h-[2.5rem]">{product.name}</h3>
-                  
-                  <div className="flex items-center space-x-1 mb-3">
-                    {[...Array(5)].map((_, i) => (
-                      <FaStar 
-                        key={i} 
-                        className={`text-xs ${i < Math.floor(product.rating) ? 'text-yellow-400' : 'text-gray-300'}`} 
-                      />
-                    ))}
-                    <span className="text-xs text-gray-500 ml-1">
-                      ({product.reviews.toLocaleString()})
-                    </span>
-                  </div>
-
-                  <ul className="text-xs text-gray-600 mb-3 space-y-1">
-                    {product.features.slice(0, 2).map((feature, idx) => (
-                      <li key={idx}>✓ {feature}</li>
-                    ))}
-                  </ul>
-
-                  <div className="flex items-center justify-between mb-3">
-                    <div className="text-2xl font-bold text-primary">
-                      ${product.price}
-                    </div>
-                  </div>
-
-                  <a
-                    href={`https://www.amazon.com/dp/${product.amazonId}?tag=YOUR_AMAZON_TAG`}
-                    target="_blank"
-                    rel="noopener noreferrer sponsored"
-                    className="block w-full bg-gradient-to-r from-yellow-400 to-yellow-500 text-gray-900 font-bold py-2.5 px-4 rounded-lg hover:shadow-lg transform hover:scale-105 transition-all duration-200 text-center"
-                  >
-                    <FaAmazon className="inline mr-2" />
-                    Buy on Amazon
-                  </a>
-                </div>
-              </div>
+              <ProductCard key={product.asin} product={product} />
             ))}
           </div>
 
           <div className="text-center mt-12">
             <Link href="/store/all" className="btn-primary inline-block">
-              View All Products →
+              View All {storeProducts.length} Products →
             </Link>
           </div>
         </div>
@@ -249,13 +108,13 @@ export default function StorePage() {
       <section className="py-16 bg-gray-50">
         <div className="container-custom">
           <h2 className="section-title text-center">Why Shop Our Travel Store?</h2>
-          
+
           <div className="grid md:grid-cols-3 gap-8 mt-8">
             <div className="bg-white p-6 rounded-xl shadow-md text-center">
               <div className="text-4xl mb-4">🎯</div>
               <h3 className="text-xl font-bold mb-3 text-gray-800">Curated Selection</h3>
               <p className="text-gray-600">
-                Every product is hand-picked and tested by experienced travelers. We only recommend what we'd use ourselves.
+                Every product is hand-picked from Amazon&apos;s best sellers with thousands of verified reviews. We only recommend what travelers actually buy.
               </p>
             </div>
 

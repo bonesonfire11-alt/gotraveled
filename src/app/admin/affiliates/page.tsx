@@ -39,8 +39,8 @@ export default function AffiliatePartnersPage() {
       cookieDuration: '24 hours',
       signupUrl: 'https://affiliate-program.amazon.com/',
       loginUrl: 'https://affiliate-program.amazon.com/',
-      trackingId: 'Need to replace YOUR_AMAZON_TAG',
-      notes: 'Store page created. Need to apply and update affiliate tag in code.',
+      trackingId: 'Tag: gotraveled0a-20',
+      notes: 'Store live with real best sellers - links use tag gotraveled0a-20.',
       color: 'yellow'
     },
     {
