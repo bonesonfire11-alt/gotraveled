@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
+import { Resend } from 'resend';
 
 export async function POST(request: NextRequest) {
   try {
@@ -6,8 +7,8 @@ export async function POST(request: NextRequest) {
     const { type, data } = body;
 
     // Email configuration
-    const toEmail = 'info@gotraveled.com';
-    const ccEmail = 'vijay0262@gmail.com';
+    const toEmail = process.env.CONTACT_TO_EMAIL || 'info@gotraveled.com';
+    const ccEmail = process.env.CONTACT_CC_EMAIL || 'vijay0262@gmail.com';
 
     let subject = '';
     let emailBody = '';
@@ -76,11 +77,37 @@ Sent from GoTraveled Newsletter Form
         );
     }
 
-    // In a production environment, you would use a service like SendGrid, AWS SES, or Nodemailer
-    // For now, we'll create a mailto link that can be handled client-side
-    
-    // Since we can't send emails directly from Edge runtime without external services,
-    // we'll return success and handle via mailto on client side
+    // Send via Resend when configured. Until the RESEND_API_KEY env var is set
+    // (and a verified sending domain exists), fall back to the legacy mailto
+    // payload so the client behaviour stays unchanged.
+    if (process.env.RESEND_API_KEY) {
+      const resend = new Resend(process.env.RESEND_API_KEY);
+      const fromEmail = process.env.RESEND_FROM_EMAIL || 'GoTraveled <noreply@gotraveled.com>';
+
+      const result = await resend.emails.send({
+        from: fromEmail,
+        to: [toEmail],
+        cc: ccEmail ? [ccEmail] : undefined,
+        replyTo: data.email || undefined,
+        subject,
+        text: emailBody,
+      });
+
+      if (result.error) {
+        console.error('Resend error:', result.error);
+        return NextResponse.json(
+          { error: 'Failed to send email' },
+          { status: 502 }
+        );
+      }
+
+      return NextResponse.json({
+        success: true,
+        message: 'Form submitted successfully',
+        delivered: true,
+      });
+    }
+
     return NextResponse.json({
       success: true,
       message: 'Form submitted successfully',

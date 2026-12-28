@@ -19,7 +19,7 @@ export default function TokyoPage() {
           className="object-cover"
           priority
         />
-        <div className="absolute inset-0 bg-black/40"></div>
+        <div className="absolute inset-0 bg-gradient-to-b from-ink/50 via-ink/30 to-ink/70"></div>
         <div className="absolute inset-0 flex items-center justify-center">
           <div className="text-center text-white">
             <h1 className="text-5xl md:text-6xl font-bold mb-4">Discover Tokyo</h1>
@@ -88,10 +88,10 @@ export default function TokyoPage() {
         </div>
       </section>
 
-      <section className="py-16 bg-primary text-white">
+      <section className="py-16 bg-ink text-white">
         <div className="container-custom text-center">
           <h2 className="text-3xl font-bold mb-4">Ready to Experience Tokyo?</h2>
-          <Link href="/" className="bg-white text-primary px-8 py-4 rounded-xl font-bold hover:bg-gray-100 inline-block">
+          <Link href="/" className="bg-white text-ink px-8 py-4 rounded-full font-semibold hover:bg-gray-100 inline-block">
             Search Now
           </Link>
         </div>
