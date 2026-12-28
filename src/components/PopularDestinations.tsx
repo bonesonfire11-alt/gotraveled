@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import Link from 'next/link';
+import { FaArrowRight } from 'react-icons/fa';
 
 const PopularDestinations = () => {
   const destinations = [
@@ -43,29 +44,35 @@ const PopularDestinations = () => {
 
   return (
     <div className="container-custom">
+      <p className="eyebrow text-center mb-3">Where to next</p>
       <h2 className="section-title text-center">Popular Destinations</h2>
       <p className="section-subtitle text-center">
-        Explore amazing destinations around the world
+        Handpicked places travelers are booking right now
       </p>
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {destinations.map((destination) => (
-          <Link 
-            key={destination.name} 
+          <Link
+            key={destination.name}
             href={destination.link}
-            className="card group cursor-pointer"
+            className="group relative block rounded-2xl overflow-hidden"
           >
-            <div className="relative h-64 overflow-hidden">
+            <div className="relative h-72 overflow-hidden">
               <Image
                 src={destination.image}
                 alt={destination.name}
                 fill
-                className="object-cover group-hover:scale-110 transition-transform duration-500"
+                className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
-              <div className="absolute bottom-0 left-0 p-6 text-white">
-                <h3 className="text-2xl font-bold mb-1">{destination.name}</h3>
-                <p className="text-blue-200">{destination.country}</p>
+              <div className="absolute inset-0 bg-gradient-to-t from-ink/80 via-ink/10 to-transparent"></div>
+              <div className="absolute bottom-0 left-0 right-0 p-6 flex items-end justify-between">
+                <div>
+                  <h3 className="text-2xl font-semibold text-white font-display">{destination.name}</h3>
+                  <p className="text-white/60 text-sm mt-0.5">{destination.country}</p>
+                </div>
+                <div className="w-9 h-9 rounded-full bg-white/10 backdrop-blur-sm flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                  <FaArrowRight className="text-white text-sm" />
+                </div>
               </div>
             </div>
           </Link>

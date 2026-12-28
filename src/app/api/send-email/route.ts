@@ -57,6 +57,18 @@ Sent from GoTraveled Tour Inquiry Form
         `;
         break;
 
+      case 'newsletter':
+        subject = `Newsletter Signup: ${data.email}`;
+        emailBody = `
+New Newsletter Signup
+
+Email: ${data.email}
+
+---
+Sent from GoTraveled Newsletter Form
+        `;
+        break;
+
       default:
         return NextResponse.json(
           { error: 'Invalid form type' },

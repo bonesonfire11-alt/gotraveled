@@ -30,25 +30,25 @@ const Footer = () => {
   };
 
   return (
-    <footer className="bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900 text-white">
+    <footer className="bg-ink text-white">
       {/* Footer Top - Trust Badges */}
-      <div className="border-b border-gray-700">
+      <div className="border-b border-white/10">
         <div className="container-custom py-8">
           <div className="grid grid-cols-3 gap-6 text-center">
             <div className="flex flex-col items-center">
               <FaShieldAlt className="text-3xl text-blue-400 mb-2" />
               <p className="text-sm font-semibold">Secure Payment</p>
-              <p className="text-xs text-gray-400">SSL Encrypted</p>
+              <p className="text-xs text-white/50">SSL Encrypted</p>
             </div>
             <div className="flex flex-col items-center">
               <FaAward className="text-3xl text-yellow-400 mb-2" />
               <p className="text-sm font-semibold">Best Price Guarantee</p>
-              <p className="text-xs text-gray-400">Find Better? Refund!</p>
+              <p className="text-xs text-white/50">Find Better? Refund!</p>
             </div>
             <div className="flex flex-col items-center">
               <FaHeadset className="text-3xl text-green-400 mb-2" />
               <p className="text-sm font-semibold">24/7 Support</p>
-              <p className="text-xs text-gray-400">Always Here to Help</p>
+              <p className="text-xs text-white/50">Always Here to Help</p>
             </div>
           </div>
         </div>
@@ -67,24 +67,24 @@ const Footer = () => {
                 className="h-10 w-auto object-contain transition-transform group-hover:scale-105"
               />
             </Link>
-            <p className="text-gray-400 mb-6 leading-relaxed">
+            <p className="text-white/50 mb-6 leading-relaxed">
               Your trusted travel companion for finding the best deals on flights, hotels, 
               car rentals, and transfers worldwide. Save time and money with GoTraveled.
             </p>
             <div className="flex space-x-3">
-              <a href="#" className="p-2 bg-gray-800 rounded-lg text-gray-400 hover:bg-blue-600 hover:text-white transition-all">
+              <a href="#" className="p-2 bg-white/5 rounded-full text-white/60 hover:bg-blue-600 hover:text-white transition-all">
                 <FaFacebook className="text-lg" />
               </a>
-              <a href="#" className="p-2 bg-gray-800 rounded-lg text-gray-400 hover:bg-blue-400 hover:text-white transition-all">
+              <a href="#" className="p-2 bg-white/5 rounded-full text-white/60 hover:bg-blue-400 hover:text-white transition-all">
                 <FaTwitter className="text-lg" />
               </a>
-              <a href="#" className="p-2 bg-gray-800 rounded-lg text-gray-400 hover:bg-pink-600 hover:text-white transition-all">
+              <a href="#" className="p-2 bg-white/5 rounded-full text-white/60 hover:bg-pink-600 hover:text-white transition-all">
                 <FaInstagram className="text-lg" />
               </a>
-              <a href="#" className="p-2 bg-gray-800 rounded-lg text-gray-400 hover:bg-blue-700 hover:text-white transition-all">
+              <a href="#" className="p-2 bg-white/5 rounded-full text-white/60 hover:bg-blue-700 hover:text-white transition-all">
                 <FaLinkedin className="text-lg" />
               </a>
-              <a href="#" className="p-2 bg-gray-800 rounded-lg text-gray-400 hover:bg-red-600 hover:text-white transition-all">
+              <a href="#" className="p-2 bg-white/5 rounded-full text-white/60 hover:bg-red-600 hover:text-white transition-all">
                 <FaYoutube className="text-lg" />
               </a>
             </div>
@@ -92,13 +92,13 @@ const Footer = () => {
 
           {/* Products */}
           <div>
-            <h3 className="text-lg font-semibold mb-4">Products</h3>
+            <h3 className="text-[11px] font-semibold uppercase tracking-[0.2em] text-white/40 mb-4 font-sans">Products</h3>
             <ul className="space-y-2">
               {footerLinks.products.map((link) => (
                 <li key={link.name}>
                   <Link
                     href={link.href}
-                    className="text-gray-400 hover:text-primary transition-colors"
+                    className="text-white/55 hover:text-accent transition-colors text-[15px]"
                   >
                     {link.name}
                   </Link>
@@ -109,13 +109,13 @@ const Footer = () => {
 
           {/* Destinations */}
           <div>
-            <h3 className="text-lg font-semibold mb-4">Top Destinations</h3>
+            <h3 className="text-[11px] font-semibold uppercase tracking-[0.2em] text-white/40 mb-4 font-sans">Top Destinations</h3>
             <ul className="space-y-2">
               {footerLinks.destinations.map((link) => (
                 <li key={link.name}>
                   <Link
                     href={link.href}
-                    className="text-gray-400 hover:text-primary transition-colors"
+                    className="text-white/55 hover:text-accent transition-colors text-[15px]"
                   >
                     {link.name}
                   </Link>
@@ -126,13 +126,13 @@ const Footer = () => {
 
           {/* Company */}
           <div>
-            <h3 className="text-lg font-semibold mb-4">Company</h3>
+            <h3 className="text-[11px] font-semibold uppercase tracking-[0.2em] text-white/40 mb-4 font-sans">Company</h3>
             <ul className="space-y-2">
               {footerLinks.company.map((link) => (
                 <li key={link.name}>
                   <Link
                     href={link.href}
-                    className="text-gray-400 hover:text-primary transition-colors"
+                    className="text-white/55 hover:text-accent transition-colors text-[15px]"
                   >
                     {link.name}
                   </Link>
@@ -143,18 +143,18 @@ const Footer = () => {
         </div>
 
         {/* Bottom Bar */}
-        <div className="border-t border-gray-800 mt-10 pt-8">
+        <div className="border-t border-white/10 mt-10 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
-            <p className="text-gray-400 text-sm">
+            <p className="text-white/50 text-sm">
               &copy; {currentYear} GoTraveled. All rights reserved.
             </p>
             <div className="flex items-center gap-2 text-sm">
-              <span className="text-gray-400">Powered by</span>
-              <span className="text-blue-400 font-semibold">Travelpayouts</span>
-              <span className="text-gray-600">|</span>
-              <span className="text-gray-400">Affiliate Partner</span>
+              <span className="text-white/50">Powered by</span>
+              <span className="text-accent font-semibold">Travelpayouts</span>
+              <span className="text-white/30">|</span>
+              <span className="text-white/50">Affiliate Partner</span>
             </div>
-            <div className="flex items-center gap-4 text-xs text-gray-500">
+            <div className="flex items-center gap-4 text-xs text-white/40">
               <span>🔒 Secure Booking</span>
               <span>✓ Verified Deals</span>
               <span>★ 4.8/5 Rating</span>

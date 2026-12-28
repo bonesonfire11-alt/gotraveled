@@ -23,30 +23,28 @@ const Header = () => {
   return (
     <>
       {/* Top Bar */}
-      <div className="bg-gradient-to-r from-primary to-secondary text-white py-2">
+      <div className="bg-ink text-white/80 py-2">
         <div className="container-custom">
-          <div className="flex justify-between items-center text-sm">
+          <div className="flex justify-between items-center text-xs tracking-wide">
             <div className="flex items-center space-x-6">
-              <a href="tel:+18449667866" className="flex items-center space-x-2 hover:text-blue-100 transition-colors">
+              <a href="tel:+18449667866" className="flex items-center space-x-2 hover:text-white transition-colors">
                 <FiPhone className="text-sm" />
                 <span className="hidden md:inline">24/7 Support</span>
               </a>
-              <a href="mailto:support@gotraveled.com" className="flex items-center space-x-2 hover:text-blue-100 transition-colors">
+              <a href="mailto:support@gotraveled.com" className="flex items-center space-x-2 hover:text-white transition-colors">
                 <FiMail className="text-sm" />
                 <span className="hidden md:inline">support@gotraveled.com</span>
               </a>
             </div>
-            <div className="flex items-center space-x-4">
-              <span className="hidden sm:inline text-blue-100">Best Price Guaranteed</span>
-              <span className="text-blue-100">|</span>
-              <span className="text-yellow-300 font-semibold">🔥 Hot Deals Today!</span>
+            <div className="flex items-center">
+              <span className="text-white/60">Best Price Guaranteed</span>
             </div>
           </div>
         </div>
       </div>
 
       {/* Main Header */}
-      <header className="sticky top-0 z-50 bg-white shadow-md">
+      <header className="sticky top-0 z-50 bg-cream/90 backdrop-blur-md border-b border-ink/5">
         <nav className="container-custom">
           <div className="flex items-center justify-between h-20">
             {/* Logo */}
@@ -69,7 +67,7 @@ const Header = () => {
                   <Link
                     key={item.name}
                     href={item.href}
-                    className="flex items-center space-x-1.5 px-2 xl:px-3 py-2 text-sm xl:text-base text-gray-700 hover:text-primary hover:bg-blue-50 rounded-lg font-medium transition-all duration-200 group"
+                    className="flex items-center space-x-1.5 px-2 xl:px-3 py-2 text-sm xl:text-[15px] text-ink/70 hover:text-ink hover:bg-ink/5 rounded-full font-medium transition-all duration-200 group"
                   >
                     <Icon className="hidden xl:inline-block text-lg group-hover:scale-110 transition-transform" />
                     <span>{item.name}</span>
@@ -80,7 +78,7 @@ const Header = () => {
 
             {/* Right Side - Contact */}
             <div className="hidden lg:flex items-center space-x-3">
-              <Link href="/contact" className="px-4 py-2.5 bg-gradient-to-r from-primary to-secondary text-white font-semibold rounded-lg hover:shadow-xl transform hover:scale-105 transition-all duration-200 whitespace-nowrap">
+              <Link href="/contact" className="px-5 py-2.5 bg-ink text-white text-sm font-semibold rounded-full hover:bg-primary hover:shadow-lg transition-all duration-300 whitespace-nowrap">
                 Contact Us
               </Link>
             </div>
@@ -117,7 +115,7 @@ const Header = () => {
                   );
                 })}
                 <div className="pt-4 px-4">
-                  <Link href="/contact" className="block w-full py-2.5 px-4 text-center bg-gradient-to-r from-primary to-secondary text-white font-semibold rounded-lg hover:shadow-lg transition-all">
+                  <Link href="/contact" className="block w-full py-2.5 px-4 text-center bg-ink text-white font-semibold rounded-full hover:bg-primary transition-all">
                     Contact Us
                   </Link>
                 </div>

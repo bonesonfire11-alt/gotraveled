@@ -1,41 +1,17 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import { FaCalendar, FaClock } from 'react-icons/fa';
+import { blogArticles } from '@/lib/blog-articles';
 
 const BlogSection = () => {
-  const articles = [
-    {
-      title: 'Best Hotels in Bali',
-      excerpt: 'Discover the most amazing hotels and resorts in Bali for an unforgettable tropical vacation.',
-      image: 'https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600&q=80',
-      date: 'March 5, 2026',
-      readTime: '5 min',
-      slug: 'best-hotels-in-bali',
-    },
-    {
-      title: 'Cheap Flights from India to Dubai',
-      excerpt: 'Find the best deals on flights from India to Dubai and save money on your next trip.',
-      image: 'https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&q=80',
-      date: 'March 4, 2026',
-      readTime: '6 min',
-      slug: 'cheap-flights-india-dubai',
-    },
-    {
-      title: 'Top 10 Things to Do in Paris',
-      excerpt: 'Experience the magic of Paris with our guide to the citys must-see attractions and hidden gems.',
-      image: 'https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600&q=80',
-      date: 'March 3, 2026',
-      readTime: '8 min',
-      slug: 'top-10-things-paris',
-    },
-  ];
+  const articles = blogArticles.slice(0, 3);
 
   return (
     <div className="container-custom">
       <div className="text-center mb-12">
-        <h2 className="section-title">Travel Blog & Guides</h2>
+        <p className="eyebrow mb-3">Stories &amp; guides</p>
+        <h2 className="section-title">From the Journal</h2>
         <p className="section-subtitle">
-          Get inspired with travel tips, destination guides, and insider knowledge
+          Travel tips, destination guides, and insider knowledge
         </p>
       </div>
 
@@ -55,20 +31,15 @@ const BlogSection = () => {
               />
             </div>
             <div className="p-6">
-              <div className="flex items-center gap-4 text-sm text-gray-500 mb-3">
-                <div className="flex items-center gap-1">
-                  <FaCalendar className="text-primary" />
-                  <span>{article.date}</span>
-                </div>
-                <div className="flex items-center gap-1">
-                  <FaClock className="text-primary" />
-                  <span>{article.readTime}</span>
-                </div>
+              <div className="flex items-center gap-3 text-[11px] uppercase tracking-widest text-ink/40 font-semibold mb-3">
+                <span>{article.date}</span>
+                <span className="w-1 h-1 rounded-full bg-accent"></span>
+                <span>{article.readTime} read</span>
               </div>
-              <h3 className="text-xl font-bold mb-2 group-hover:text-primary transition-colors">
+              <h3 className="text-xl font-semibold font-display mb-2 group-hover:text-primary transition-colors leading-snug">
                 {article.title}
               </h3>
-              <p className="text-gray-600">{article.excerpt}</p>
+              <p className="text-ink/60 text-[15px] leading-relaxed">{article.excerpt}</p>
             </div>
           </Link>
         ))}

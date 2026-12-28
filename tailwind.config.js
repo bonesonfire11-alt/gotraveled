@@ -8,20 +8,24 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        // Professional blue color scheme based on Material Design
-        primary: '#1976D2',      // Material Blue 700 - Main brand color
-        secondary: '#42A5F5',    // Material Blue 400 - Lighter accent
-        accent: '#0D47A1',       // Material Blue 900 - Dark accent
-        success: '#4CAF50',      // Green for success states
-        warning: '#FF9800',      // Orange for warnings
-        info: '#03A9F4',         // Light blue for info
+        // Premium editorial travel palette
+        ink: '#0C1B2A',           // deep ocean navy - text, dark sections
+        primary: '#0F4C81',       // deep premium azure
+        secondary: '#2E6DA4',     // softer azure
+        accent: '#D98E32',        // warm amber gold
+        cream: '#FAF8F4',         // ivory page background
+        sand: '#F1EDE4',          // warm beige section background
+        success: '#2E7D5B',
+        warning: '#D98E32',
+        info: '#2E6DA4',
       },
       fontFamily: {
-        sans: ['Inter', 'system-ui', 'sans-serif'],
+        sans: ['var(--font-inter)', 'system-ui', 'sans-serif'],
+        display: ['var(--font-fraunces)', 'Georgia', 'serif'],
       },
       backgroundImage: {
-        'gradient-primary': 'linear-gradient(135deg, #1976D2 0%, #42A5F5 100%)',
-        'gradient-accent': 'linear-gradient(135deg, #0D47A1 0%, #1976D2 100%)',
+        'gradient-primary': 'linear-gradient(135deg, #0F4C81 0%, #2E6DA4 100%)',
+        'gradient-accent': 'linear-gradient(135deg, #0C1B2A 0%, #0F4C81 100%)',
       },
     },
   },
