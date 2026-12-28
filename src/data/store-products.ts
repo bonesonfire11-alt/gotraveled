@@ -2,7 +2,7 @@
 // Prices/ratings/review counts are point-in-time snapshots of Amazon's live data.
 // Images are served directly from Amazon's CDN (m.media-amazon.com).
 
-export const AMAZON_TAG = 'gotraveled0a-20';
+export const AMAZON_TAG = 'gotraveled-20';
 
 export interface StoreProduct {
   asin: string;
