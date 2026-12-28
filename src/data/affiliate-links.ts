@@ -26,6 +26,12 @@ export const AFFILIATE_LINKS = {
   economybookings: 'https://economybookings.tpx.lu/GeHiQwJu',
   saily: 'https://saily.tpx.lu/a4rYriPN',
   kiwi: 'https://kiwi.tpx.lu/P82UGx3o',
+  wegotrip: 'https://wegotrip.tpx.lu/BIt0jdXB',
+  tiqetsLondon: 'https://tiqets.tpx.lu/inHC9OsT',
+  tiqetsBarcelona: 'https://tiqets.tpx.lu/tZVn5z3y',
+  klookBali: 'https://klook.tpx.lu/oymqS2S7',
+  klookThailand: 'https://klook.tpx.lu/UKYjwZCF',
+  klookJapan: 'https://klook.tpx.lu/jd3Ut2uU',
 } as const;
 
 // Booking.com affiliate id used across hotel deep links
