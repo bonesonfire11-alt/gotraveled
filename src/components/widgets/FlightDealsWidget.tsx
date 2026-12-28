@@ -167,8 +167,6 @@ const FlightDealsWidget = () => {
               
               const params = new URLSearchParams();
               params.append('flightSearch', flightSearchCode);
-              params.append('destination_airports', '0');
-              params.append('origin_airports', '1');
               params.append('marker', '250882');
               
               window.location.href = `https://book.gotraveled.com/?${params.toString()}`;
