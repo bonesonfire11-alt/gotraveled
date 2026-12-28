@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
-import { FaCalendar, FaClock } from 'react-icons/fa';
 import { blogArticles } from '@/lib/blog-articles';
+import Newsletter from '@/components/Newsletter';
 
 export const metadata: Metadata = {
   title: 'Travel Blog - Tips, Guides & Inspiration | GoTraveled',
@@ -13,85 +13,58 @@ export const metadata: Metadata = {
 export default function BlogPage() {
   const articles = blogArticles;
 
-  const categories = ['All', 'Road Trips', 'Destinations', 'Hotels', 'Flights', 'Travel Tips'];
-
   return (
     <div>
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-primary to-secondary text-white py-20">
+      <section className="bg-ink text-white py-20">
         <div className="container-custom text-center">
-          <h1 className="text-4xl md:text-5xl font-bold mb-4">
-            Travel Blog & Guides
+          <p className="eyebrow !text-accent mb-4">Stories &amp; guides</p>
+          <h1 className="text-4xl md:text-5xl font-semibold mb-4">
+            The Travel Journal
           </h1>
-          <p className="text-xl">
-            Get inspired with expert travel tips, destination guides, and insider knowledge
+          <p className="text-lg text-white/60 max-w-2xl mx-auto font-light">
+            Expert travel tips, destination guides, and hard-won lessons from the road
           </p>
-        </div>
-      </section>
-
-      {/* Categories */}
-      <section className="py-8 bg-white border-b">
-        <div className="container-custom">
-          <div className="flex flex-wrap gap-4 justify-center">
-            {categories.map((category) => (
-              <button
-                key={category}
-                className={`px-6 py-2 rounded-full font-semibold transition-all ${
-                  category === 'All'
-                    ? 'bg-primary text-white'
-                    : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
-                }`}
-              >
-                {category}
-              </button>
-            ))}
-          </div>
         </div>
       </section>
 
       {/* Featured Article */}
       <section className="py-16 bg-cream">
         <div className="container-custom">
-          <h2 className="text-2xl font-bold mb-8">Featured Article</h2>
           <Link href={`/blog/${articles[0].slug}`} className="card group overflow-hidden grid md:grid-cols-2">
-            <div className="relative h-64 md:h-auto">
+            <div className="relative h-64 md:h-auto overflow-hidden">
               <Image
                 src={articles[0].image}
                 alt={articles[0].title}
                 fill
-                className="object-cover group-hover:scale-110 transition-transform duration-500"
+                className="object-cover group-hover:scale-105 transition-transform duration-700"
               />
             </div>
-            <div className="p-8">
-              <span className="bg-primary text-white px-3 py-1 rounded-full text-sm font-semibold">
-                {articles[0].category}
-              </span>
-              <h3 className="text-3xl font-bold mt-4 mb-4 group-hover:text-primary transition-colors">
+            <div className="p-8 md:p-10 flex flex-col justify-center">
+              <div className="flex items-center gap-3 text-[11px] uppercase tracking-widest text-ink/40 font-semibold mb-4">
+                <span className="text-accent">{articles[0].category}</span>
+                <span className="w-1 h-1 rounded-full bg-ink/20"></span>
+                <span>{articles[0].date}</span>
+                <span className="w-1 h-1 rounded-full bg-ink/20"></span>
+                <span>{articles[0].readTime} read</span>
+              </div>
+              <h3 className="text-2xl md:text-3xl font-semibold font-display mb-4 group-hover:text-primary transition-colors leading-snug">
                 {articles[0].title}
               </h3>
-              <p className="text-gray-600 mb-6">{articles[0].excerpt}</p>
-              <div className="flex items-center gap-4 text-sm text-gray-500">
-                <div className="flex items-center gap-1">
-                  <FaCalendar className="text-primary" />
-                  <span>{articles[0].date}</span>
-                </div>
-                <div className="flex items-center gap-1">
-                  <FaClock className="text-primary" />
-                  <span>{articles[0].readTime}</span>
-                </div>
-              </div>
+              <p className="text-ink/60 leading-relaxed line-clamp-3">{articles[0].excerpt}</p>
+              <span className="mt-6 text-primary font-semibold text-sm">Read the guide →</span>
             </div>
           </Link>
         </div>
       </section>
 
       {/* Articles Grid */}
-      <section className="py-16 bg-white">
+      <section className="py-16 bg-cream border-t border-ink/5">
         <div className="container-custom">
-          <h2 className="text-2xl font-bold mb-8">Latest Articles</h2>
+          <h2 className="text-2xl font-semibold font-display mb-8">Latest Articles</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {articles.slice(1).map((article) => (
-              <Link 
+              <Link
                 key={article.slug}
                 href={`/blog/${article.slug}`}
                 className="card group"
@@ -101,27 +74,19 @@ export default function BlogPage() {
                     src={article.image}
                     alt={article.title}
                     fill
-                    className="object-cover group-hover:scale-110 transition-transform duration-500"
+                    className="object-cover group-hover:scale-105 transition-transform duration-700"
                   />
                 </div>
                 <div className="p-6">
-                  <span className="bg-sand text-primary px-3 py-1 rounded-full text-sm font-semibold">
-                    {article.category}
-                  </span>
-                  <h3 className="text-xl font-bold mt-3 mb-2 group-hover:text-primary transition-colors">
+                  <div className="flex items-center gap-3 text-[11px] uppercase tracking-widest text-ink/40 font-semibold mb-3">
+                    <span className="text-accent">{article.category}</span>
+                    <span className="w-1 h-1 rounded-full bg-ink/20"></span>
+                    <span>{article.readTime} read</span>
+                  </div>
+                  <h3 className="text-xl font-semibold font-display mb-2 group-hover:text-primary transition-colors leading-snug">
                     {article.title}
                   </h3>
-                  <p className="text-gray-600 mb-4">{article.excerpt}</p>
-                  <div className="flex items-center gap-4 text-sm text-gray-500">
-                    <div className="flex items-center gap-1">
-                      <FaCalendar className="text-primary" />
-                      <span>{article.date}</span>
-                    </div>
-                    <div className="flex items-center gap-1">
-                      <FaClock className="text-primary" />
-                      <span>{article.readTime}</span>
-                    </div>
-                  </div>
+                  <p className="text-ink/60 text-[15px] leading-relaxed line-clamp-3">{article.excerpt}</p>
                 </div>
               </Link>
             ))}
@@ -130,23 +95,8 @@ export default function BlogPage() {
       </section>
 
       {/* Newsletter CTA */}
-      <section className="py-16 bg-primary text-white">
-        <div className="container-custom text-center">
-          <h2 className="text-3xl font-bold mb-4">Never Miss a Travel Tip</h2>
-          <p className="text-xl mb-8">
-            Subscribe to our newsletter for exclusive deals and travel inspiration
-          </p>
-          <div className="max-w-md mx-auto flex gap-4">
-            <input
-              type="email"
-              placeholder="Enter your email"
-              className="flex-1 px-6 py-4 rounded-lg text-gray-900 focus:outline-none focus:ring-2 focus:ring-white"
-            />
-            <button className="bg-white text-primary px-8 py-4 rounded-lg font-semibold hover:bg-ink/5 transition-colors">
-              Subscribe
-            </button>
-          </div>
-        </div>
+      <section className="py-24 bg-ink">
+        <Newsletter />
       </section>
     </div>
   );

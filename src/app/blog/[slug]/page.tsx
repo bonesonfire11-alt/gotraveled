@@ -100,10 +100,10 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
           className="object-cover"
           priority
         />
-        <div className="absolute inset-0 bg-black/50" />
+        <div className="absolute inset-0 bg-gradient-to-b from-ink/60 via-ink/40 to-ink/80" />
         <div className="absolute inset-0 flex items-end">
           <div className="container-custom pb-10 text-white">
-            <span className="bg-primary px-3 py-1 rounded-full text-sm font-semibold">
+            <span className="bg-accent text-ink px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-widest">
               {article.category}
             </span>
             <h1 className="text-3xl md:text-5xl font-bold mt-4 max-w-3xl">{article.title}</h1>
@@ -148,26 +148,26 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
           ))}
 
           {article.bottomLine && (
-            <div className="bg-sand border-l-4 border-primary p-6 rounded-r-lg mt-8">
+            <div className="bg-sand border-l-4 border-accent p-6 rounded-r-lg mt-8">
               <h2 className="text-lg font-bold mb-2">The bottom line</h2>
               <p className="text-gray-700">{article.bottomLine}</p>
             </div>
           )}
 
           {/* End-of-article CTA */}
-          <div className="mt-12 rounded-2xl bg-gradient-to-r from-primary to-secondary p-8 text-white">
+          <div className="mt-12 rounded-2xl bg-ink p-8 md:p-10 text-white">
             <h2 className="text-2xl font-bold">Ready to plan this trip?</h2>
             <p className="mt-2 text-white/70">
               Compare flights, hotels, and car rentals in one place — or call us and a real travel specialist will help you build the itinerary.
             </p>
             <div className="mt-6 flex flex-wrap gap-4">
-              <Link href="/flights" className="px-6 py-3 bg-white text-primary font-semibold rounded-lg hover:shadow-lg transition-all">
+              <Link href="/flights" className="px-6 py-3 bg-white text-ink font-semibold rounded-full hover:shadow-lg transition-all">
                 Search flights
               </Link>
-              <Link href="/hotels" className="px-6 py-3 bg-white/20 text-white font-semibold rounded-lg border border-white/40 hover:bg-white/30 transition-all">
+              <Link href="/hotels" className="px-6 py-3 bg-white/10 text-white font-semibold rounded-full border border-white/25 hover:bg-white/20 transition-all">
                 Search hotels
               </Link>
-              <a href="tel:+18449667866" className="px-6 py-3 bg-white/20 text-white font-semibold rounded-lg border border-white/40 hover:bg-white/30 transition-all">
+              <a href="tel:+18449667866" className="px-6 py-3 bg-white/10 text-white font-semibold rounded-full border border-white/25 hover:bg-white/20 transition-all">
                 Call +1 (844) 966-7866
               </a>
             </div>
@@ -183,19 +183,19 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
             {/* Sidebar */}
             <aside className="lg:col-span-1">
               <div className="sticky top-24 space-y-8">
-                <div className="rounded-2xl bg-gradient-to-br from-primary to-secondary p-6 text-white">
+                <div className="rounded-2xl bg-ink p-6 text-white">
                   <h2 className="text-lg font-bold">Plan your trip</h2>
                   <p className="mt-2 text-sm text-white/70">
                     Flights, hotels, cars and tours — compare everything in one place.
                   </p>
                   <div className="mt-4 space-y-2">
-                    <Link href="/flights" className="block rounded-lg bg-white px-4 py-2.5 text-center text-sm font-semibold text-primary hover:shadow-lg transition-all">
+                    <Link href="/flights" className="block rounded-full bg-white px-4 py-2.5 text-center text-sm font-semibold text-ink hover:shadow-lg transition-all">
                       Search flights
                     </Link>
-                    <Link href="/hotels" className="block rounded-lg bg-white/15 px-4 py-2.5 text-center text-sm font-semibold text-white border border-white/40 hover:bg-white/25 transition-all">
+                    <Link href="/hotels" className="block rounded-full bg-white/10 px-4 py-2.5 text-center text-sm font-semibold text-white border border-white/25 hover:bg-white/20 transition-all">
                       Search hotels
                     </Link>
-                    <Link href="/cars" className="block rounded-lg bg-white/15 px-4 py-2.5 text-center text-sm font-semibold text-white border border-white/40 hover:bg-white/25 transition-all">
+                    <Link href="/cars" className="block rounded-full bg-white/10 px-4 py-2.5 text-center text-sm font-semibold text-white border border-white/25 hover:bg-white/20 transition-all">
                       Rent a car
                     </Link>
                   </div>
