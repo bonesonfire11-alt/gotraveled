@@ -4,13 +4,14 @@ import { useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { FiMenu, FiX, FiPhone, FiMail } from 'react-icons/fi';
-import { FaPlane, FaHotel, FaCar, FaTaxi, FaUmbrellaBeach, FaMapMarkedAlt, FaShoppingBag, FaNewspaper } from 'react-icons/fa';
+import { FaPlane, FaHotel, FaCar, FaTaxi, FaUmbrellaBeach, FaMapMarkedAlt, FaShoppingBag, FaNewspaper, FaTag } from 'react-icons/fa';
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const navigation = [
     { name: 'Flights', href: '/flights', icon: FaPlane },
+    { name: 'Deals', href: '/deals', icon: FaTag },
     { name: 'Hotels', href: '/hotels', icon: FaHotel },
     { name: 'Cars', href: '/cars', icon: FaCar },
     { name: 'Transfers', href: '/transfers', icon: FaTaxi },

@@ -58,6 +58,20 @@ Sent from GoTraveled Tour Inquiry Form
         `;
         break;
 
+      case 'deal-alert':
+        subject = `Deal Alert Signup: ${data.email} — ${data.destination}`;
+        emailBody = `
+New Flight Deal Alert Signup
+
+Email: ${data.email}
+Destination interested in: ${data.destination}
+
+---
+This visitor wants to be emailed when cheap flights to ${data.destination} appear.
+Sent from GoTraveled Deal Alert Form
+        `;
+        break;
+
       case 'newsletter':
         subject = `Newsletter Signup: ${data.email}`;
         emailBody = `
