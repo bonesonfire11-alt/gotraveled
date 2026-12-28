@@ -9,7 +9,7 @@ const CITY_NAMES: Record<string, string> = {
 };
 
 // High-demand US-origin international routes
-const ROUTES = [
+const US_ROUTES = [
   { origin: 'NYC', destination: 'LON' },
   { origin: 'LAX', destination: 'TYO' },
   { origin: 'NYC', destination: 'PAR' },
@@ -22,13 +22,28 @@ const ROUTES = [
   { origin: 'MIA', destination: 'CUN' },
 ];
 
-export async function GET() {
+// High-demand India-origin international routes
+const IN_ROUTES = [
+  { origin: 'DEL', destination: 'DXB' },
+  { origin: 'BOM', destination: 'DXB' },
+  { origin: 'DEL', destination: 'BKK' },
+  { origin: 'BOM', destination: 'SIN' },
+  { origin: 'DEL', destination: 'LON' },
+  { origin: 'BOM', destination: 'DPS' },
+  { origin: 'DEL', destination: 'SIN' },
+  { origin: 'BOM', destination: 'BKK' },
+];
+
+export async function GET(request: Request) {
   try {
     const token = process.env.TRAVELPAYOUTS_API_TOKEN;
 
     if (!token) {
       return NextResponse.json({ deals: [], configured: false });
     }
+
+    const region = new URL(request.url).searchParams.get("region");
+    const ROUTES = region === "in" ? IN_ROUTES : US_ROUTES;
 
     const results = await Promise.allSettled(
       ROUTES.map(async (route) => {
