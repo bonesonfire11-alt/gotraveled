@@ -98,14 +98,31 @@ Sent from GoTraveled Newsletter Form
       const resend = new Resend(process.env.RESEND_API_KEY);
       const fromEmail = process.env.RESEND_FROM_EMAIL || 'GoTraveled <noreply@gotraveled.com>';
 
-      const result = await resend.emails.send({
-        from: fromEmail,
+      const payload = {
         to: [toEmail],
         cc: ccEmail ? [ccEmail] : undefined,
         replyTo: data.email || undefined,
         subject,
         text: emailBody,
-      });
+      };
+
+      let result = await resend.emails.send({ from: fromEmail, ...payload });
+
+      // If the sending domain isn't verified yet, retry through Resend's
+      // sandbox sender. Sandbox sends can only reach the Resend account
+      // owner's own address, so the recipient is overridden too — the lead
+      // still lands in an inbox the owner reads. Once gotraveled.com verifies
+      // in Resend, the primary send succeeds and this fallback never fires.
+      if (result.error) {
+        console.error('Resend primary send failed, trying sandbox sender:', result.error);
+        result = await resend.emails.send({
+          from: 'GoTraveled <onboarding@resend.dev>',
+          to: ['bonesonfire11@gmail.com'],
+          replyTo: data.email || undefined,
+          subject,
+          text: emailBody,
+        });
+      }
 
       if (result.error) {
         console.error('Resend error:', result.error);

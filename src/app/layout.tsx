@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { Inter, Fraunces } from 'next/font/google';
+import Script from 'next/script';
 import './globals.css';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
@@ -59,6 +60,10 @@ export default function RootLayout({
         <main className="min-h-screen">{children}</main>
         <Footer />
         <Analytics />
+        {/* Travelpayouts Drive — auto-monetization platform. Modules are
+            controlled from the Travelpayouts dashboard (all OFF by default);
+            the loader itself is inert until features are enabled there. */}
+        <Script src="https://mn-tz.com/MTc4MzU.js?t=17835" strategy="lazyOnload" data-cmp-ab="2" />
       </body>
     </html>
   );
