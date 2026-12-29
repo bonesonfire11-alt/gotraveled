@@ -20,6 +20,119 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    slug: 'utah-national-parks-road-trip-itinerary',
+    title: 'Utah National Parks Road Trip: A 7-Day Mighty 5 Itinerary That Actually Works',
+    excerpt: 'A realistic 7-day Utah national parks road trip through Arches, Canyonlands, Capitol Reef, Bryce Canyon, and Zion — with real drive distances, 2026 park fee math, crowd strategy, and the mistakes that quietly wreck this itinerary.',
+    image: '/img/blog/utah-national-parks-road-trip-itinerary.jpg',
+    category: 'Road Trips',
+    date: 'December 29, 2026',
+    readTime: '10 min',
+    keywords: ['utah national parks road trip', 'mighty 5 itinerary', 'utah mighty 5 road trip', '7 day utah national parks itinerary', 'arches canyonlands capitol reef bryce zion itinerary', 'southern utah road trip'],
+    sections: [
+      {
+        heading: 'The couple doing the math wrong in Moab',
+        paragraphs: [
+          'At a gas station in Moab last spring, I watched a couple unfold a paper map across the hood of their rental SUV and realize they had planned the impossible. Four days. Five parks. A sunrise hike they refused to skip. The husband kept saying, "It\'s only two inches on the map." His wife looked at him the way you look at someone who has just confessed to a crime.',
+          'A Utah national parks road trip looks compact until you drive it. The Mighty 5 — Arches, Canyonlands, Capitol Reef, Bryce Canyon, and Zion — sit in the same red-rock region, but they\'re separated by long empty highways and by the fact that every park deserves more than a windshield stop. You can see all five in seven days. You can\'t see them well by treating the trip like a scavenger hunt.',
+          'This is the version I\'d hand a friend: based on Utah\'s official 7-day route, adjusted for human energy, and updated for the 2026 fee rules that matter especially for Canadian and other international visitors.',
+        ],
+      },
+      {
+        heading: 'The route at a glance',
+        paragraphs: [
+          'The cleanest route starts in Salt Lake City, crosses to Moab, then bends southwest through Capitol Reef, Bryce Canyon, and Zion. Utah\'s tourism office pegs the core trip at roughly 774 miles over seven days. Add scenic drives, viewpoints, wrong turns, and parking-lot circling; the real total will be higher.',
+          'I prefer east to west because the longest driving day comes early, while everyone\'s fresh. It also puts Capitol Reef — the park people underestimate — in the middle, exactly where a slower day prevents red-rock fatigue.',
+          'Base yourself in Moab for two or three nights, Torrey for two, Bryce Canyon City or the lodge area for one, then Springdale or inside Zion for the final night. If you\'re using different airports, compare one-way pricing through the [rental car search](/cars) before locking hotels; the drop fee sometimes costs less than backtracking.',
+        ],
+        list: [
+          'Day 1: arrive in Salt Lake City and stock up',
+          'Day 2: drive about 240 miles to Moab',
+          'Day 3: Arches',
+          'Day 4: Canyonlands Island in the Sky, then Torrey',
+          'Day 5: Capitol Reef',
+          'Day 6: Scenic Byway 12 to Bryce Canyon',
+          'Day 7: Zion',
+        ],
+      },
+      {
+        heading: 'Days 1-2: Salt Lake City to Moab without wasting the drive',
+        paragraphs: [
+          'If you land in Salt Lake before mid-afternoon, resist sprinting straight for Moab. Buy water, snacks, electrolytes, sunscreen, and a cheap cooler in the city. Fill the tank. Download everything before you leave reliable signal — the [offline maps setup](/blog/offline-maps-road-trip) matters because southern Utah still has long dead zones.',
+          'The drive to Moab is about 240 miles. It begins as interstate efficiency, then gradually empties until the land takes over. Helper is a worthwhile leg-stretch; Green River is the practical fuel and food stop. The goal isn\'t a heroic arrival time. It\'s reaching Moab early enough to eat, sleep, and start tomorrow before the crowds.',
+          'Moab is busy, dusty, expensive in season, and completely useful. You\'re not there for charm. You\'re there because it sits between two heavyweight parks.',
+        ],
+      },
+      {
+        heading: 'Day 3: Arches is a timing game',
+        paragraphs: [
+          'Arches contains roughly 2,000 natural sandstone arches in a surprisingly driveable park. The main road runs 18 miles one way, which tricks people into budgeting two hours. Technically, possible. Emotionally, a waste. The park rewards stopping, walking, waiting for light, and stopping again twenty feet later because the rock changed shape.',
+          'For 2026, Arches does not require timed-entry reservations. That doesn\'t mean 10am on a spring Saturday will be pleasant. The National Park Service recommends entering before 8am or after 3pm during busy periods. Go early for the Windows Section and Double Arch, retreat to Moab for lunch, then return late for Delicate Arch.',
+          'Delicate Arch is famous for a reason, but it\'s not a casual stroll. The round trip is about 3 miles with roughly 480 feet of climbing, much of it across shadeless slickrock. Carry at least a quart of water per person, more in heat, and don\'t let the sunset crowd rush you near the edge. If the full hike isn\'t right for your group, the lower viewpoint is a legitimate alternative.',
+          'Honest criticism: Arches can feel like a beautiful traffic jam. People idle for parking and the famous stops collect tripod forests. The solution isn\'t urgency. It\'s fewer stops done better.',
+        ],
+      },
+      {
+        heading: 'Day 4: Canyonlands in the morning, Torrey by dinner',
+        paragraphs: [
+          'Canyonlands makes first-time visitors go quiet. Instead of standing beside arches, you stand on the edge of a broken plateau looking down into layers of canyon country. For this itinerary, focus only on Island in the Sky. The park\'s districts are not quick side trips from each other; trying to squeeze in two is how people spend all day driving and remember nothing.',
+          'Start at Mesa Arch. The loop is about 0.6 miles and takes most people half an hour, though sunrise can feel like a concert. If you don\'t need the exact glow-under-the-arch photo, arrive later and enjoy some breathing room. Then drive to Grand View Point. The full trail is 1.8 miles round trip, exposed along the rim, and worth it for steady walkers.',
+          'Water is scarce, shade is rare, and trails may be marked by cairns rather than friendly signs. Bring more water than feels necessary. By early afternoon, drive west toward Torrey. Utah\'s route counts this as roughly a 160-mile repositioning day after the park visit: Canyonlands gets your morning, the road gets your afternoon.',
+        ],
+      },
+      {
+        heading: 'Day 5: Capitol Reef is the quiet overachiever',
+        paragraphs: [
+          'Capitol Reef is where this itinerary either becomes thoughtful or falls apart. Because it lacks the name recognition of Zion and Arches, people often give it three hours between checkout and the next hotel. Bad move. Capitol Reef isn\'t filler. It\'s where the trip finally slows down enough to feel personal.',
+          'The park follows the Waterpocket Fold, a roughly 100-mile wrinkle in the Earth\'s crust, but the detail many travelers remember is smaller: the historic orchards of Fruita. Pioneers planted fruit trees here beginning in the late nineteenth century, and the park still maintains around 1,900 to 2,000 of them. Depending on season, you\'ll see blossoms, ripening fruit, or harvest activity.',
+          'The Scenic Drive is a 7.9-mile paved road, with dirt spurs into Grand Wash and Capitol Gorge when conditions allow. Stop at the Fremont petroglyph panels along Highway 24, walk at least one canyon wash, and check whether the little Gifford House area is open. Capitol Reef rewards curiosity more than checklist energy.',
+          'If you only have six days, don\'t delete this first. Cut the Salt Lake sightseeing day instead. Capitol Reef is the palate cleanser that keeps Bryce and Zion from becoming just two more crowds.',
+        ],
+      },
+      {
+        heading: 'Day 6: Scenic Byway 12 and Bryce Canyon',
+        paragraphs: [
+          'The drive from Torrey to Bryce Canyon is about 115 miles on Scenic Byway 12, and it\'s one of the rare transfer days that feels like part of the attraction. You\'ll climb, descend, cross open slickrock country, and pass enough pullouts to destroy your schedule. Pick two or three. Keep moving. Bryce deserves your afternoon.',
+          'Bryce is not technically a canyon; it\'s a series of amphitheaters filled with hoodoos — skinny red-and-orange rock spires that look invented until you stand in front of them. The classic first hike is the Queen\'s Garden and Navajo Loop combination: 2.9 miles, 625 feet of elevation gain, usually two to three hours. The park recommends hiking clockwise — down Queen\'s Garden and up Navajo — because the views unfold better and ascending the steeper side is safer.',
+          'Here\'s what many itinerary writers gloss over: Bryce is high. The park averages around 8,000 feet and climbs above 9,000; effective oxygen is roughly three-quarters of sea level. A hike that feels easy at home can feel rude here. Start slowly, drink constantly, and remember Bryce\'s cruel design — you descend first, so the hard part comes when you\'re already tired.',
+          'If amphitheater parking is full, use the free shuttle when it\'s operating. It isn\'t mandatory, but it\'s the least annoying way to reach the busiest viewpoints. Then stay for sunset. The hoodoos don\'t merely change color; they seem to change temperature.',
+        ],
+      },
+      {
+        heading: 'Day 7: Zion, where the shuttle sets the rhythm',
+        paragraphs: [
+          'From Bryce, it\'s roughly 80 miles to Zion. You\'ll feel the shift before Springdale: more traffic, hotels, people. Zion is spectacular, but it isn\'t subtle. The canyon walls rise so close overhead that the place feels architectural, as if a river carved a cathedral and invited millions to walk the nave.',
+          'During shuttle season, plan around the Zion Canyon shuttle rather than fighting it. No separate ticket or reservation is required for most of the canyon. Park at the visitor center or use the Springdale line. Don\'t build your day around catching the final shuttle; miss it and you may walk miles out.',
+          'For a first visit, Riverside Walk is the low-stress classic, and the bottom-up Narrows begins where the pavement ends. You don\'t need a permit for that bottom-up route, but you do need respect for cold water, slippery rock, and flash-flood forecasts. Angels Landing is different: everyone needs a permit for the chained section beyond Scout Lookout. You can hike to Scout Lookout without one — and frankly, for many travelers, that\'s enough view for the risk tolerance they actually have.',
+          'End in Springdale with dinner and no guilt. Zion will try to convince you that you missed six essential hikes. You didn\'t. You finished tired, but not hollowed out.',
+        ],
+      },
+      {
+        heading: 'The 2026 fee math most road-trippers miss',
+        paragraphs: [
+          'For a private vehicle in 2026, standard seven-day entrance passes are: Arches $30, Canyonlands $30, Capitol Reef $20, Bryce Canyon $35, and Zion $35. That\'s $150 per vehicle if you pay park by park.',
+          'For U.S. residents, the America the Beautiful annual pass is $80. Since this itinerary alone would otherwise cost $150, buying the pass is obvious. It covers the vehicle at per-vehicle parks and remains useful for a year.',
+          'For non-U.S. residents — including Canadians — the new rules are harsher. Beginning in 2026, nonresidents age 16 and older pay an additional $100 per person at certain heavily visited parks, including Bryce Canyon and Zion, unless admitted with an annual or America the Beautiful pass. The nonresident pass costs $250 and covers the vehicle. One adult visiting Bryce and Zion could otherwise face $200 in extra fees; two adults would face $400. Suddenly $250 isn\'t a souvenir purchase; it\'s damage control.',
+          'Bring a card. Several entrance stations are credit/debit only or strongly prefer cards, and Bryce is cashless. The [road trip essentials checklist](/blog/road-trip-essentials-packing-list) covers water storage, charging cables, first aid, and the small things that become big things an hour from the nearest town.',
+        ],
+      },
+      {
+        heading: 'Mistakes and FAQs: the part that saves the trip',
+        paragraphs: [
+          'The biggest mistake is changing hotels every night; checkout costs attention, not just time. The second is treating all five parks alike. Arches and Bryce can deliver in one well-timed day, Capitol Reef wants curiosity, and Zion can swallow two days but reward one. The third is underestimating heat, altitude, and distance. Keep the tank above half, carry water, and check conditions each morning.',
+          'Don\'t turn the trip into a photography assignment unless photography is why you\'re traveling. Pick two golden-hour priorities. Let the rest be ordinary; ordinary moments are usually where road trips become memorable.',
+        ],
+        list: [
+          'Is seven days enough? Yes, as a highlights trip. Nine or ten days is better for long hikes.',
+          'Which direction is best? Salt Lake to Moab, then west, puts the longest transfer first. Reverse works if Las Vegas flights are cheaper.',
+          'Do you need reservations? In 2026, none of these parks require timed entry and Zion\'s shuttle doesn\'t require one. Angels Landing does.',
+          'Can you do it in an RV? Yes, but parking, wind, shuttles, and campground availability change the rhythm. Read our [RV rental cost breakdown](/blog/rv-rental-cost) first.',
+          'Best season? Spring and fall balance access and temperature but bring crowds. Summer demands early starts. Winter is quiet, though snow and ice can close roads or trails.',
+        ],
+      },
+    ],
+    bottomLine: 'Seven days is enough if you stop trying to win the trip. Start early at Arches and Canyonlands, give Capitol Reef real time, respect Bryce\'s altitude, and let Zion\'s shuttle set the rhythm. Buy the right pass, carry extra water, and leave room for unplanned pullouts.',
+  },
+  {
     "slug": "flight-delay-compensation-guide",
     "title": "Flight Delayed or Cancelled? You Might Be Owed $650 — Here Is How Flight Compensation Actually Works",
     "excerpt": "A plain-English guide to flight delay compensation: which laws actually pay you (EU261, UK261), which do not (looking at you, America), real payout amounts, the catch with claim services like AirHelp, and when to just do it yourself for free.",
