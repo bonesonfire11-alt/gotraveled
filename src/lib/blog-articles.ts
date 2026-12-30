@@ -20,6 +20,116 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    "slug": "how-much-does-a-road-trip-cost",
+    "title": "How Much Does a Road Trip Cost? A Real 2026 Budget Breakdown",
+    "excerpt": "How much does a road trip cost in 2026? A realistic budget breakdown covering fuel, hotels, food, park fees, rental cars, hidden vehicle costs, and three sample seven-day totals.",
+    "image": "/img/blog/how-much-does-a-road-trip-cost.jpg",
+    "category": "Road Trips",
+    "date": "December 30, 2026",
+    "readTime": "10 min",
+    "keywords": [
+      "how much does a road trip cost",
+      "road trip cost breakdown",
+      "road trip budget",
+      "cost of a road trip",
+      "7 day road trip budget",
+      "road trip fuel cost calculator",
+      "cheap road trip budget"
+    ],
+    "sections": [
+      {
+        "heading": "The spreadsheet argument at a New Mexico gas station",
+        "paragraphs": [
+          "I met the couple at a fuel pump outside Tucumcari, both staring at the same phone calculator. She had budgeted $1,400 for their week on the road. He had already spent $986 by Wednesday and was acting as if the money had been stolen. It hadn't. They had simply counted gas, forgotten hotel taxes, treated meals as if everyone would be happy with crackers, and left no room for the $35 park entrance, the $12 overlook parking, the laundry, the coffee, or the blown tire repair.",
+          "So, how much does a road trip cost? For a careful solo traveler, a seven-day trip can work around $1,100 to $1,500. A couple traveling midrange should expect roughly $2,200 to $2,800. A family wanting comfort often lands between $3,200 and $4,500 before flights or major car repairs. Those are not fantasy numbers. They're the shape the budget takes once you count everything people pretend won't happen.",
+          "Road trip costs are controllable. You can choose fewer miles, better overnight stops, smarter meals, and a vehicle that matches the route. Let's build the budget the way I wish more people did before turning the key."
+        ]
+      },
+      {
+        "heading": "How much does a road trip cost at a glance?",
+        "paragraphs": [
+          "A road trip budget has five big pieces: fuel, lodging, food, fees or attractions, and vehicle costs. Fuel gets the attention because it is visible at the pump. Lodging usually deserves the attention because it is the largest controllable expense. Food is the shapeshifter. Fees are small until they aren't. Vehicle costs are the ones people omit because the car was already sitting in the driveway.",
+          "Use these broad planning ranges for the lower 48 and southern Canada. They assume normal motels or midrange hotels, not luxury resorts, and they include a modest miscellaneous cushion:",
+          "Budget style changes the answer more than distance does. A camping, picnic-minded couple driving 1,500 miles can spend less than a hotel-and-restaurant couple driving 900."
+        ],
+        "list": [
+          "Careful solo traveler: about $150 to $215 per day, or $1,050 to $1,500 for a week.",
+          "Couple traveling midrange: about $315 to $400 per day, or $2,200 to $2,800 for a week.",
+          "Family of four in one comfortable room: about $450 to $640 per day, or $3,150 to $4,500 for a week.",
+          "Camping-heavy trips can come in lower; national park gateway towns, festival weekends, winter holidays, and city centers push costs higher."
+        ]
+      },
+      {
+        "heading": "Fuel math: the one cost you can calculate almost exactly",
+        "paragraphs": [
+          "The formula is simple: total miles divided by real-world mpg, multiplied by the price per gallon. Don't use the happiest number on the window sticker if your car is loaded, boxed, roof-racked, or climbing mountains. Use the mpg you actually see after a few highway tanks.",
+          "On December 30, 2026, [AAA's national average](https://gasprices.aaa.com/) for regular gasoline was $3.337 per gallon. At that price, 1,000 miles costs about $98 in a vehicle averaging 34 mpg, $108 at 31 mpg, $133 at 25 mpg, $167 at 20 mpg, and $222 at 15 mpg. The difference between a sensible compact SUV and a thirsty large vehicle over a 1,500-mile week can be $100 to $200 — real money, but usually less than one night in a good hotel.",
+          "For perspective, the EPA lists the 2026 Honda CR-V AWD hybrid at 34 mpg highway and the nonhybrid 1.5-liter CR-V AWD at 31 mpg highway in the official [fueleconomy.gov listings](https://fueleconomy.gov/feg/bymodel/2026_Honda_CR-V.shtml). The bigger fuel mistakes are driving 80 mph everywhere, carrying an unnecessary cargo box, and backtracking."
+        ]
+      },
+      {
+        "heading": "Lodging is the budget boss",
+        "paragraphs": [
+          "Hotel rates decide whether a week feels affordable or faintly ridiculous. [CoStar's November 2026 national hotel data](https://www.costar.com/products/str-benchmark/resources/press-releases/us-hotel-performance-november-2026) put the US average daily rate at $161.18, while the week ending December 19 averaged $147.75. That's an average across the whole market, not a promise for the town you need. A plain interstate motel can be $105 before tax. A basic room near a famous national park entrance in summer can be double that and still feel tired.",
+          "The line item people miss is tax and fees. A $149 room rarely costs $149 after occupancy taxes, local charges, parking, or resort-style add-ons. I budget 12 to 18 percent above the displayed nightly rate unless the booking screen shows the final total clearly. Six nights at a displayed $160 can therefore become $1,070 or more, not the $960 your quick mental math predicted.",
+          "Location is a cost too. The cheapest room forty minutes outside the park can cost eighty minutes of driving every day. Compare [hotel prices along your actual route](/hotels), then make the trade-off consciously. Sometimes paying $35 more buys back sunrise."
+        ]
+      },
+      {
+        "heading": "Food: the flexible line that quietly doubles",
+        "paragraphs": [
+          "Food doesn't feel dangerous because each purchase looks small. That's exactly why it eats budgets. A realistic self-catering day might run $30 to $45 per adult: coffee and breakfast groceries, a picnic or simple lunch, snacks, and a casual dinner. A restaurant-heavy day in tourist areas can run $60 to $90 per adult before alcohol. Multiply the difference by two people and seven days and you have found several hundred dollars hiding between the granola bars.",
+          "My workable compromise is one proper restaurant meal per day. Breakfast comes from groceries, a hotel breakfast that's genuinely included, or a simple diner. Lunch is picnic food, because lunchtime restaurants consume both money and daylight. Dinner becomes the meal you enjoy properly. It isn't deprivation; it's choosing where pleasure actually happens.",
+          "For families, the multiplier is brutal. Four people can spend $28 on a grocery breakfast or $75 on a restaurant breakfast without anyone ordering anything memorable. The [road trip essentials checklist](/blog/road-trip-essentials-packing-list) covers the cooler, water bottles, and small organization gear that makes grocery meals possible instead of aspirational."
+        ]
+      },
+      {
+        "heading": "Park fees, tolls, attractions, and death by small charges",
+        "paragraphs": [
+          "The small-charge category is where honest budgets go to be ambushed. Yellowstone charges $35 per private vehicle for seven consecutive days, according to the [National Park Service fee page](https://www.nps.gov/yell/planyourvisit/fees.htm). Many major parks charge similar per-vehicle fees. If your route includes several, look at the [America the Beautiful pass](https://www.nps.gov/planyourvisit/passes.htm): in 2026 it costs $80 for US residents and covers entrance and standard amenity fees at federal recreation sites for a year.",
+          "International visitors need to read the 2026 rules carefully. Nonresidents pay $250 for the annual pass, and nonresidents entering eleven heavily visited parks without an eligible annual pass pay an additional $100 per person age sixteen or older on top of the standard entrance fee. That can overturn a family budget faster than fuel ever will.",
+          "Then add tolls, parking, timed tickets, scenic railways, caves, museums, viewpoints, ferries, and the odd $8 vending-machine emergency. I give every traveler a minimum $20 to $30 per day miscellaneous allowance, more if the route is attraction-heavy. If you don't spend it, congratulations — that's your buffer. If you do, it was planned instead of demoralizing."
+        ]
+      },
+      {
+        "heading": "Your own car versus a rental: cost is not just the receipt",
+        "paragraphs": [
+          "Driving your own car feels free because the payment, insurance, and registration exist whether you travel or not. Economically, that isn't quite true. AAA's 2026 Your Driving Costs study puts the full average cost of owning and operating a new car at 86 cents per mile for 15,000 annual miles and 74 cents at 20,000 annual miles, once depreciation, finance, insurance, fuel, maintenance, taxes, and tires are included. But much of that cost is fixed. For trip budgeting, the practical cash cost is fuel plus extra maintenance and tire wear, not the entire ownership figure.",
+          "A rough personal-car wear allowance of 8 to 15 cents per mile is more honest than zero. On 1,500 miles, that's $120 to $225 in oil life, tires, brakes, and depreciation-like wear. You won't hand anyone that money during the trip, which is why people ignore it. The car remembers anyway.",
+          "Renting can still be the rational move when your own vehicle is unreliable, too small, inefficient, or inappropriate for winter or gravel. It can also protect a leased car from mileage overage. Rental prices are too local and date-sensitive for a universal quote, so compare [car rentals for your exact pickup city](/cars) before assuming either answer. And if you're tempted to solve comfort by renting an RV, read the separate [RV rental cost breakdown](/blog/rv-rental-cost) first — that's a different financial animal."
+        ]
+      },
+      {
+        "heading": "Three realistic seven-day road trip budgets",
+        "paragraphs": [
+          "A solo budget traveler driving 1,200 miles at 30 mpg spends about $133 on fuel at the December AAA average. Add six nights mixing simple motels and campsites at an average $85, or $510, plus food at $35 per day ($245), an $80 parks pass, and a $175 miscellaneous and maintenance allowance. The realistic total is around $1,143. It can drop below $1,000 with free camping where legal, visits with friends, or a shorter route — not by pretending food costs nothing.",
+          "A midrange couple covering 1,500 miles at 30 mpg spends about $167 on fuel. Six hotel nights at a final average of $175 cost $1,050. Food at $100 per day for two is $700. Add $250 for park entries, tolls, parking, and one or two paid attractions, then $175 for miscellaneous costs. Total: roughly $2,342. That number makes people wince, but it's what a comfortable week often costs even before flights to the starting city.",
+          "A family of four driving 1,800 miles at 20 mpg spends about $300 on fuel. Six nights in larger rooms or better-located family hotels at $220 cost $1,320. Food at $180 per day is $1,260. Add $450 for attractions and fees, plus $250 for laundry, snacks, parking, and contingencies. The total is about $3,580. Two hotel rooms, a theme-park-heavy route, or airport-car-rental pricing can push well beyond that."
+        ]
+      },
+      {
+        "heading": "How to lower road trip costs without ruining the trip",
+        "paragraphs": [
+          "Cut miles before cutting joy. A tighter loop with two or three bases saves fuel, hotel checkouts, tolls, energy, and the weird expense of being tired near convenience stores. Avoid one-night stays where possible because every move costs time and often food money. Travel Sunday through Thursday when the route allows; weekend compression around parks and scenic towns is real.",
+          "Use the picnic-lunch rule, refill water bottles, and buy snacks in grocery stores rather than at fuel stations. Refuel before the tiny tourist town when the price difference is obvious. Book cancellable lodging early, then check again a week before arrival. If prices fall, rebook. If they rise, you're protected.",
+          "Most importantly, don't confuse cheap with good value. A badly located motel, a miserable overnight drive, or skipping the signature experience can save money while damaging the point of traveling. Spend on the two things you came for. Be ruthless about the seven things you won't remember."
+        ]
+      },
+      {
+        "heading": "Road trip cost FAQ",
+        "paragraphs": [
+          "Is a road trip cheaper than flying? For two or more people traveling regionally, often yes, especially when airline baggage, airport parking, and a destination rental car are included. For one person crossing the country quickly, flying is frequently cheaper once hotels on the driving days are counted.",
+          "How much does a cross-country road trip cost? A one-way 2,800-mile drive at 30 mpg uses about 93 gallons, or roughly $312 in fuel at the December 30 AAA national average. The transportation fuel is not the main cost. Five or six hotel nights, food, one-way rental fees if applicable, attractions, and vehicle wear decide the real total.",
+          "What is a good daily road trip budget? A careful solo traveler can plan around $150 to $215 per day. A midrange couple should expect roughly $315 to $400 together. Families often need $450 to $640 per day unless camping and cooking most meals.",
+          "How much emergency money should you carry? I like a 10 to 15 percent contingency above the planned total, plus access to enough credit or savings for a tire, towing, or one unexpected hotel night. In remote winter country, don't treat that buffer as optional.",
+          "What is the biggest budgeting mistake? Counting fuel and calling it the trip cost. Fuel is the easiest number to calculate and rarely the biggest number that matters."
+        ]
+      }
+    ],
+    "bottomLine": "A realistic seven-day road trip costs about $1,100 to $1,500 solo, $2,200 to $2,800 for a midrange couple, and $3,200 to $4,500 for a family seeking comfort. Calculate fuel exactly, treat lodging and food as the real levers, count park fees before arrival, and keep a contingency buffer. The best road trip budget isn't the cheapest one; it's the one that still feels good on day six."
+  },
+
+  {
     slug: 'utah-national-parks-road-trip-itinerary',
     title: 'Utah National Parks Road Trip: A 7-Day Mighty 5 Itinerary That Actually Works',
     excerpt: 'A realistic 7-day Utah national parks road trip through Arches, Canyonlands, Capitol Reef, Bryce Canyon, and Zion — with real drive distances, 2026 park fee math, crowd strategy, and the mistakes that quietly wreck this itinerary.',
