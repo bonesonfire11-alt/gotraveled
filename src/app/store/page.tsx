@@ -11,7 +11,6 @@ export const metadata: Metadata = {
   keywords: 'travel store, travel gear, luggage, backpacks, travel accessories, travel products',
 };
 
-export const dynamic = 'force-dynamic';
 
 export default function StorePage() {
   const categories = [
