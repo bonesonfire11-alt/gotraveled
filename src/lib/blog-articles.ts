@@ -20,6 +20,118 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    "slug": "oregon-coast-road-trip-itinerary",
+    "title": "Oregon Coast Road Trip Itinerary: 5 Days on Highway 101",
+    "excerpt": "A realistic five-day Oregon coast road trip itinerary from Astoria to Brookings, with honest drive times, park fees, whale seasons, winter cautions, and the stops worth slowing down for.",
+    "image": "/img/blog/oregon-coast-road-trip-itinerary.jpg",
+    "category": "Road Trips",
+    "date": "December 31, 2026",
+    "readTime": "10 min",
+    "keywords": [
+      "Oregon coast road trip itinerary",
+      "Oregon coast road trip",
+      "Highway 101 Oregon itinerary",
+      "5 day Oregon coast itinerary",
+      "Astoria to Brookings road trip",
+      "Pacific Coast Scenic Byway Oregon",
+      "Oregon coast driving guide"
+    ],
+    "sections": [
+      {
+        "heading": "The couple reversing out of a Cannon Beach side street",
+        "paragraphs": [
+          "At 4:40 on a wet March afternoon, I watched a couple in a rented SUV reverse out of a Cannon Beach side street while arguing with a phone mounted crookedly on the dash. They thought 90 miles should take ninety minutes. This Oregon coast road trip itinerary exists because Highway 101 does not work like that. It is a two-lane coastal road that passes through towns, bends around headlands, slows behind RVs, and keeps offering reasons to stop.",
+          "Five days is enough to drive the whole coast well if you accept a few hard choices. Seven is kinder. Three is mostly a windshield tour with expensive seafood. The route below runs north to south from Astoria to Brookings, with realistic overnight bases and enough slack for weather. It is beautiful. It is also slower than the map suggests, and pretending otherwise is how people end up driving dark, unfamiliar curves after dinner."
+        ]
+      },
+      {
+        "heading": "How this Oregon coast road trip itinerary works",
+        "paragraphs": [
+          "The [Pacific Coast Scenic Byway](https://traveloregon.com/things-to-do/trip-ideas/scenic-drives/the-pacific-coast-scenic-byway/) covers about 363 miles from Astoria to Brookings. Travel Oregon calls it a 10-to-12-hour drive, while its city-to-city chart puts the same endpoints at roughly 340 miles and seven to eight hours without stops. Both numbers matter. One reflects a scenic byway; the other is only transportation. Neither behaves like an interstate day.",
+          "I prefer north to south. The ocean sits beside the passenger side, most viewpoints are easier to enter, and the scenery becomes wilder instead of peaking early. The trade-off is logistics. Portland to Astoria is about 96 miles, while Brookings back to Portland is roughly 320 miles or seven and a half hours inland. If you are not continuing into California, price a one-way rental through the [rental car search](/cars) before booking hotels. Sometimes the drop fee hurts less than sacrificing your final day to a return slog.",
+          "Use these bases for five full driving days: Cannon Beach or Manzanita, Newport, Florence, Gold Beach, then Brookings. Book cancellable rooms where possible; coastal fog is charming, coastal flooding is not."
+        ],
+        "list": [
+          "Day 1: Portland or Astoria to Cannon Beach and the north coast",
+          "Day 2: Cannon Beach to Newport, with one deliberate detour",
+          "Day 3: Newport, Yaquina Head, Cape Perpetua, and Florence",
+          "Day 4: Oregon Dunes, Coos Bay, Bandon, and Gold Beach",
+          "Day 5: Samuel H. Boardman State Scenic Corridor to Brookings"
+        ]
+      },
+      {
+        "heading": "Day 1: Astoria, Cannon Beach, and the north coast",
+        "paragraphs": [
+          "If you fly into Portland, do not count arrival day as a coast day unless your plane lands early. The drive to Astoria is about two hours in reasonable traffic. Astoria sits where the Columbia River meets the Pacific, and the scale of the water surprises first-timers. Walk part of the riverfront, watch ships pass under the Astoria-Megler Bridge, and use the Columbia River Maritime Museum as your bad-weather fallback.",
+          "From Astoria, Seaside is about 17 miles south; Cannon Beach is another 9 beyond that. Easy mileage, deceptive day. Ecola State Park, the forested headlands, and the first sight of Haystack Rock can consume the afternoon without effort.",
+          "Stay in Cannon Beach for restaurants and the classic first-night atmosphere, or near Manzanita for quieter streets. My honest opinion: Seaside is fun for families, but if your trip is about scenery rather than arcades and a busy promenade, treat it as a leg stretch rather than a major stop."
+        ]
+      },
+      {
+        "heading": "Day 2: Cannon Beach to Newport without overcommitting",
+        "paragraphs": [
+          "Cannon Beach to Newport is roughly 110 miles before detours. What ruins the day is trying to complete the 40-mile Three Capes Scenic Loop, climb around Cape Kiwanda, tour Tillamook, browse Lincoln City, whale-watch in Depoe Bay, and still arrive early. Pick a lane.",
+          "My favorite version leaves Highway 101 for part of the Three Capes route. Cape Meares brings cliffs and lighthouse atmosphere; Cape Kiwanda is the dramatic sandstone headland people climb despite warning signs they absolutely should not ignore. If weather or traffic is bad, skip the loop and use the direct highway. You will still see plenty of coast.",
+          "Depoe Bay is worth a pause even without a boat. [Oregon State Parks](https://stateparks.oregon.gov/index.cfm?do=things-to-do.whale-watching) says southbound gray whales usually pass from mid-December into mid-January; the spring migration begins around late March and can continue into June. Bring binoculars. With naked eyes, every whitecap becomes a whale for four minutes, then nothing is a whale.",
+          "End in Newport. It is practical rather than precious, with enough lodging and food choices to make the next morning easy."
+        ]
+      },
+      {
+        "heading": "Day 3: Yaquina Head, Cape Perpetua, and the road to Florence",
+        "paragraphs": [
+          "Start at Yaquina Head Outstanding Natural Area, just north of Newport. The [Bureau of Land Management](https://www.blm.gov/visit/yaquina-head-outstanding-natural-area) lists a $7 vehicle pass valid for three consecutive days, with the site open from 8am to sunset. Time the visit around low tide if you can; Cobble Beach’s tidepools are the point, and the tide does not care about your itinerary. The black cobbles are slippery and far more awkward underfoot than photos suggest.",
+          "Then give Yachats and Cape Perpetua real time. This is where the coast stops feeling like a beach vacation and starts feeling geological. Thor’s Well photographs like a drain in the ocean, but people get much too close for phone video. Watch from a safe, high position. Waves do not need to look theatrical to knock down someone standing on wet basalt.",
+          "Heceta Head Lighthouse is the classic afternoon stop. The uphill walk is short but enough that I would not promise it to someone with unstable footing in rain. Finish in Florence, eat early, and sleep; the dunes are better when you are not rushing through them in bad light."
+        ]
+      },
+      {
+        "heading": "Day 4: Oregon Dunes, Bandon, and the quieter south coast",
+        "paragraphs": [
+          "The Oregon Dunes National Recreation Area does not look like the rest of the coast. Sand rises in pale waves behind the highway, and the scale only makes sense once you stand on it. The [Forest Service](https://www.fs.usda.gov/r06/siuslaw/recreation/oregon-dunes-overlook-and-day-use) lists a $5 per-vehicle day-use fee at the Oregon Dunes Day Use area, paid by card at the automated machine. Access points differ: some are quiet pedestrian entries, others are OHV staging areas with engine noise. If you hate motors on beaches, do not accidentally plan your peaceful walk beside a riding area.",
+          "Continue through Coos Bay and North Bend, then slow down in Bandon. Old Town is compact, the crab and seafood are the draw, and Face Rock State Scenic Viewpoint supplies the sea-stack scenery people expect from Oregon postcards. Port Orford is smaller and less polished. That is exactly why I like it; the working port feels like a place rather than a stage set.",
+          "Reach Gold Beach by evening. Depending on exact stops, Florence to Gold Beach is roughly 125 miles, but the visual whiplash makes it feel longer: dunes, bridges, fishing boats, sea stacks, open headlands. Do not add inland detours unless you are willing to drop something else."
+        ]
+      },
+      {
+        "heading": "Day 5: Samuel H. Boardman is the finale, not a commute",
+        "paragraphs": [
+          "Gold Beach to Brookings is only about 29 miles. On a spreadsheet, that is a short final drive. In reality, the 12 ocean-hugging miles of Samuel H. Boardman State Scenic Corridor can absorb half a day. Let them.",
+          "Stop at Natural Bridges for the sea arches, Whaleshead Beach for an easier walk near the water, Arch Rock for a quick overlook, and Cape Ferrelo if weather and legs agree. Oregon State Parks says an 18-mile segment of the Oregon Coast Trail connects pieces of the corridor, but you do not need to hike the whole route. Even a quarter-mile wander changes the day.",
+          "This is also where people get careless because the trip is almost over. Cliffs are unstable, waves are unpredictable, and the best photo is often one step beyond the sensible place to stand. Stay behind barriers. Use the official viewpoints.",
+          "Brookings is the practical finish. Continuing south into the California redwoods makes enormous sense. Returning to Portland means roughly seven and a half hours inland, so compare that against a one-way rental or exiting through a different airport such as Medford. Check [hotel prices around Brookings and your exit city](/hotels) before assuming the obvious ending is cheapest."
+        ]
+      },
+      {
+        "heading": "What the Oregon coast costs beyond fuel",
+        "paragraphs": [
+          "Fuel is the surprisingly small line. [AAA](https://gasprices.aaa.com/) put the national average for regular at $3.337 per gallon on December 30, 2026. Drive 500 miles at 30 mpg and gasoline is about $56. Even an 800-mile version including Portland access and return is only about $89 at the same consumption. A thirsty SUV, roof box, winter headwinds, or lower mpg changes the number, but lodging and food still dominate. Our broader [road trip cost breakdown](/blog/how-much-does-a-road-trip-cost) explains why the fuel calculator is only the beginning.",
+          "Parking fees catch people because so much of the coast feels free. [Oregon State Parks](https://stateparks.oregon.gov/index.cfm?do=visit.parking) charges day-use parking only at selected parks. The current daily permit is $10 for Oregon residents and $12 for nonresidents, valid all day at any state park that charges. A 12-month permit is $60 for residents or $75 for nonresidents. Walking, biking, transit, and camping receipts can change the rule, so check the specific park before arrival; Oregon expanded fee requirements in 2026.",
+          "Federal sites are separate. Yaquina Head has its $7 three-day vehicle pass, while parts of the Oregon Dunes charge $5 per vehicle per day. A fee-heavy route still is not ruinous, but assuming every overlook is free creates irritating little surprises."
+        ]
+      },
+      {
+        "heading": "Weather, whales, and the mistakes that ruin the drive",
+        "paragraphs": [
+          "Summer brings easier walking weather and the most competition for rooms. Spring and fall can be glorious between systems, with fewer people and dramatic skies. Winter is storm season: quieter, moodier, sometimes magnificent, occasionally a bad idea for a rigid itinerary. It is also prime southbound whale season around Christmas and New Year; resident gray whales feed close to shore in summer and fall.",
+          "Check [ODOT TripCheck](https://tripcheck.com/) before departure and every morning. Highway 101 can face construction, fallen trees, flooding, slides, and temporary traction requirements at higher headlands. The highest legal speed along the coast is generally 55 mph, but average travel is slower once towns, trucks, curves, and photo stops enter the equation. Download maps before coverage disappears; our [offline road-trip navigation setup](/blog/offline-maps-road-trip) explains the system I use.",
+          "Beach rules are not optional. Sneaker waves can surge far up apparently dry sand, sometimes after a quiet interval. Drift logs can weigh hundreds or thousands of pounds and still move when water reaches them. Incoming tides can cut off a cove faster than a casual walker expects. Know the tide, stay off logs, respect barriers, and never turn your back on the ocean.",
+          "The final mistake is emotional: treating every famous stop as mandatory. You cannot absorb twenty highlights a day. Choose three or four. The Oregon coast rewards attention more than coverage."
+        ]
+      },
+      {
+        "heading": "Oregon coast road trip FAQ",
+        "paragraphs": [
+          "How many days do you need for an Oregon coast road trip? Five full days is the shortest version I would recommend for Astoria to Brookings. Three days is possible, but too much of it becomes driving. Seven days lets you add longer hikes and a slower final day without sacrificing sleep.",
+          "Is it better to drive the Oregon coast north or south? I prefer north to south because the ocean is beside the right-hand side of the car and the scenery builds toward the wilder south coast. Northbound works fine; it just makes some pullouts less convenient.",
+          "Can you drive the Oregon coast in winter? Often yes, but only with flexibility. Storms can bring flooding, downed trees, high surf, and short-term traction requirements. Check TripCheck daily, avoid cliff-edge storm watching, and be willing to sit out a bad day.",
+          "Do you need a permit for Oregon coast beaches? Beach access itself is famously public, but selected state parks charge for vehicle parking. Federal sites such as Yaquina Head and parts of the Oregon Dunes have separate fees. Carry a card and read the posted rules.",
+          "Is five days enough with kids? Only if you lower the daily mileage expectations and choose fewer stops. Kids rarely care that a viewpoint was famous if everyone arrived hungry and arguing."
+        ]
+      }
+    ],
+    "bottomLine": "A five-day Oregon coast road trip itinerary works when you treat Highway 101 as the destination rather than a line to finish. Drive north to south, base in Cannon Beach, Newport, Florence, Gold Beach, and Brookings, give Samuel H. Boardman real time, and respect tides, weather, and the slow geometry of the road. The coast is only 363 miles long. The mistake is thinking that makes it small."
+  },
+  {
     "slug": "how-much-does-a-road-trip-cost",
     "title": "How Much Does a Road Trip Cost? A Real 2026 Budget Breakdown",
     "excerpt": "How much does a road trip cost in 2026? A realistic budget breakdown covering fuel, hotels, food, park fees, rental cars, hidden vehicle costs, and three sample seven-day totals.",
