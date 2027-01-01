@@ -20,6 +20,120 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    "slug": "grand-canyon-road-trip-itinerary",
+    "title": "Grand Canyon Road Trip Itinerary: 5 Days From Phoenix to the South Rim",
+    "excerpt": "A realistic five-day Grand Canyon road trip itinerary from Phoenix through Sedona, Oak Creek Canyon, Flagstaff, Williams, and the South Rim, with current park fees, winter driving advice, and the mistakes that waste a day.",
+    "image": "/img/blog/grand-canyon-road-trip-itinerary.jpg",
+    "category": "Road Trips",
+    "date": "January 1, 2027",
+    "readTime": "10 min",
+    "keywords": [
+      "Grand Canyon road trip itinerary",
+      "Grand Canyon road trip",
+      "Phoenix to Grand Canyon road trip",
+      "5 day Grand Canyon itinerary",
+      "Grand Canyon South Rim driving guide",
+      "Arizona road trip itinerary",
+      "Sedona to Grand Canyon road trip"
+    ],
+    "sections": [
+      {
+        "heading": "The rental-car text that arrived too late",
+        "paragraphs": [
+          "The text came in while I was standing near the rental-car row at Phoenix Sky Harbor: We are leaving now, should be at the Grand Canyon by lunch, right? It was 11:20 in the morning. The family sending it still had to collect bags, inspect the car, escape airport traffic, climb more than a mile in elevation, and somehow believed the canyon was a quick afternoon errand. This Grand Canyon road trip itinerary exists because that mistake is everywhere.",
+          "The Grand Canyon is not hard to reach. Phoenix to the South Rim is a very manageable road trip. The hard part is that the obvious straight line wastes the best parts of northern Arizona. Sedona deserves an evening, not a gas stop. Oak Creek Canyon is slow in the good way. Williams is more useful than it looks. And the canyon itself rewards two sunsets and one sunrise far more than one crowded midday stare over the railing.",
+          "Five days is the sweet spot. You can do it in four by trimming Sedona, or stretch it to seven by adding Page or Monument Valley, but I would rather do this smaller loop well than turn a vacation into a mileage contest."
+        ]
+      },
+      {
+        "heading": "How this Grand Canyon road trip itinerary works",
+        "paragraphs": [
+          "This route starts and ends in Phoenix because Sky Harbor usually has the best flight and rental-car choice. It runs north through Sedona and Flagstaff, west to Williams, then up to the South Rim before returning through the park's east side. You will drive roughly 650 to 750 miles depending on detours, but the longest individual day stays reasonable. Compare vehicles early through the [rental car search](/cars); in winter, I would rather pay a little more for a vehicle with good tires and a proper rear defroster than save $8 a day on the smallest sedan.",
+          "I am deliberately not sending you to the North Rim. The [National Park Service](https://www.nps.gov/grca/planyourvisit/hours.htm) keeps the South Rim open year-round, while the North Rim is seasonal. I am also not cramming in Antelope Canyon. Page is wonderful, but adding it means either a longer trip or less time at the canyon you came to see.",
+          "The shape is simple:"
+        ],
+        "list": [
+          "Day 1: Phoenix to Sedona",
+          "Day 2: Sedona, Oak Creek Canyon, Flagstaff, and Williams",
+          "Day 3: Williams to Grand Canyon Village",
+          "Day 4: Hermit Road, rim walks, and sunset",
+          "Day 5: Desert View Drive, Cameron, Flagstaff, and Phoenix"
+        ],
+        "afterList": [
+          "Book lodging before you obsess over viewpoints. Inside the park is atmosphere and convenience; Tusayan is close but often plain; Williams is cheaper and more fun than people expect. Check flexible [hotel prices](/hotels) in all three before assuming the obvious answer."
+        ]
+      },
+      {
+        "heading": "Day 1: Phoenix to Sedona without wasting the light",
+        "paragraphs": [
+          "If your flight lands after mid-afternoon, sleep in Phoenix and leave early the next morning. I know that sounds timid. It is also better than meeting Interstate 17 during the worst outbound traffic, then arriving in Sedona after the red rocks have gone flat and dark.",
+          "With a normal morning start, Phoenix to Sedona is roughly a two-hour drive in clean conditions. The road climbs out of the Sonoran Desert and keeps gaining elevation. That matters. Phoenix can feel like spring while Sedona is cold, and Flagstaff can be dealing with real snow. Check AZ511 before you leave, not after traffic stops moving.",
+          "Take the State Route 179 exit into Sedona rather than treating the town as one vague dot. The first view of Bell Rock and Courthouse Butte still works, even if you have seen the photos. Park, walk for an hour, eat before the dinner rush, and get outside again near sunset. Sedona's traffic can be infuriating; its geology is not overrated. Those two truths can coexist."
+        ]
+      },
+      {
+        "heading": "Day 2: Sedona, Oak Creek Canyon, Flagstaff, and Route 66",
+        "paragraphs": [
+          "Give Sedona the morning. Pick one short walk rather than trying to collect every trailhead. Bell Rock Pathway is flexible; Cathedral Rock is more dramatic but also more crowded. If you park at a Coconino National Forest fee site, the [Forest Service](https://www.fs.usda.gov/r03/coconino/passes/red-rock-coconino-passes-program) currently lists a Red Rock Pass at $5 daily, $15 weekly, or $20 annually. America the Beautiful passes are accepted at many Red Rock fee sites, but not separate concessionaire-managed sites. Read the sign before assuming your pass covers that exact lot.",
+          "Then drive north through Oak Creek Canyon toward Flagstaff. The mileage is short, the pace is not. The road twists between canyon walls, passes view pullouts, and can become genuinely slow behind cautious drivers. Do not schedule this like interstate mileage. In winter, shaded corners can hold ice long after the open road looks dry.",
+          "Flagstaff makes a practical lunch and coffee stop. Continue west to Williams for the night. Williams gives you a preserved slice of Route 66, plenty of casual restaurants, and a much easier position for the canyon than Phoenix or Sedona. It is touristy, yes. It is also useful, and usefulness is underrated on a road trip."
+        ]
+      },
+      {
+        "heading": "Day 3: Williams to the South Rim for first canyon light",
+        "paragraphs": [
+          "Williams to the South Rim is about 65 miles. Leave after breakfast, not at midday. During busy seasons, the park recommends arriving at an entrance station before 10am or after 2pm to reduce the worst waits. There is no timed-entry reservation, but every visitor needs an entrance pass, and the park does not accept cash.",
+          "Stop first at the South Rim Visitor Center area if this is your first visit. Mather Point is popular because it is close and genuinely grand, not because it is secret. Yes, there will be people. You are one of them. Walk a little along the Rim Trail and the crowd thins faster than most visitors expect.",
+          "For the afternoon, choose Yavapai Point and the geology museum area or a gentle section of the Rim Trail rather than immediately chasing every overlook. The canyon is visually overwhelming at first. Your brain needs time to understand scale, shadow, and depth. Save Hermit Road for tomorrow when you can give it a full morning or afternoon."
+        ]
+      },
+      {
+        "heading": "Day 4: Hermit Road is the day people remember",
+        "paragraphs": [
+          "Hermit Road runs 7 miles from the village area to Hermits Rest, with nine designated overlooks. The seasonal rule is important: the [NPS](https://www.nps.gov/grca/planyourvisit/hermit-road.htm) says private vehicles under 22 feet can drive it only in December, January, and February. From March 1 through November 30, it is closed to private cars and most visitors use the free shuttle or a commercial tour. In winter there is no Hermit Road shuttle.",
+          "That means a winter road trip has one strange advantage. You can drive Hermit Road yourself, weather permitting. Start early, carry warm layers, and stop selectively. Hopi Point is famous for sunset, but Pima, Mohave, and Powell each deserve attention. The Rim Trail runs beside much of the road, so one person in the group can walk between overlooks while another moves the car. Just do not improvise this in icy conditions because a scenic path is still a fall hazard.",
+          "If you are visiting from March through November, use the shuttle instead of complaining about it. The bus is not romantic, but it prevents hundreds of cars from circling tiny lots. Ride out, walk a segment, then ride back. That combination beats treating the shuttle like a sightseeing bus you never leave."
+        ]
+      },
+      {
+        "heading": "Day 5: Desert View Drive is not the drive out",
+        "paragraphs": [
+          "The mistake on the final morning is leaving through the same South Entrance because that is how you arrived. Instead, drive east along Desert View Drive. The [NPS](https://www.nps.gov/grca/planyourvisit/desert-view-drive.htm) describes it as a 23-mile scenic road between Grand Canyon Village and Desert View, with six developed viewpoints, picnic areas, and smaller pullouts. It is open to private vehicles year-round unless snow or ice temporarily closes it.",
+          "This is the part where the canyon stops being one enormous postcard and starts showing structure. You see the Colorado River more clearly, the Painted Desert opens to the east, and each overlook frames the canyon differently. Grandview Point is the bold classic. Lipan Point is my quieter favorite when the light is low. Desert View itself pairs the canyon with the stone Watchtower, though interior access and hours can change seasonally.",
+          "Exit through the East Entrance and turn toward Cameron, about 25 miles east of the entrance. Then return south through Flagstaff before the long drop to Phoenix. It makes a fuller driving day than the map implies, so do not book a tight evening flight. If you must fly the same day, leave the rim earlier than your optimism suggests."
+        ]
+      },
+      {
+        "heading": "What this Grand Canyon road trip costs",
+        "paragraphs": [
+          "The entrance fee is not the biggest expense, but the details changed enough that you should not rely on an old blog post. As of January 1, 2027, the [NPS fee page](https://www.nps.gov/grca/planyourvisit/fees.htm) lists a private-vehicle pass at $35, valid for seven days. Motorcycles are $30 and individuals entering on foot, bicycle, or similar non-vehicle modes are $20. The park is cashless.",
+          "Here is the part many US-focused articles bury: non-US residents aged 16 and older are listed as owing an additional $100 per person unless admitted with an Annual or America the Beautiful Pass. For a Canadian couple, that can be a painful surprise at the gate. Price the current pass options before you travel; the least expensive legal answer depends on party size and how many federal recreation sites you will visit.",
+          "Sedona's forest fees are separate. A $5 daily Red Rock Pass is minor, but it is easy to miss if you are bouncing between trailheads. Lodging is the real lever. Spring break, summer, and holiday weeks can make inside-park rooms feel brutal; winter weekdays can be much kinder. Food inside the park costs more than groceries in Flagstaff, so bring snacks and refill water before arrival.",
+          "Fuel usually is not the budget-breaker unless you rent something thirsty. Hotels, rental-car rates, park food, and that nonresident entrance math matter more. Our broader [road trip cost breakdown](/blog/how-much-does-a-road-trip-cost) shows how quickly the smaller lines pile up."
+        ]
+      },
+      {
+        "heading": "Winter, weather, and the mistakes that ruin this drive",
+        "paragraphs": [
+          "Arizona marketing often sells sunshine so aggressively that visitors forget the Grand Canyon South Rim sits around 7,000 feet. Flagstaff is high country. Snow is real. ADOT advises drivers to check az511.gov, the AZ511 app, or 511 before traveling, keep the fuel tank near three-quarters full in winter, and carry water, warm clothing, blankets, food, a flashlight, and a charged phone. That is not dramatic prepper talk. It is normal high-elevation sense.",
+          "Do not pass snowplows, do not tailgate them, and do not assume a dry sunny section means the next shaded curve is clean. If you are driving in snow season, use the same discipline as our [winter road trip checklist](/blog/winter-road-trip-checklist): tires, wipers, washer fluid, scraper, charger, and enough margin to wait out a storm.",
+          "Elk and deer are another reason I dislike post-sunset canyon drives. Slow down at dawn and dusk, especially near forested stretches. Finally, do not let a navigation app bully you onto tiny forest roads as a shortcut around traffic. In northern Arizona, the paved main route is often the safe route. A thirty-minute delay beats a frozen shoulder, no signal, and a rental car you are not supposed to take off-pavement anyway."
+        ]
+      },
+      {
+        "heading": "Grand Canyon road trip FAQ",
+        "paragraphs": [
+          "Is five days enough for a Grand Canyon road trip from Phoenix? Yes. Five days allows two nights en route and two nights near the South Rim. Four days works if you shorten Sedona. Three days becomes transportation with scenic interruptions.",
+          "Which rim should I visit? First-timers should choose the South Rim. It is open year-round, has more services, and receives most visitation for a reason. The North Rim is quieter, but it is seasonal, less convenient, and closed through winter.",
+          "Can I drive Hermit Road? Only in December, January, and February, when private vehicles under 22 feet are normally allowed and weather permits. From March through November, use the free shuttle or a commercial tour. Check the NPS page close to departure.",
+          "Is the Grand Canyon worth visiting in winter? Yes, if you are flexible. Snow on the canyon edges can be beautiful, crowds are thinner, and Hermit Road is open to private cars. The trade-off is ice, closures, shorter daylight, and the need to carry real winter layers.",
+          "Should I stay in Williams, Tusayan, or inside the park? Inside the park is best for sunrise and convenience. Tusayan is closest outside the gate. Williams is cheaper and more characterful but adds about an hour each way. Choose based on whether sunrise matters more than the hotel bill."
+        ]
+      }
+    ],
+    "bottomLine": "A five-day Grand Canyon road trip itinerary works best when you stop treating the canyon as a single attraction. Drive from Phoenix through Sedona and Oak Creek Canyon, base in Williams, give the South Rim two real days, follow Hermit Road's seasonal rules, and leave by Desert View Drive. Check winter roads, book lodging early, and understand the entrance-fee math before reaching the gate. The canyon rewards patience, not wishful schedules."
+  },
+  {
     "slug": "oregon-coast-road-trip-itinerary",
     "title": "Oregon Coast Road Trip Itinerary: 5 Days on Highway 101",
     "excerpt": "A realistic five-day Oregon coast road trip itinerary from Astoria to Brookings, with honest drive times, park fees, whale seasons, winter cautions, and the stops worth slowing down for.",
