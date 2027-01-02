@@ -1,7 +1,13 @@
+export interface ArticleTable {
+  headers: string[];
+  rows: string[][];
+}
+
 export interface ArticleSection {
   heading: string;
   paragraphs: string[];
   list?: string[];
+  table?: ArticleTable;
   afterList?: string[];
 }
 
@@ -1791,64 +1797,152 @@ export const blogArticles: BlogArticle[] = [
     ],
     bottomLine: "Paris rewards the prepared: timed tickets for the big four (Eiffel, Louvre, Versailles, Sainte-Chapelle) booked before you fly, then long unplanned hours in Montmartre, the Marais, and the gardens. The city's magic is free — the tickets just buy back your time.",
   },
-  {
-    title: 'Thailand Travel Guide: Complete 2-Week Itinerary',
-    excerpt: 'Plan the perfect Thailand adventure with our comprehensive 2-week itinerary covering Bangkok, Chiang Mai, and the best Thai islands.',
-    image: 'https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?w=800&q=80',
-    category: 'Destinations',
-    date: 'March 2, 2026',
-    readTime: '12 min',
-    slug: 'thailand-travel-guide',
-    sections:     [
         {
-            heading: "Two weeks, done right",
-            paragraphs: [
-                "At a beach bar in Krabi I met a couple on day nine of a two-week Thailand trip who had spent four of those days in transit. Bangkok to Chiang Mai to Phuket to Koh Samui to Bangkok — they had a spreadsheet, they were exhausted, and they had barely sat still long enough to understand where they were. Thailand punishes overpacking like nowhere else, because the whole point of the country is the pace of it.",
-                "This is the two-week itinerary I give friends: three nights Bangkok, three Chiang Mai, seven the islands, one final night Bangkok. Two domestic flights, zero one-night stands, and enough slack for the spontaneous stuff that ends up being what you remember. Prices throughout are honest 2026 figures in USD — multiply by roughly 85 for rupees."
-            ]
-        },
-        {
-            heading: "Days 1-3: Bangkok — the controlled chaos",
-            paragraphs: [
-                "Bangkok is overwhelming by design and the first-timer mistake is fighting it. Day one: the river. Take the Chao Phraya express boat like a commuter to the Grand Palace (arrive at 8:30 opening or bake in the queue), cross to Wat Arun, then Wat Pho's reclining Buddha. Evening: a dinner cruise on the river — touristy, yes, and genuinely the best first-night orientation there is.",
-                "Day two: the real Bangkok. Morning at Chatuchak market if it is a weekend (8,000 stalls — everything, literally), or the Jim Thompson house if not. Afternoon massage at a proper shop ($8-12 an hour at Health Land or a Wat Pho-trained school, not the beachfront chairs). Evening: Chinatown after dark, when Yaowarat road becomes the best open-air restaurant in Asia.",
-                "Day three: the markets day trip — Damnoen Saduak floating market plus the railway market where vendors pull back awnings seconds before the train passes through. Touristy and worth it; book a small-group morning tour rather than negotiating taxis. In high season the [Bangkok attraction passes and day tours](https://klook.tpx.lu/UKYjwZCF) booked online run 20-30% under hotel-desk prices, and the popular ones genuinely sell out."
-            ]
-        },
-        {
-            heading: "Days 4-6: Chiang Mai — the north's soul",
-            paragraphs: [
-                "Fly Bangkok to Chiang Mai (one hour, $30-60 on AirAsia or Nok booked ahead — cheaper than the train and you lose no days). The north is a different country: cooler, calmer, temple-dense, ringed by mountains.",
-                "The essentials: the old city's temples on foot (Wat Phra Singh, Wat Chedi Luang — the latter with the monk chat program where novice monks practice English and you get honest answers about everything); the Sunday walking street market if your timing allows; and Doi Suthep temple on the mountain above the city at golden hour.",
-                "The decision that matters: elephants. If elephants are why you came north, book an ethical sanctuary — no riding, no bathing performances, observation and feeding only. Elephant Nature Park is the original and the standard; it books out weeks ahead in season, and it should. Any place offering rides is telling you what it thinks of animals.",
-                "Add a cooking class on day six — half-day, $25-35, market tour included. It is the souvenir that keeps working for years."
-            ]
-        },
-        {
-            heading: "Days 7-13: the islands — pick one coast, not both",
-            paragraphs: [
-                "This is where most itineraries fail. Thailand has two coasts with opposite weather seasons, and trying to do both in a week means four transit days. Pick one. Phuket/Krabi (Andaman coast) for the dramatic limestone karst scenery, Railay beach, and the Phi Phi day trips. Koh Samui side (Gulf coast) for palm-fringed ease and Koh Phangan's full-moon energy.",
-                "My honest recommendation for a first trip: fly Chiang Mai to Krabi or Phuket. Base yourself 3-4 nights in the Railay/Ao Nang area — Railay's beaches are the Thailand of the posters, accessible only by longtail boat — then 3 nights on an actual island: Koh Lanta for laid-back, Koh Phi Phi for the famous one despite the crowds, or Koh Yao Noi for the quiet luxury answer.",
-                "The island rules: book ferries a day ahead in high season, do at least one snorkel or dive boat trip (the water is why you came), rent a scooter only if you genuinely ride at home — Thai island roads injure more tourists than everything else combined — and eat at the beachfront family places where the fish was swimming that morning."
-            ]
-        },
-        {
-            heading: "Day 14: back to Bangkok, fly home",
-            paragraphs: [
-                "Fly back the evening before your international departure — never trust same-day connections through Bangkok traffic. The final night near the airport or, better, one last dinner cruise and a hotel near the river with the morning buffer. Suvarnabhumi needs a genuine three hours before international departure in peak season."
-            ]
-        },
-        {
-            heading: "The practical math: budget, connectivity, tickets",
-            paragraphs: [
-                "Realistic daily budgets per person in 2026: backpacker $35-50 (hostels, street food, local transport — genuinely comfortable in Thailand), mid-range $80-130 (nice hotels, tours, restaurants), comfort $180+ (the tier where Thailand becomes absurd luxury for the money). Internal flights $30-60 each booked ahead. The whole two-week trip, mid-range, excluding international flights: $1,200-1,700 per person.",
-                "Connectivity: roaming on an Indian SIM will cost more than your hotels. Get an eSIM before you fly — the [full eSIM comparison for international travel](/blog/best-esim-international-travel) covers which provider fits a Thailand trip, but the short version is that two weeks of data costs less than one airport coffee. You will use maps, Grab, and translation constantly.",
-                "The advance-booking list, honestly ranked: ethical elephant sanctuaries (weeks ahead, essential), popular island ferries at Christmas/New Year (days ahead), the big Bangkok day tours in peak season, and everything else flexible. [Tiqets covers Bangkok's ticketed sights](https://tiqets.tpx.lu/JEUTbafY) with instant confirmation — useful for the temples-and-canal combination tours that otherwise involve haggling with longtail boatmen.",
-                "Visas: Indians currently get visa-free entry for tourism — carry return tickets and hotel bookings because immigration does occasionally ask. Rules change; verify a month before you fly."
-            ]
-        }
+    "title": "Thailand Travel Guide 2027: 7, 10 & 14-Day Itineraries, Costs and Where to Stay",
+    "excerpt": "Plan Thailand in 2027 with realistic 7, 10, and 14-day itineraries, cost tables, best-time advice, safety tips, and where to stay from Bangkok to the islands.",
+    "image": "/img/blog/thailand-travel-guide.jpg",
+    "category": "Destinations",
+    "date": "January 2, 2027",
+    "readTime": "11 min",
+    "slug": "thailand-travel-guide",
+    "keywords": [
+      "thailand travel guide",
+      "thailand itinerary 7 days",
+      "thailand itinerary 10 days",
+      "thailand itinerary 14 days",
+      "thailand travel cost",
+      "best time to visit thailand",
+      "where to stay in thailand",
+      "thailand safety tips"
     ],
-    bottomLine: "Three nights Bangkok, three Chiang Mai, seven on one coast's islands, one buffer night — two domestic flights, zero rushed days, and the version of Thailand that makes people plan their return before they leave. Book the elephants and the peak-season ferries ahead; let everything else happen.",
+    "sections": [
+      {
+        "heading": "The spreadsheet that ruined a perfectly good beach",
+        "paragraphs": [
+          "In Ao Nang I watched a couple argue over breakfast because their spreadsheet had them catching a ferry in forty minutes, checking into Phuket that afternoon, and flying to Chiang Mai the next morning. That is the wrong way to use this Thailand travel guide.",
+          "Here is the direct answer: seven days means Bangkok plus one other region. Ten days can hold Bangkok, Chiang Mai, and one beach base if you accept three domestic flights. Fourteen days is the comfortable first trip: Bangkok, the north, one coast, and a buffer night before flying home. The map is small until heat, traffic, ferries, and airport time enter the picture.",
+          "This refresh is for US and Canadian travelers planning in 2027. Prices are realistic planning ranges in US dollars, and the official links below matter more than any older blog post."
+        ]
+      },
+      {
+        "heading": "Thailand entry rules in 2027: visa exemption and TDAC",
+        "paragraphs": [
+          "Many older articles miss the reduced visa-exempt stay. According to the [Royal Thai Embassy in Washington](https://washingtondc.thaiembassy.org/en/page/visa-information?menu=64cbee9e1f3e6d2c7535fd82), effective September 15, 2026, ordinary US passport holders can enter visa-free for tourism for up to 30 days. Canada's advisory says regular Canadian passports do not need a tourist visa for stays up to 30 days.",
+          "That 30-day exemption may be extended by up to 30 more days at immigration, but the decision is discretionary. If you already know you want longer, apply for a tourist visa. The Thai consulate in Chicago lists a single-entry tourist visa at $40 for a stay of up to 60 days.",
+          "You also need the Thailand Digital Arrival Card, or TDAC. Foreign visitors submit it online within three days before arrival. It is free, it is not a visa, and it is required even under the exemption. Use only the [official Thai immigration TDAC site](https://tdac.immigration.go.th/arrival-card/); if a site requests a processing fee, close it.",
+          "One awkward rule matters: visa-exempt tourists should possess adequate funds of 20,000 baht per person or 40,000 baht per family, or the equivalent. Most travelers are never asked. Some are. Keep a card, some cash, your return ticket, and your first hotel booking easy to reach."
+        ]
+      },
+      {
+        "heading": "Best time to visit Thailand — and the coast mistake",
+        "paragraphs": [
+          "Thailand's tourism authority describes three broad seasons: cooler weather from November to February, heat from roughly March to May, and the rainy or green season from May into October. Cool season often means 18-28°C; summer can run 28-38°C. Rainy season usually means heavy showers, humid air, green landscapes, and better hotel prices.",
+          "For a first trip, late November through February is the easy answer. The tradeoff is crowds and room rates. March and April reward heat-tolerant travelers. April in Bangkok can feel like opening an oven every time you step outside.",
+          "The coast detail matters more than the national average. The Andaman side — Phuket, Krabi, Railay, Phi Phi — is generally strongest from November through April. The Gulf side — Koh Samui, Koh Phangan, Koh Tao — often works better from late spring into early autumn. Pick the coast that matches your dates.",
+          "Northern Thailand also has a smoky season, usually worst in late winter and spring. If Chiang Mai matters most, November through January is usually safer."
+        ]
+      },
+      {
+        "heading": "Where to stay in Thailand: Bangkok, Chiang Mai, and the islands",
+        "paragraphs": [
+          "In Bangkok, stay near transport rather than chasing a famous street. Riverside is best for first-timers who want temples, boats, and atmosphere. Sukhumvit is less romantic but practical, with the BTS Skytrain and endless food. Khao San Road is convenient for nightlife; I would not sleep there if silence matters.",
+          "In Chiang Mai, the Old City is easiest for temples, Sunday market, and walkability. Nimman suits travelers who want cafes, coworking, and newer hotels. Riverside is calmer and often better value, but you will use songthaews or Grab more often. Wherever you stay, read recent reviews for noise.",
+          "On the Andaman coast, Railay has the famous limestone scenery but is small and boat-dependent; Ao Nang is less dreamy and more convenient. Koh Lanta is relaxed. Phi Phi is beautiful, crowded, and expensive. On the Gulf side, Samui is easiest, Koh Tao is for diving, and Koh Phangan mixes quiet corners with party dates.",
+          "Compare flexible rates before committing because island pricing swings hard by season. The [hotel search](/hotels) is useful for checking the real premium on your dates."
+        ]
+      },
+      {
+        "heading": "7-day Thailand itinerary: Bangkok plus one region",
+        "paragraphs": [
+          "Seven days is not enough for Bangkok, Chiang Mai, and islands. My default is Bangkok plus Chiang Mai. If beaches are non-negotiable, swap the Chiang Mai block for Krabi or one Gulf island and accept a city-and-beach trip.",
+          "Days 1-2: Bangkok. Land, check in, walk the river area, eat early, and sleep. Next morning, start at the Grand Palace when it opens. The [official palace site](https://www.royalgrandpalace.th/en/visit/practical-information) lists foreign admission at 500 baht, with a strict dress code. Continue to Wat Pho and Wat Arun, then return by boat.",
+          "Day 3: old Bangkok, Chinatown, or Chatuchak if it is the weekend — choose one, not all three. Day 4: fly to Chiang Mai. Day 5: Old City temples and an evening market. Day 6: Doi Suthep plus a cooking class, or an ethical no-riding elephant sanctuary. Day 7: fly back to Bangkok and position yourself for departure. If your international flight leaves before noon, this buffer night is not optional.",
+          "Beach version: days 1-2 Bangkok, day 3 fly to Krabi or Samui, days 4-6 one beach base, day 7 back to Bangkok. One base. Not three."
+        ]
+      },
+      {
+        "heading": "10-day Thailand itinerary: the balanced first trip",
+        "paragraphs": [
+          "Ten days permits the classic triangle because domestic flights are short. Days 1-3 go to Bangkok. Give the city two full sightseeing days. Use one for river temples and one for markets, Chinatown, or a canal trip. Day three is your flex day for jet lag, rain, or the thing you heard about after arriving.",
+          "Days 4-6 are Chiang Mai. Fly in on day four. Use one day inside the Old City, one for Doi Suthep and a cooking class, and one for an ethical elephant experience. The policy matters more than the brand: no riding, no tricks, no forced bathing performance.",
+          "Days 7-9 belong to one coast. Fly Chiang Mai to Krabi, Phuket, or Samui. Choose one base and stay there. In Krabi, split time between Railay and a snorkel or island boat day. In Samui, use one day inland or on the water. Day 10 is back to Bangkok. A same-day ferry, domestic flight, city transfer, and long-haul connection is too fragile.",
+          "Small-group tours can save time for floating markets, canals, and island boats. [Klook's Thailand catalog](https://klook.tpx.lu/UKYjwZCF) is useful for comparing inclusions and reviews, while [Tiqets' Bangkok listings](https://tiqets.tpx.lu/JEUTbafY) help with timed tickets."
+        ]
+      },
+      {
+        "heading": "14-day Thailand itinerary: Bangkok, Chiang Mai, and one coast",
+        "paragraphs": [
+          "Fourteen days is where Thailand finally breathes. Spend nights 1-3 in Bangkok, nights 4-6 in Chiang Mai, nights 7-12 on one coast, and night 13 back in Bangkok. That leaves one flexible beach day for boat weather, illness, a slow morning, or the second massage you pretended you did not need.",
+          "In Bangkok, mix famous sights with ordinary neighborhood time; the city makes more sense off the checklist.",
+          "In Chiang Mai, include one deliberately slow morning. Temple-hop early, then disappear for lunch and a long break. The city rewards repetition: the same lane at dawn and after dark feels like two different places. Skip Pai on a first 14-day trip unless you sacrifice beach time.",
+          "For the coast, either do four nights Railay/Ao Nang plus three nights Koh Lanta or Phi Phi, or do six nights in one Gulf island base with side trips. Do not cross from the Andaman coast to the Gulf just to say you did both. That transfer steals the relaxed day you came for.",
+          "Internal flights save the trip. Compare baggage rules before judging a cheap fare, and start with the [flight search](/flights) for the long-haul leg."
+        ]
+      },
+      {
+        "heading": "Thailand travel cost table for 2027",
+        "paragraphs": [
+          "These are per-person planning ranges for time on the ground, excluding your flight to Thailand. Mid-range and comfort assume two people sharing a room. They include accommodation, food, local transport, and ordinary sightseeing, but not scuba courses, private tours, shopping, or emergencies."
+        ],
+        "table": {
+          "headers": [
+            "Travel style",
+            "Typical daily cost",
+            "7 days",
+            "10 days",
+            "14 days"
+          ],
+          "rows": [
+            [
+              "Backpacker",
+              "$35-55",
+              "$245-385",
+              "$350-550",
+              "$490-770"
+            ],
+            [
+              "Mid-range",
+              "$85-135",
+              "$595-945",
+              "$850-1,350",
+              "$1,190-1,890"
+            ],
+            [
+              "Comfort",
+              "$190-300",
+              "$1,330-2,100",
+              "$1,900-3,000",
+              "$2,660-4,200"
+            ]
+          ]
+        },
+        "afterList": [
+          "The room is the biggest lever. A hostel dorm can run roughly $8-15, a simple private guesthouse room $18-35, and a comfortable three-star hotel $40-85. Bangkok and Chiang Mai are usually kinder than Phuket, Samui, and Railay in peak season. A street meal can still cost around 50-90 baht; a sit-down local restaurant often lands near 150-350 baht per person depending on drinks and location.",
+          "Add transport separately. Domestic flights commonly price around $35-75 each when booked ahead. Two domestic flights plus one ferry can reasonably add $100-180 per person across a 10-14 day trip. International airfare from North America swings hardest; a good economy round trip often falls near $900-1,300, but peak dates can obliterate that range.",
+          "Attractions are rarely the whole problem. The Grand Palace is 500 baht, and the Phi Phi national park area lists a 400-baht adult fee. An ethical elephant day, cooking class, snorkel boat, or private longtail can cost more than several temple entries combined."
+        ]
+      },
+      {
+        "heading": "Safety, scams, transport, and the mistakes that actually matter",
+        "paragraphs": [
+          "Thailand is broadly welcoming, and the main tourist routes are well trodden. As of late 2026, the US State Department rates Thailand Level 1 while warning about the Cambodia border and Yala, Pattani, and Narathiwat. Canada is more cautious about those regions. They are not part of the normal tourist itinerary, but read the current [US advisory](https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/thailand-travel-advisory.html) or [Canadian advisory](https://travel.gc.ca/destinations/thailand?hc_location=ufi&wbdisable=true) before departure.",
+          "The danger most travelers actually meet is a scooter. A rented scooter on wet pavement, gravel, or a steep island hill is the bigger risk. If you do not already ride confidently at home, Thailand is not the place to learn. If you do ride, wear the helmet, carry the correct license and International Driving Permit. Many policies can reject a claim when the rider is unlicensed or helmetless.",
+          "The classic scams survive because they work. A friendly stranger near the Grand Palace says it is closed, then offers a cheap tuk-tuk tour ending in a gem shop. A taxi driver refuses the meter. A jet-ski operator discovers mysterious damage when you return. Walk away, use official ticket offices, insist on the meter or book Grab, and photograph rental equipment before touching it.",
+          "For health, respect heat and alcohol more than fear street food. Dehydration ruins more sightseeing days than pad thai. Drink water, use sunscreen, follow beach flags, and be careful with party buckets. Buy proper coverage through the [travel insurance page](/insurance) before you go; choose coverage for medical care, evacuation, and your real activities.",
+          "Finally, install data before arrival. Maps, Grab, translation, banking alerts, and ferry confirmations all assume you are online. The [international eSIM comparison](/blog/best-esim-international-travel) compares the practical options."
+        ]
+      },
+      {
+        "heading": "Thailand travel guide FAQ",
+        "paragraphs": [
+          "How many days do you need in Thailand? Seven works for Bangkok plus one region. Ten is the shortest sensible Bangkok-Chiang Mai-beach triangle. Fourteen is the sweet spot.",
+          "Is Thailand safe for American and Canadian travelers? Normal tourist areas are manageable with ordinary precautions: watch your bag, avoid demonstrations, use licensed transport, and do not rent a scooter you cannot handle.",
+          "How much does two weeks in Thailand cost? A careful backpacker can often stay under $800 on the ground. Mid-range travelers sharing rooms should budget roughly $1,200-1,900 per person before international airfare.",
+          "Do US or Canadian citizens need a visa? Many ordinary passport holders currently use the 30-day visa exemption and complete the free TDAC. Longer stays may need a tourist visa or extension; verify the rules before departure."
+        ]
+      }
+    ],
+    "bottomLine": "For a first Thailand trip in 2027, choose depth over geography: seven days means Bangkok plus one region, ten means the classic triangle, and fourteen is the relaxed version. Pick one coast, book the buffer night, verify the entry rules and TDAC, and budget honestly for hotels, domestic flights, and experiences."
   },
   {
     title: 'Best Time to Visit Japan: Cherry Blossoms & More',

@@ -141,6 +141,32 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
                   ))}
                 </ul>
               )}
+              {section.table && (
+                <div className="mt-5 overflow-x-auto rounded-xl border border-gray-200 shadow-sm">
+                  <table className="min-w-full divide-y divide-gray-200 text-sm">
+                    <thead className="bg-cream">
+                      <tr>
+                        {section.table.headers.map((header, h) => (
+                          <th key={h} className="px-4 py-3 text-left font-bold text-gray-900">
+                            {header}
+                          </th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 bg-white">
+                      {section.table.rows.map((row, r) => (
+                        <tr key={r}>
+                          {row.map((cell, c) => (
+                            <td key={c} className="px-4 py-3 align-top text-gray-700">
+                              {renderLinkedText(cell)}
+                            </td>
+                          ))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              )}
               {section.afterList?.map((p, j) => (
                 <p key={`after-${j}`} className="text-gray-700 leading-relaxed mt-4 mb-4">{renderLinkedText(p)}</p>
               ))}
